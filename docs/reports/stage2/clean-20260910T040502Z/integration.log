@@ -1,0 +1,10 @@
+Artifacts: /tmp/hilserl-stage2-clean-UwPs8w/repo/docs/reports/stage2/runs/hilserl-stage2-axbasj_g
+Synthetic demonstrations generated; starting learner
+Learner ready; starting actor for 1000 steps
+2026-09-10 04:08:05.772718: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:485] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-09-10 04:08:05.785693: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:8454] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-09-10 04:08:05.789445: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1452] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+/opt/conda/envs/hilserl/lib/python3.10/site-packages/orbax/checkpoint/type_handlers.py:1330: UserWarning: Couldn't find sharding info under RestoreArgs. Populating sharding info from sharding file. Please note restoration time will be slightly increased due to reading from file instead of directly from RestoreArgs. Note also that this option is unsafe when restoring on a different topology than the checkpoint was saved with.
+  warnings.warn(
+PASS actor/learner, policy sync, intervention routing, boundaries and audit logs
+Report: /tmp/hilserl-stage2-clean-UwPs8w/repo/docs/reports/stage2/recheck-20260910T040502Z-sgn0/integration.json

@@ -1,0 +1,49 @@
+{
+  "started_utc": "2026-09-10T04:06:24.647654+00:00",
+  "artifacts": "/tmp/hilserl-stage2-clean-UwPs8w/repo/docs/reports/stage2/runs/hilserl-stage2-axbasj_g",
+  "scope": "mock protocol and real SAC software; no contact physics",
+  "synthetic_demo_transitions": 380,
+  "status": "passed",
+  "actor": {
+    "steps": 1000,
+    "received_networks": 6,
+    "online_last_id": 999,
+    "intervention_last_id": 99
+  },
+  "learner": {
+    "updates": 10,
+    "online_slots": 1025,
+    "demo_slots": 600,
+    "last_update_ids": {
+      "actor_env": 999,
+      "actor_env_intvn": 99
+    },
+    "metrics": {
+      "actor": {
+        "actor_loss": 0.11936025321483612,
+        "entropy": -0.4850672483444214,
+        "temperature": 0.009992517530918121
+      },
+      "actor_lr": 0.0003000000142492354,
+      "critic": {
+        "critic_loss": 0.09582012891769409,
+        "predicted_qs": -0.15237826108932495,
+        "rewards": 0.0,
+        "target_qs": -0.10186871886253357
+      },
+      "critic_lr": 0.0003000000142492354,
+      "temperature": {
+        "temperature_loss": 0.04018605500459671
+      },
+      "temperature_lr": 0.0003000000142492354
+    },
+    "checkpoint_step": 9
+  },
+  "saved_transitions": 1000,
+  "time_limit_boundaries": 25,
+  "correction_transitions": 100,
+  "correction_frame_samples": 200,
+  "restored_optimizer_step": 20,
+  "audit_steps": 1000,
+  "finished_utc": "2026-09-10T04:08:08.139642+00:00"
+}
