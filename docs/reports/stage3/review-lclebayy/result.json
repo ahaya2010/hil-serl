@@ -1,0 +1,3523 @@
+{
+  "status": "passed",
+  "started_utc": "2026-09-10T05:29:24.353902+00:00",
+  "run": "/mnt/training-model/algorithm/zhichao.wang/workspace/hil-serl/docs/reports/stage3/runs/review-lclebayy",
+  "report_dir": "/mnt/training-model/algorithm/zhichao.wang/workspace/hil-serl/docs/reports/stage3/review-lclebayy",
+  "phases": [
+    {
+      "name": "unit",
+      "started_utc": "2026-09-10T05:29:24.524408+00:00",
+      "command": [
+        "/opt/conda/envs/hilserl/bin/python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_stage3.py",
+        "-v"
+      ],
+      "status": "passed",
+      "finished_utc": "2026-09-10T05:29:27.794062+00:00",
+      "elapsed_s": 3.26965753082186
+    },
+    {
+      "name": "collect",
+      "started_utc": "2026-09-10T05:29:27.794404+00:00",
+      "command": [
+        "/opt/conda/envs/hilserl/bin/python",
+        "-B",
+        "scripts/stage3_pipeline.py",
+        "collect",
+        "--run-dir",
+        "/mnt/training-model/algorithm/zhichao.wang/workspace/hil-serl/docs/reports/stage3/runs/review-lclebayy"
+      ],
+      "status": "passed",
+      "finished_utc": "2026-09-10T05:33:42.453016+00:00",
+      "elapsed_s": 254.65862244274467
+    },
+    {
+      "name": "bc",
+      "started_utc": "2026-09-10T05:33:42.453611+00:00",
+      "command": [
+        "/opt/conda/envs/hilserl/bin/python",
+        "-B",
+        "scripts/stage3_pipeline.py",
+        "bc",
+        "--run-dir",
+        "/mnt/training-model/algorithm/zhichao.wang/workspace/hil-serl/docs/reports/stage3/runs/review-lclebayy"
+      ],
+      "status": "passed",
+      "finished_utc": "2026-09-10T05:34:55.433181+00:00",
+      "elapsed_s": 72.97958573326468
+    },
+    {
+      "name": "classifier",
+      "started_utc": "2026-09-10T05:34:55.433802+00:00",
+      "command": [
+        "/opt/conda/envs/hilserl/bin/python",
+        "-B",
+        "scripts/stage3_pipeline.py",
+        "classifier",
+        "--run-dir",
+        "/mnt/training-model/algorithm/zhichao.wang/workspace/hil-serl/docs/reports/stage3/runs/review-lclebayy"
+      ],
+      "status": "passed",
+      "finished_utc": "2026-09-10T05:35:26.641103+00:00",
+      "elapsed_s": 31.20731522142887
+    }
+  ],
+  "git_commit": "2554c1a12000243f74dd4ddbb89894bee6b0ba5e",
+  "scope": "MuJoCo rigid peg; offline BC and visual classifier; no real robot",
+  "source_sha256": {
+    "environment/constraints-server.txt": "ba6a56abd2f9b9c1205704fad1b79a6af75494e8948a427f534bf30138189c9a",
+    "environment/requirements-server.lock.txt": "4888fd6233691d5a809fd4aa4a110e67678d67e93315b280da2daee98a402470",
+    "environment/requirements-sim.txt": "5055e5663a9188da38752bc8930179ea6cf0fd9a7f0d5e271e9814a0f034bb2e",
+    "examples/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "examples/experiments/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "examples/experiments/config.py": "124d6a16424e17964ebef46eaf74ace1cf186367584e6b09ec06d929c1b8c2d0",
+    "examples/experiments/egg_flip/config.py": "f4b2a1e12977e24280cf9e84a51e614ba1970289beb63743e9b429bd82f5e6cc",
+    "examples/experiments/egg_flip/wrapper.py": "151158f7f3a11f12aec60e3e9180b2b9cea3fd74c0cdbde78e9179c37e1afe81",
+    "examples/experiments/mappings.py": "bfd884be53bd3d68ec56f9abb887bf1d3218b2575f1c535e5bb72b60a6bca62e",
+    "examples/experiments/nubelax_mock/__init__.py": "220b49341b58e5c07415f2e3780d761c46b10bee102b88f3cc04351a4d29f730",
+    "examples/experiments/nubelax_mock/config.py": "17da255e97b79fa541a105382a410b1ec294b1a2aa48b3c397c23bad01a9564a",
+    "examples/experiments/nubelax_sim/__init__.py": "02f658fd6822a71e6e872b4d547eec0c12b1b4b081385ad87ac8f572fb50c67c",
+    "examples/experiments/nubelax_sim/config.py": "4bf37c157423d47443fc2df212591df0926c90e151402f96d1632cd19f3f14f0",
+    "examples/experiments/object_handover/config.py": "7e77ece980c6a6af7eec586c4a7f7714d40c944bcf7067864f4bc460d5a40d03",
+    "examples/experiments/object_handover/wrapper.py": "709483522c72e0f1ec4dffe167afaf37fb0b80b435caff568373a1c8a5d0a2d2",
+    "examples/experiments/ram_insertion/config.py": "f9759a28925246e6f66bc8a6654c3cf3394f852754e4ace80aa1dc60eb0bf642",
+    "examples/experiments/ram_insertion/wrapper.py": "4612c4f530b1dc3d2daf9b618e46ece5c39601e6b065fc6cb98cbcf3358d67a9",
+    "examples/experiments/usb_pickup_insertion/config.py": "6bea112b43ec2f81e356df5336975ad503ebe76d729959b200572d27a7aed109",
+    "examples/experiments/usb_pickup_insertion/wrapper.py": "727450cd897b55777165093422bc156834a6a7ab2d508f9ae121ad061c0e53a0",
+    "examples/record_demos.py": "3ff25b1f87e1e5b789b5b437396de9ff63540e9fa73d2983fa856706bc497448",
+    "examples/record_success_fail.py": "5537773f1362f66b6aff88e10ce535bac52e22f20aaeae98011add307f395b04",
+    "examples/train_bc.py": "cdc0c456f50d419aa5f7151e1d67aa330ab556ef79c937b5fce5e9af009f5d2e",
+    "examples/train_hgdagger.py": "57791c31145c194ad3fbd63b396e4bf9732bc36e22a8d197ae8a63293cb05564",
+    "examples/train_reward_classifier.py": "02a663a3e41ac65b62bbce9789f7f3ca0264fb15b95619939a73f2bbed94b2ef",
+    "examples/train_rlpd.py": "385ff5047fb18b5025b2a0d2af9734aa3a26c5358e9809ad21308094f33486f8",
+    "scripts/audit_stage2.py": "05a7bd081116b507797ef36c2fc8665428ea7a3f08630e07856880b122a37cf7",
+    "scripts/stage3_pipeline.py": "a335006e3d7f7670fb63e072b4e4ee6d87f2968d42e991291caea01e02e1897b",
+    "scripts/verify_stage1.py": "2bb5190bbfc4a61155c9ca6c8401a1529b2c6b46f5ba159ba71f31482a0d7e99",
+    "scripts/verify_stage2.py": "646100d90589c15acb173717170bd1e14fd5bec33452360c601e74dc3a9b4d7b",
+    "scripts/verify_stage3.py": "ea4b600aae4562adc51ee6ed0ee94264340add673289cba7e48b1211d176ecbe",
+    "serl_launcher/requirements.txt": "e2848845a7ff8266b798fe7b57737bd309c7ecf4b7f6911b25eb230c212fcb30",
+    "serl_launcher/serl_launcher/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "serl_launcher/serl_launcher/agents/__init__.py": "98d26e8444481af5001e0a8559974f7e650b555e8e8dc6490d431ab1b308120a",
+    "serl_launcher/serl_launcher/agents/continuous/bc.py": "331ce44c126552a418f56ca66fecbec6bd84ac4d20ddf8b5ca8370c8c2dd03db",
+    "serl_launcher/serl_launcher/agents/continuous/sac.py": "11ef6e9f312d0d39272e93f40a1ae28b6ae5e52bc332424327f0a47617e967f8",
+    "serl_launcher/serl_launcher/agents/continuous/sac_hybrid_dual.py": "0c307d5c60424f2ffac072e6d0ccfffd8f6ed03b6f9bdc64c4cbe0a546d868a9",
+    "serl_launcher/serl_launcher/agents/continuous/sac_hybrid_single.py": "543464c282a130d1ed3bbfbd065103c919ffd94d00a44703e79478e1416c3f36",
+    "serl_launcher/serl_launcher/common/common.py": "df499e5618834328f74e4e758b480f9d7104b3e4a142b95c8d8c322f12e9b3e6",
+    "serl_launcher/serl_launcher/common/encoding.py": "8363374917ef584f1c78687ad92e4e2e65f6f625fc42e0819ffb20f50c6c6c1b",
+    "serl_launcher/serl_launcher/common/evaluation.py": "cfb295ca3df0b18e0e7aab63c9fa79d3da649640e14fc87bf01b3b9a1dd91d57",
+    "serl_launcher/serl_launcher/common/optimizers.py": "231b0753a66a6e61d93dde671a724068c594c6b7977bd16b24ac711b99e5c692",
+    "serl_launcher/serl_launcher/common/typing.py": "6da000bef2db4ea764cd4eca6b68da8df6eeb958f205fb080a748ce8d0aadcf4",
+    "serl_launcher/serl_launcher/common/wandb.py": "0ddfcf263eac386eabcb4bb0d6b943f66000c19d60c62ad774b06e9032885ec1",
+    "serl_launcher/serl_launcher/data/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "serl_launcher/serl_launcher/data/data_store.py": "67233694d3ea241fd05c33ae38bc3170da94d48275f4ef66ddb90fce421744d1",
+    "serl_launcher/serl_launcher/data/dataset.py": "30a9cd1f89eb40d1aed9e02f9cd416931a0989ca4f0e1aa3799122b49623e33a",
+    "serl_launcher/serl_launcher/data/memory_efficient_replay_buffer.py": "abf398353e6f43dedb9f3e7566494e7404edd25c62a5fee60b2fdeb5389f5814",
+    "serl_launcher/serl_launcher/data/replay_buffer.py": "5ab0cdfef677e913e96fde825c0ea21906026d0abd59d33e140579a411f33d05",
+    "serl_launcher/serl_launcher/networks/actor_critic_nets.py": "8f69e5963234822c6dcc023051710c9c0b72fef6a946e0a91c2cd6f8eded1723",
+    "serl_launcher/serl_launcher/networks/classifier.py": "fd9af0a1a17eefc5852b70f5e86dd5d41ca2d172607fd790cc3773a3c2692d31",
+    "serl_launcher/serl_launcher/networks/lagrange.py": "71cf2cae25a44867cdbf15e2bfe39dd79be59d1ccd8034b2a8363296700ebe35",
+    "serl_launcher/serl_launcher/networks/mlp.py": "8d48b0a191908d15a3bd977acce7f2012b683f2b73948a350d18b436dd7ea8d8",
+    "serl_launcher/serl_launcher/networks/reward_classifier.py": "cea716eb0470a74e8a6355ae43db0b7ae376fa44e000a2b35c7f8e28571d3ce2",
+    "serl_launcher/serl_launcher/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "serl_launcher/serl_launcher/utils/jax_utils.py": "3af120fb4b04c179659cf5c7bcc1565ac914498a7caf162e32cf5baf458c31d4",
+    "serl_launcher/serl_launcher/utils/launcher.py": "d342d1b0ea01409e703913d78de11fbe77bf646b222203d70118b2ded2075211",
+    "serl_launcher/serl_launcher/utils/logging_utils.py": "04e74ddae4b356669c85a12904ff7ed4b692e5f0450e3587f6c54ef844aa800b",
+    "serl_launcher/serl_launcher/utils/stage_runtime.py": "c6fef3ca8ae89fbd39e3826c51f41a3e6d9ad6197aff08d36c2d39052ccbc9e2",
+    "serl_launcher/serl_launcher/utils/timer_utils.py": "f00e2796b70cd6b3d7f584f39a846b254eada3ff720f55b298931aa8c93e31ae",
+    "serl_launcher/serl_launcher/utils/tools.py": "0597888976713b827e63458db08437ca57e3a4359795fa7c58cf853853b8bd6a",
+    "serl_launcher/serl_launcher/utils/train_utils.py": "46b7eaec3d98f60519a74184f20969eb1ac8ccc754fa0276af613183fd210d9c",
+    "serl_launcher/serl_launcher/vision/__init__.py": "34ca158f934f964ed0028be9820d7e19549f2064bc68984594628df6492c0cf9",
+    "serl_launcher/serl_launcher/vision/data_augmentations.py": "f99fa8eae7e95d0ee2a39850f2ce5056a7cd13a070425adc67829d76747149a4",
+    "serl_launcher/serl_launcher/vision/film_conditioning_layer.py": "c36a370bf75692902e4233889ec0732296594ce2f714dc2ca8e75b76111c896a",
+    "serl_launcher/serl_launcher/vision/resnet_v1.py": "5582fb42145da35eceaaaf058758f9a6f850bfb1ea1c278a1b14526d4608c7bd",
+    "serl_launcher/serl_launcher/vision/spatial.py": "031944b90195adf57cb72d52ac1d928535e2b1a0d9c54dfdf2c6969b4f19d55d",
+    "serl_launcher/serl_launcher/wrappers/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "serl_launcher/serl_launcher/wrappers/chunking.py": "0148ffa641b129b73e80c009a6b02e05efa76e8b59e0970a43c585402aaebdea",
+    "serl_launcher/serl_launcher/wrappers/norm.py": "9c397bc4e4b5768c66e01d7a025112c46c45091e4f5a48d66362ce769d28176e",
+    "serl_launcher/serl_launcher/wrappers/remap.py": "f334c6d81e80cf4bd4212b3255458aa245a1aad01175ebae3d9cd927063ef3bf",
+    "serl_launcher/serl_launcher/wrappers/serl_obs_wrappers.py": "51837e124fa6c35bdd87f3c65abcf37c53aa508f6fca0197052fc45bc225b4ff",
+    "serl_launcher/serl_launcher/wrappers/video_recorder.py": "cc8e192bee264d3b19470115d9ef24692c3d1310f21ea96941e41ce075cfe8de",
+    "serl_launcher/serl_launcher/wrappers/video_wrapper.py": "c419067ff497be04ae612974b9a21df1ec4c11338262ea4009c96fc8fe11fcf0",
+    "serl_launcher/setup.py": "943e072981e4861797bbfb5cd4d7cf14841dc1f554f59298fe158782b28efefc",
+    "serl_robot_infra/egg_flip_controller/CMakeLists.txt": "160ec068bd9f2af099b602b01ebd988cbbe14f446828bd45cc1757059a3e84ba",
+    "serl_robot_infra/egg_flip_controller/egg_flip_controller_plugin.xml": "48391260b8dbd8d7ee368314539893ab7e85e9a5af77f03f72d298ae9ac84fa5",
+    "serl_robot_infra/egg_flip_controller/package.xml": "fdebea36275c5950ee50588791e01c6a7b6d5a54ea72a209f71129629e4090be",
+    "serl_robot_infra/egg_flip_controller/requirements.txt": "447fe82342778ececed90db84c27c89a0007464cbe83ccc5f18add9b61246dea",
+    "serl_robot_infra/franka_env/__init__.py": "bb4328d1a69156c4132382acf8aa4bf6a769cf2e7b6736da9e5f90dbc3426b68",
+    "serl_robot_infra/franka_env/camera/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "serl_robot_infra/franka_env/camera/multi_video_capture.py": "8dad770702acab1ffb6fe9f1360b3c491c675f4349818fb449a4cd7736301573",
+    "serl_robot_infra/franka_env/camera/rs_capture.py": "b11de0b8c3ca2cbde4a491e32c65e91684e2de56f4dceb987a0f56599a1264d4",
+    "serl_robot_infra/franka_env/camera/video_capture.py": "09644a22b33874ce06b87c6b96d7db20a62c18ec69691e2398184c67313ab195",
+    "serl_robot_infra/franka_env/envs/__init__.py": "8c1b85ddd155f5c64cac23596f49044349ed1ef2d9283e84d0343303c10f647f",
+    "serl_robot_infra/franka_env/envs/dual_franka_env.py": "6d759b7022fb7410e83158cce27ea8e2e2bf1230f92296c29b76bf10963707b7",
+    "serl_robot_infra/franka_env/envs/franka_env.py": "44d68a2773da102bf39606ae3946757d17b473554bd6bd7cd0f8e200576c8d5f",
+    "serl_robot_infra/franka_env/envs/franka_wrench_env.py": "b66199a4d4280d9806400042f3db552053790595d9c42bc062c378bc8f349d2c",
+    "serl_robot_infra/franka_env/envs/relative_env.py": "7fb29caf4671ba2ae127b6e904b5ceabb6faa298ca5915a704c12969409789bb",
+    "serl_robot_infra/franka_env/envs/wrappers.py": "afdf243f4bae3176f8bc1d58bd84089680dfbe41e1c5012874942454e8c49d0e",
+    "serl_robot_infra/franka_env/spacemouse/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "serl_robot_infra/franka_env/spacemouse/pyspacemouse.py": "73e2e7989d3dd57ea8d7332557a08fc22dd2d2a9bacaf7cdb4364a97dfad4907",
+    "serl_robot_infra/franka_env/spacemouse/spacemouse_expert.py": "ab560c63bc7589fe6db214f6c51c91bdafeb59e11ce7ffb21417a7fb4370a79e",
+    "serl_robot_infra/franka_env/spacemouse/spacemouse_test.py": "ae443f7bb393864c500a441a6635d86b9a2dda3dba2a63dde257dd97b417f9a8",
+    "serl_robot_infra/franka_env/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "serl_robot_infra/franka_env/utils/rotations.py": "5e14a2a7c652ef5415d8835658beded31c9e607a898d561eb0532fd5e95bd4d9",
+    "serl_robot_infra/franka_env/utils/transformations.py": "d8666b8354498a63d06607034cd54535e969506bfc614d373e573717404b2c3c",
+    "serl_robot_infra/nubelax/__init__.py": "db75babb936e7742eebee8c00f32801d4bee9b9e64dcd3ca90f74635bcbce14e",
+    "serl_robot_infra/nubelax/assets/peg_in_hole.xml": "4159aa83b61c61eac238c5b0778b1cae5035a4da5cdbdd8729455f1f73e78ec9",
+    "serl_robot_infra/nubelax/env.py": "14e781e200df40b65d6fe8a9f296e7e7b580562570532cbdd67d4d8c720b2f7a",
+    "serl_robot_infra/nubelax/mock_server.py": "1ce8ab5b98f5d20445d4b7bc577ec9909cd025a6112099d08e069f0d5b26a783",
+    "serl_robot_infra/nubelax/sim_env.py": "57254a74d6f27b09e5dfe0f22f4fdf7400b7879448e34cc850ad577afd1c7851",
+    "serl_robot_infra/robot_servers/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "serl_robot_infra/robot_servers/franka_eggflip_server.py": "27e4ee425b66eb1fc239f71b3a36dd4f96af91fbd641952112981d4ab588d5e2",
+    "serl_robot_infra/robot_servers/franka_gripper_server.py": "44efee9b3b232ec7744c52f39af682e0a1fa771d127ba6d442d96b63b8173ee6",
+    "serl_robot_infra/robot_servers/franka_server.py": "03afb14ffbb95e17890eb75d44441458747e2ddb27e64c8c622febb63523b339",
+    "serl_robot_infra/robot_servers/gripper_server.py": "e56383660745a06834d29accf5addc92408347d0244a6b323e13414a80aee33b",
+    "serl_robot_infra/robot_servers/robotiq_gripper_server.py": "be2051c670d1737120efce8f6ef3fa3c6b5a7459fbdb07fd4a2a684e94c4d3d8",
+    "serl_robot_infra/setup.py": "dcce7c23d9ba04f9db080ece44752df21fd1d2cd9350761994beb1d17a959aa6",
+    "tests/test_stage2.py": "4874982e9cebd14a06545af1cbd760e6242a5561c4f0ffd013cfe3d811524f75",
+    "tests/test_stage3.py": "eb808fd3f9f32562ca5d9dd0a3af33df57fbb221ca9a5b02156218c21b580980"
+  },
+  "collection": {
+    "episodes": 360,
+    "transitions": 28488,
+    "successes": 303,
+    "failures": 57,
+    "contact_episodes": 60,
+    "elapsed_seconds": 254.08071668446064
+  },
+  "bc": {
+    "updates": 1000,
+    "checkpoint_restored": true,
+    "validation_mse_before": 7.006402015686035,
+    "validation_mse_after": 0.18293717503547668,
+    "train_episodes": 240,
+    "validation_episodes": 60,
+    "train_transitions": 15279,
+    "independent_rollouts": [
+      {
+        "seed": 10000,
+        "success": false,
+        "reason": "time_limit",
+        "peak_force_n": 29.75035696021583,
+        "elapsed_s": 3.6078506344929338
+      },
+      {
+        "seed": 10001,
+        "success": false,
+        "reason": "time_limit",
+        "peak_force_n": 0.0,
+        "elapsed_s": 1.290389884263277
+      },
+      {
+        "seed": 10002,
+        "success": false,
+        "reason": "time_limit",
+        "peak_force_n": 22.176818874849495,
+        "elapsed_s": 1.9867974370718002
+      },
+      {
+        "seed": 10003,
+        "success": false,
+        "reason": "time_limit",
+        "peak_force_n": 0.0,
+        "elapsed_s": 1.2462248792871833
+      },
+      {
+        "seed": 10004,
+        "success": false,
+        "reason": "time_limit",
+        "peak_force_n": 0.0,
+        "elapsed_s": 1.2662162464112043
+      },
+      {
+        "seed": 10005,
+        "success": false,
+        "reason": "time_limit",
+        "peak_force_n": 0.0,
+        "elapsed_s": 1.247479761019349
+      },
+      {
+        "seed": 10006,
+        "success": false,
+        "reason": "time_limit",
+        "peak_force_n": 28.024139957437196,
+        "elapsed_s": 1.9091258672997355
+      },
+      {
+        "seed": 10007,
+        "success": false,
+        "reason": "time_limit",
+        "peak_force_n": 0.0,
+        "elapsed_s": 1.1506784055382013
+      },
+      {
+        "seed": 10008,
+        "success": false,
+        "reason": "time_limit",
+        "peak_force_n": 27.928161310597208,
+        "elapsed_s": 1.627995789051056
+      },
+      {
+        "seed": 10009,
+        "success": false,
+        "reason": "time_limit",
+        "peak_force_n": 19.910508405254163,
+        "elapsed_s": 1.4341767579317093
+      },
+      {
+        "seed": 10010,
+        "success": false,
+        "reason": "time_limit",
+        "peak_force_n": 0.0,
+        "elapsed_s": 1.1431961301714182
+      },
+      {
+        "seed": 10011,
+        "success": false,
+        "reason": "time_limit",
+        "peak_force_n": 0.0,
+        "elapsed_s": 1.14584740716964
+      },
+      {
+        "seed": 10012,
+        "success": false,
+        "reason": "time_limit",
+        "peak_force_n": 0.0,
+        "elapsed_s": 1.1466448856517673
+      },
+      {
+        "seed": 10013,
+        "success": false,
+        "reason": "time_limit",
+        "peak_force_n": 0.0,
+        "elapsed_s": 1.1421948354691267
+      },
+      {
+        "seed": 10014,
+        "success": false,
+        "reason": "time_limit",
+        "peak_force_n": 20.567426308876563,
+        "elapsed_s": 1.3726589707657695
+      },
+      {
+        "seed": 10015,
+        "success": false,
+        "reason": "time_limit",
+        "peak_force_n": 0.0,
+        "elapsed_s": 1.1439276244491339
+      },
+      {
+        "seed": 10016,
+        "success": false,
+        "reason": "time_limit",
+        "peak_force_n": 25.99487567108943,
+        "elapsed_s": 1.6797450045123696
+      },
+      {
+        "seed": 10017,
+        "success": false,
+        "reason": "time_limit",
+        "peak_force_n": 24.3504011751306,
+        "elapsed_s": 1.4020179584622383
+      },
+      {
+        "seed": 10018,
+        "success": false,
+        "reason": "time_limit",
+        "peak_force_n": 21.306356034352657,
+        "elapsed_s": 1.4191630640998483
+      },
+      {
+        "seed": 10019,
+        "success": false,
+        "reason": "time_limit",
+        "peak_force_n": 0.0,
+        "elapsed_s": 1.1536893118172884
+      }
+    ],
+    "rollout_successes": 0,
+    "total_elapsed_s": 67.04565985873342
+  },
+  "classifier": {
+    "updates": 500,
+    "train_positive": 242,
+    "train_negative": 6336,
+    "validation_positive": 61,
+    "validation_negative": 1584,
+    "precision": 0.9523809523809523,
+    "recall": 0.9836065573770492,
+    "accuracy": 0.9975683890577508,
+    "confusion": {
+      "tp": 60,
+      "fp": 3,
+      "fn": 1,
+      "tn": 1581
+    },
+    "checkpoint_restored": true,
+    "threshold": 0.5,
+    "split": "by episode before sampling",
+    "elapsed_s": 27.573646483011544
+  },
+  "artifact_files": {
+    "docs/reports/stage3/runs/review-lclebayy/bc-checkpoints/checkpoint_1000/_CHECKPOINT_METADATA": {
+      "bytes": 92,
+      "sha256": "7cdb3b5cc0deb14d4eb00964059d51e31f3a78b049bed5261fc556e721d95a00"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-checkpoints/checkpoint_1000/_METADATA": {
+      "bytes": 129932,
+      "sha256": "272712efeefb379662dc451e29fd0660f0315ca8924a7670ddd42dfae8af5ae6"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-checkpoints/checkpoint_1000/_sharding": {
+      "bytes": 49501,
+      "sha256": "b68d9a398d9809c7cd6847791b06c800048d9c04c10d0d0eaee9b57d66ad84ee"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-checkpoints/checkpoint_1000/d/f156ea3cfd17ec4a3cddef2724eb0691": {
+      "bytes": 14297,
+      "sha256": "e0e45b479148e530a641c9a354b25754f9fe466ffaee4a51e77eed23a6dbd5df"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-checkpoints/checkpoint_1000/manifest.ocdbt": {
+      "bytes": 117,
+      "sha256": "71c33ca6e854a1c174954d22d5deb8367aee6a42b20e42e599b88c762c0ebf19"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-checkpoints/checkpoint_1000/ocdbt.process_0/d/32c5eca74bcd56fc9b0b19138b01d3ca": {
+      "bytes": 53305675,
+      "sha256": "3bcff8dc10752239feee3ffe9405d88a7aab2535197ca06235e77e3142ce6c41"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-checkpoints/checkpoint_1000/ocdbt.process_0/d/336cc55313eb174e1ac0c7da1c60c754": {
+      "bytes": 11725737,
+      "sha256": "ecbe231eddc6c7504bb10aa01cd4561e3ff40d93a35d4f4faf895562de129841"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-checkpoints/checkpoint_1000/ocdbt.process_0/d/4443933d5cdcd512b7573cb05c2d2dc9": {
+      "bytes": 1203,
+      "sha256": "71dd14f42b50c740f12264d5c81514b16a4cf591ba0c494ec4a54a55bb10d226"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-checkpoints/checkpoint_1000/ocdbt.process_0/d/96df3b9486391b2bcb3d8593c8ceb40e": {
+      "bytes": 12703,
+      "sha256": "d00ee1bdd2ead3f5474269749ef34df0b0ba3a48bd5f6b5005abfe881b538494"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-checkpoints/checkpoint_1000/ocdbt.process_0/d/aa0d87aa55f0209be0b34eb95a5f5f42": {
+      "bytes": 226,
+      "sha256": "6187f0d970e7a12d0f557bbd2700f21c368b973771000b9ab62408fdd7127109"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-checkpoints/checkpoint_1000/ocdbt.process_0/d/d298f89cba18b79ba36253440713478d": {
+      "bytes": 1076,
+      "sha256": "5d204217e65f519f7f4a4b1d517020655a9ba245d43b53aaf44b0246ffddb50b"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-checkpoints/checkpoint_1000/ocdbt.process_0/d/e676dba57096c91cbb16180bb5d9d519": {
+      "bytes": 1244,
+      "sha256": "e743d938d5473b12a5f9e707b119fc3738ec650dd1afc74956f442d1bc26d3e4"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-checkpoints/checkpoint_1000/ocdbt.process_0/manifest.ocdbt": {
+      "bytes": 383,
+      "sha256": "ec5d6a5ed917b6a1e4c8032a82b8425e6364f28ae0e3cc694a9f75cf9fc8539c"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-checkpoints/checkpoint_500/_CHECKPOINT_METADATA": {
+      "bytes": 92,
+      "sha256": "405f2266ad39b018e97853f59edb81d0cfa2d2ce06f0f539457ff08439a0c215"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-checkpoints/checkpoint_500/_METADATA": {
+      "bytes": 129932,
+      "sha256": "272712efeefb379662dc451e29fd0660f0315ca8924a7670ddd42dfae8af5ae6"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-checkpoints/checkpoint_500/_sharding": {
+      "bytes": 49501,
+      "sha256": "b68d9a398d9809c7cd6847791b06c800048d9c04c10d0d0eaee9b57d66ad84ee"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-checkpoints/checkpoint_500/d/19a02e5c3d8d5f0f9e1e63ff199d5900": {
+      "bytes": 14296,
+      "sha256": "21631aed414ef5fb5dead4fa2e6e5c0615f0ab9a43c939ea98dbcecad52c8e12"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-checkpoints/checkpoint_500/manifest.ocdbt": {
+      "bytes": 117,
+      "sha256": "1b0c25813a3d6a73fc7da7728e47ecd8ce9dc445bd538b4e67eb2adbfb6263ab"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-checkpoints/checkpoint_500/ocdbt.process_0/d/07ea49fc9b26a5fd337335dd90333190": {
+      "bytes": 37555081,
+      "sha256": "d017ec573061cbff7c875d8a6c433c5d66e7770ed94e780605b3a58882a1ffaa"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-checkpoints/checkpoint_500/ocdbt.process_0/d/1e0943e672cb2ec74ff4e0b397a9c407": {
+      "bytes": 27478052,
+      "sha256": "b2e3f87ae3901c1515b1aeabf968ceb8a14557fc496d98ecc5577929630982f8"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-checkpoints/checkpoint_500/ocdbt.process_0/d/22ee1d2378ebe35695276f57fa9517e4": {
+      "bytes": 171,
+      "sha256": "4322e96cd3829e98d2a117a6ec7128cdaa27f5f3a65c63fc53133c63c1413e9b"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-checkpoints/checkpoint_500/ocdbt.process_0/d/c107b4ae4d41b4a48a7d8d008ce18efe": {
+      "bytes": 12690,
+      "sha256": "0e25b163c0662169311acc0f5411055286a712d09105bd8b0f93150de7685ce5"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-checkpoints/checkpoint_500/ocdbt.process_0/d/f944030f209944c9154648e91003e039": {
+      "bytes": 1156,
+      "sha256": "e478162ae32ddb61eaaf2719a2be56f48c42472932b3dfdfd74dab95baf61a59"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-checkpoints/checkpoint_500/ocdbt.process_0/manifest.ocdbt": {
+      "bytes": 314,
+      "sha256": "2fc37bab8f77fd0ead82928b2a636d048da915112e8df82ba118fd51e849bec8"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-final/checkpoint_1000/_CHECKPOINT_METADATA": {
+      "bytes": 92,
+      "sha256": "caebaed5de29016fc799812f5ec9bf6c7159ebd7d0995fca7da24bf2c9ec0d69"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-final/checkpoint_1000/_METADATA": {
+      "bytes": 129932,
+      "sha256": "272712efeefb379662dc451e29fd0660f0315ca8924a7670ddd42dfae8af5ae6"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-final/checkpoint_1000/_sharding": {
+      "bytes": 49501,
+      "sha256": "b68d9a398d9809c7cd6847791b06c800048d9c04c10d0d0eaee9b57d66ad84ee"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-final/checkpoint_1000/d/69462fd3e01146453c2219e94f404ae7": {
+      "bytes": 14254,
+      "sha256": "ce82b7be09b938836e8e2b73628360441b1d73e29f271f1d6148787dc4989afd"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-final/checkpoint_1000/manifest.ocdbt": {
+      "bytes": 117,
+      "sha256": "50e0e99cc91506a01591050c4a62489636f049ed21474f6bcf7e91e665c2ceb1"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-final/checkpoint_1000/ocdbt.process_0/d/3c49c60a3308865f284128daa237454e": {
+      "bytes": 171,
+      "sha256": "4322e96cd3829e98d2a117a6ec7128cdaa27f5f3a65c63fc53133c63c1413e9b"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-final/checkpoint_1000/ocdbt.process_0/d/59a303c7b66d3c1f54383287c35452ce": {
+      "bytes": 11723811,
+      "sha256": "ac6c6092e6c7465140d6163867140a1d4ae5f6580ea579a604f630dd12f538e2"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-final/checkpoint_1000/ocdbt.process_0/d/8eb6b48c46788a2d3172d31d521e88ce": {
+      "bytes": 1245,
+      "sha256": "933906b0c603a484eff129893570b073d11bb070014aefaedc33cfff6c5f2707"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-final/checkpoint_1000/ocdbt.process_0/d/dcbb78be26295fe2792528ffafe996d6": {
+      "bytes": 53319073,
+      "sha256": "81468208888de6ed2286c006d496480dbb73a0e7da5d1e479fe03358f1be02be"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-final/checkpoint_1000/ocdbt.process_0/d/dcf194e467a8d1d3c0afdce72e97aed1": {
+      "bytes": 1244,
+      "sha256": "e743d938d5473b12a5f9e707b119fc3738ec650dd1afc74956f442d1bc26d3e4"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-final/checkpoint_1000/ocdbt.process_0/d/ef467bbf3891faaa454425195c21d5d9": {
+      "bytes": 1076,
+      "sha256": "5d204217e65f519f7f4a4b1d517020655a9ba245d43b53aaf44b0246ffddb50b"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-final/checkpoint_1000/ocdbt.process_0/manifest.ocdbt": {
+      "bytes": 344,
+      "sha256": "381442381f33520baa6554e9dd2dd07e25497cbc147dafa369d72bc81d96fda1"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc-wall-clock.jsonl": {
+      "bytes": 4596,
+      "sha256": "319ff1b744a3b810b73f63104d4481d8df3c077ad599c73ef4dd9f5ff76cad56"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/bc.json": {
+      "bytes": 3514,
+      "sha256": "2bd917c85b6b2e55921b77fb3c7ca9096da0c9e82618dd6bc11ec86a9c9f2482"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/classifier-checkpoints/checkpoint_500/_CHECKPOINT_METADATA": {
+      "bytes": 92,
+      "sha256": "6b5ac58bd260261e043d5d0e65e9186cfc8debeae7234777e276862d5031055d"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/classifier-checkpoints/checkpoint_500/_METADATA": {
+      "bytes": 74494,
+      "sha256": "3b9d2b266920345cc9f9b0104c67024c2c45f9ccb8e83805accb8f3dfc380648"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/classifier-checkpoints/checkpoint_500/_sharding": {
+      "bytes": 28419,
+      "sha256": "43289a5ff5f0a9003f993412c93a66a6512ac397d593aee5003f23daf21558b6"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/classifier-checkpoints/checkpoint_500/d/3cdfddf988a7770a15ae425f55153aa5": {
+      "bytes": 30446,
+      "sha256": "b4567d812856a1eaad825553540f3f81cea3bbc763ed96c5606c989eaf4ad0d7"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/classifier-checkpoints/checkpoint_500/manifest.ocdbt": {
+      "bytes": 119,
+      "sha256": "480005ed1bd1dca5338e62f91ddfb996944a0a0fdafc552b87dbae874c076765"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/classifier-checkpoints/checkpoint_500/ocdbt.process_0/d/6037a872646d0c1bdc5e683374da41cd": {
+      "bytes": 1582351,
+      "sha256": "13ec08868e0b0449a13a07e12d4eeecc2e7df4368a2627eda00bc51f12e7ed95"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/classifier-checkpoints/checkpoint_500/ocdbt.process_0/d/625f3d7f75182bb1dd2816c7f07a9205": {
+      "bytes": 171,
+      "sha256": "4322e96cd3829e98d2a117a6ec7128cdaa27f5f3a65c63fc53133c63c1413e9b"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/classifier-checkpoints/checkpoint_500/ocdbt.process_0/d/7e61d0033ee753239b35087cc4f9e320": {
+      "bytes": 24527038,
+      "sha256": "0eb554a7f0ec1d1c215f6ab50bb45728856b7750b4b9e4998eb583f2ebbb09d1"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/classifier-checkpoints/checkpoint_500/ocdbt.process_0/d/eca0b3dcee287ed875355d296cc5c08e": {
+      "bytes": 17529075,
+      "sha256": "377dbde70cca1b365543b58a7d4c1b966291c54bf984f8d147fc71eee8262202"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/classifier-checkpoints/checkpoint_500/ocdbt.process_0/d/fb3e85496e95f633afbccd6bdcc3daa1": {
+      "bytes": 901,
+      "sha256": "a59c94413399a949d57210be60e3d7e757351bfa111fa04b4674bfc50a03b44a"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/classifier-checkpoints/checkpoint_500/ocdbt.process_0/manifest.ocdbt": {
+      "bytes": 318,
+      "sha256": "01c181e75b0731aff7539556c5caa2a3b70c808cab346c718802688ecf80336c"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/classifier-validation.json": {
+      "bytes": 224699,
+      "sha256": "c65ad981143897065f43f8ba988c4a75cc2d48746759fb01282ecba09eeeb2f6"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/classifier-wall-clock.jsonl": {
+      "bytes": 2031,
+      "sha256": "5758382a50ee3b935b2ee91ea9605113333e6dd97ec506ea2ca87203c602f95d"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/classifier.json": {
+      "bytes": 437,
+      "sha256": "2fb13c1d30a4adb00c9233fa34b5fb507d62030f7a186eb50c44039b70d5da30"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/collection.json": {
+      "bytes": 151,
+      "sha256": "3889f81d3ebdaeb2b455ce576570b4eaca5fc88914052e21154b1070284aadcc"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/dataset.json": {
+      "bytes": 161172,
+      "sha256": "5192d3886b56808e348d9c52d91f1c19be652869065eb7ccf81beb78ac506ecb"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0000.jsonl": {
+      "bytes": 148060,
+      "sha256": "83a8729413d1f2c818e59df0d19b7385e88eb03cf96755a2ee6b1d11ab777f63"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0000.npz": {
+      "bytes": 1570394,
+      "sha256": "f935d3c92ffd9ddff60b315387964de550db2e4b5de5ffeb0839a0868bfd85df"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0001.jsonl": {
+      "bytes": 63494,
+      "sha256": "fe325d617cfcd1c0cbefb913778f7a82866ae1ec1c16ad05149baa1047813ffc"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0001.npz": {
+      "bytes": 598471,
+      "sha256": "26ac5c9777b36d7e85d9a2e048196b43a1f51e8bc6d9f2d494987083ff41e3ec"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0002.jsonl": {
+      "bytes": 67319,
+      "sha256": "611890a9d6afb2cc462509d61ccf7199a3fd91be09b0497f099d24bf324de425"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0002.npz": {
+      "bytes": 640733,
+      "sha256": "50599c465571713efade35e21afc8e7bfbf3e757119c5fed7d1ee06bce8e0607"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0003.jsonl": {
+      "bytes": 65462,
+      "sha256": "2c8cda35974fe7f5c34b85ec2ddde17c5873af5b10f2301db78cef79e1da43a3"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0003.npz": {
+      "bytes": 617264,
+      "sha256": "c0a77cd0a0bd244d9584c4f0dfa1cf692c6a42d9fc490ffde2604fd334f0f907"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0004.jsonl": {
+      "bytes": 67384,
+      "sha256": "e29ace57a64e23de8f86174ae0bd91b737e64e80550a5cb41054f9258cc71930"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0004.npz": {
+      "bytes": 645334,
+      "sha256": "6c306295f608a0ba1f6fb151b01310cb5e099341637f25b8a6b961c7b6f97487"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0005.jsonl": {
+      "bytes": 67089,
+      "sha256": "2ddf8ba622c0f4100f950e30b103d0f36ee9e741e96ed4baded208e748563260"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0005.npz": {
+      "bytes": 641542,
+      "sha256": "9c3338af823c1a1548ddeeb6ec9ad3a09df3ebf8e0147bfa43effecb7a8f5747"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0006.jsonl": {
+      "bytes": 148655,
+      "sha256": "253d859916590f919c61d60fbd9d4382877e0134163962fc34016c2380d2dfa3"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0006.npz": {
+      "bytes": 1556760,
+      "sha256": "91eb851478c29decb1c3a7f4523438b43a9479ba2dfc5e0dd8c8608e52acb0c7"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0007.jsonl": {
+      "bytes": 65534,
+      "sha256": "7020145e0843291ab78084392d6f278a1a0dbaa5e764b0d74f87ddad4ccab3f2"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0007.npz": {
+      "bytes": 619618,
+      "sha256": "4b23116c5a4d9e1907a31ad1342d323ce4a217830ae0cedacd93de801a7be131"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0008.jsonl": {
+      "bytes": 62588,
+      "sha256": "60e1d75dac2d59ff8774e6e781adc77152010ef7cca7de39d77bc17aa5e1ec34"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0008.npz": {
+      "bytes": 586904,
+      "sha256": "dc72faf3caac4f58c293e5956382f2bd9a63b8a08af6edf6ceac131ba79925e7"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0009.jsonl": {
+      "bytes": 68526,
+      "sha256": "53ffa1de5d0a43d0d68e36caccfc5ffee970c14e5ff6125f477965edf77f0147"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0009.npz": {
+      "bytes": 652563,
+      "sha256": "406fc28530f6b646390c4b0ba996c602b9a5d68002b6c039daac135abd1a465e"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0010.jsonl": {
+      "bytes": 65456,
+      "sha256": "36d3baa4dcd629c39a6171395e1dc8bba801773e5857871e7b20ac476f920566"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0010.npz": {
+      "bytes": 626947,
+      "sha256": "78e15bfd0c6174b2a23c00d61557355d5485006ab6d11b60842aa1de1415d29c"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0011.jsonl": {
+      "bytes": 66193,
+      "sha256": "ed5c3efe176370f4c16e4e3ebe523039ba2feb97ebde7e1f76337845a0a79289"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0011.npz": {
+      "bytes": 630885,
+      "sha256": "54c25cf37a4c4a82e1492b940436462fc12237af11c562942a63bdf96cfabc0e"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0012.jsonl": {
+      "bytes": 147911,
+      "sha256": "90b67fe7aacb64123e316a985248998f2effe0b362395ff4642abf96ba20a5cd"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0012.npz": {
+      "bytes": 1529015,
+      "sha256": "dc3c1b85677a48767de292cfde10c613f7ef6c992a050dfb5a1df8657b3e2985"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0013.jsonl": {
+      "bytes": 69274,
+      "sha256": "61f3ef5cdc427ff2020b49cc7ace35d821c4784e1b02babbb3afc71aa4f4ad21"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0013.npz": {
+      "bytes": 662011,
+      "sha256": "8affd30680c51ea1338262474443ad218f1be2307b73f32c9e62de0003ddff9d"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0014.jsonl": {
+      "bytes": 62888,
+      "sha256": "00563631dc48e779a6bdee581863f929f666fcc7572faf07097218f4993fbd74"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0014.npz": {
+      "bytes": 593165,
+      "sha256": "1024e31c95432d78a43cbbcf304074f148571d226345b9a995c0f5559bf56b66"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0015.jsonl": {
+      "bytes": 64405,
+      "sha256": "d058b7ae5439dfefa8176edb0606bd683ee95ee8aa37e2158d1ac90ebe457c05"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0015.npz": {
+      "bytes": 610753,
+      "sha256": "6c9a43f092318dd9337afac175e180e4c16bfd4e8b28cbdbc0504f85c8ef1771"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0016.jsonl": {
+      "bytes": 65484,
+      "sha256": "2427168c2397240d082cb58b2ba664771e00ed041aae1ecce29971f77bbc8ea0"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0016.npz": {
+      "bytes": 620531,
+      "sha256": "f76d7b69a43a5552c82589a897c604d4a0444c882a241159b69cf6d46274d9fd"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0017.jsonl": {
+      "bytes": 59727,
+      "sha256": "7da98c5957e54623b127547f06cd7cd8068a7a268783aadfe232a9fb25b9999e"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0017.npz": {
+      "bytes": 561367,
+      "sha256": "0bf246b32b9f0a898a53d55fa8c770133dd838379d90ff5ca409607a1cb54301"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0018.jsonl": {
+      "bytes": 148087,
+      "sha256": "d0b95fb42319c80447ad8bed386993b9f93280027ad5ef8093fd0c8107d00738"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0018.npz": {
+      "bytes": 1556617,
+      "sha256": "c0a18a29c66333b66d1234f1b013342cc86960e4d6f7a780bf6ac2deefd955da"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0019.jsonl": {
+      "bytes": 62812,
+      "sha256": "0eda22e3f3a7d9b9618e205765fa1b2d3b5904d41e243eea26b5a2b98af58a52"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0019.npz": {
+      "bytes": 589362,
+      "sha256": "aed8998cae420173610a730476cf928130bc9d0883a168df08aee0223336b8dc"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0020.jsonl": {
+      "bytes": 68516,
+      "sha256": "1f395ea6ed3570e981da93e3a907cd11cf46aef105800faaec16920890286f43"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0020.npz": {
+      "bytes": 651281,
+      "sha256": "6df2c7146507162705f547dfcebc484a547787efe3beaddb4f4ea7618b0f8040"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0021.jsonl": {
+      "bytes": 66433,
+      "sha256": "c43af3aeee6d7835c5a4752d8ff39d1cd1fb7a71e48358b87fe858d5178a3eba"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0021.npz": {
+      "bytes": 633479,
+      "sha256": "d182a3854c152fb9573fe3b49389fee9ad20dfd07ea64e15ba7e1ba5ac6465bb"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0022.jsonl": {
+      "bytes": 64526,
+      "sha256": "284dedfe4fde53bc86206f89fef61e33653658d771f762cc43f5e693997b2aad"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0022.npz": {
+      "bytes": 608287,
+      "sha256": "d4e11c1c633689deb5268841e26dabec9c49e0e0d8d26295117a20b76ff15275"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0023.jsonl": {
+      "bytes": 64469,
+      "sha256": "868b6d41800ddf1a680d88f07f3870743ed17b6cf7a08effc15e873612bfd1a2"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0023.npz": {
+      "bytes": 611062,
+      "sha256": "e698cca6a7bd89679925a9f3623e2e99783d68e4f6fd6b2b4ee79ee43c5da2df"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0024.jsonl": {
+      "bytes": 82253,
+      "sha256": "a81fc1e4aa2a3d7c48f92f78f965b3cfa37c15d044f33f57d71f8e537a56de52"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0024.npz": {
+      "bytes": 869708,
+      "sha256": "0a9441d9b96253641aed97e72550bb94673077212bccbfc7dc385f2c368cde22"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0025.jsonl": {
+      "bytes": 66218,
+      "sha256": "e21977ac3d3bfaaff4da79c5c983e86ce5fd401c86d37977e2c9f1c4bd444876"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0025.npz": {
+      "bytes": 633805,
+      "sha256": "01f9f6c66aaef126cba89e9e2cb7d33c97334a7450d6faaa81b01c24d6928386"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0026.jsonl": {
+      "bytes": 64623,
+      "sha256": "901c377d8631d20b0c4742fd3eea42f7fb5f1af78cda4189578ff3a207354878"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0026.npz": {
+      "bytes": 607914,
+      "sha256": "a1ffa1df5ea1e811ee07fc4981af2428f7a1e5f1bde0ee68633ccd39cc9b52ad"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0027.jsonl": {
+      "bytes": 67234,
+      "sha256": "010af0361291b32a05b7e7b55dc5756e85fc3d72b13f5710a17e2360fe006d27"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0027.npz": {
+      "bytes": 640400,
+      "sha256": "a265aaa87b267dfac8e2ee46b624709cd214581856883f1eee3ecc6d3d91041c"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0028.jsonl": {
+      "bytes": 67842,
+      "sha256": "a880d6d3cf77db4be46378a93402d28da1a14183af89bad7ab5aae1cf605f6ed"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0028.npz": {
+      "bytes": 651319,
+      "sha256": "1d5961af1094b5ce40fe99a2c7d3a38a8a9c73d6d2eea702740f9755829d7528"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0029.jsonl": {
+      "bytes": 64349,
+      "sha256": "bbbbd7b353d7645fd7cdd8f8868000b90ec9fa8e1a68b4ada696ba8fb5fd946e"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0029.npz": {
+      "bytes": 606670,
+      "sha256": "ffc06f30f660000e95e4753242c19609f50afc57271fd53edd38c02fedcaaa0f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0030.jsonl": {
+      "bytes": 147409,
+      "sha256": "38a3de647c3ad082206670077ff7cda1e9c653b77e1cb547d9e87854ffdd8b26"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0030.npz": {
+      "bytes": 1529394,
+      "sha256": "93777dd186e11055649ca58063bdc0a88c2e130968c1fba6b01117760bf0d61f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0031.jsonl": {
+      "bytes": 65303,
+      "sha256": "84d9f0def99a2a48d4ff72ece98c7e3891901a0c790c2f0557aafa9a79f9d1ed"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0031.npz": {
+      "bytes": 622347,
+      "sha256": "4b3c3ebcfb21eb99ace5a1a90336fc84545b312072c22684a2c17d0379324c50"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0032.jsonl": {
+      "bytes": 64793,
+      "sha256": "457edbbb7f45e7d59cfac8067d9c84b29cf3c2d792b05d6b60e594e195f330bd"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0032.npz": {
+      "bytes": 609981,
+      "sha256": "37be7ae66ab4c10dd5e664283a98ca1b220ccf956e12d062bff97a1f496308b4"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0033.jsonl": {
+      "bytes": 63858,
+      "sha256": "c04701f9215d3ed06ef87f36340880e062b12906e91783fbee5f493704174ef1"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0033.npz": {
+      "bytes": 599236,
+      "sha256": "20dd11ab9c654b48a31eed6cadf795b509c2f5fab07fc3d3ade6df69a4f3c245"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0034.jsonl": {
+      "bytes": 67703,
+      "sha256": "20e29fffe64877e31faf1b1764afe0c7b6353ae8843f616d69acc03f8cb21cc8"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0034.npz": {
+      "bytes": 638943,
+      "sha256": "ae6d64261e7e4cd438a88442bf9b96874bffdc43728e2578962ef900768a145b"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0035.jsonl": {
+      "bytes": 66807,
+      "sha256": "148f89947a8b931158c1ebeaefe25ea8e397936a08cc3e1f70c6d9a67a2b8bf4"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0035.npz": {
+      "bytes": 638900,
+      "sha256": "74b85a7389336162d5f3cc47ba105b91b49b8bc17a0d3447dfac9f3d13ec8279"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0036.jsonl": {
+      "bytes": 148261,
+      "sha256": "a469dd120a16540dd27856748132c6230670a15b241a43290d495950e65e9144"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0036.npz": {
+      "bytes": 1532272,
+      "sha256": "8b5a0675db5e445527519ba6c7f646e963826d97c4ca6f39b5f97347dd8cf03e"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0037.jsonl": {
+      "bytes": 68402,
+      "sha256": "67844d1fa4237a2ec9d3e913a893e6e87c33ee8c2133afb46550555f3bcae5d1"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0037.npz": {
+      "bytes": 650818,
+      "sha256": "fcea2e34b264e0b67a0aa47aa70a004b31bd63c21047295691a76b0ec1d633c2"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0038.jsonl": {
+      "bytes": 62771,
+      "sha256": "ce70b38f76ef7c97742c4f0f4b7b1554bfaf07f557dcb6a9f85e1a8e7200215d"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0038.npz": {
+      "bytes": 588377,
+      "sha256": "23db887ca4311d18be23578382ddb31dab78cabdd5073abe903135622eb96430"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0039.jsonl": {
+      "bytes": 64656,
+      "sha256": "59ec2ad13dd0cf0d1ebc56cf122a609c60d459e6c7856fea6286b647cf427bdf"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0039.npz": {
+      "bytes": 608301,
+      "sha256": "10defa3799523b689595ff8d289f0b97767157ce3031fb5d97954ce1c241c82c"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0040.jsonl": {
+      "bytes": 62636,
+      "sha256": "06bb9095430031c30edf63d825b7307c8f90290ca50ab864129b6a73d74a8aa4"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0040.npz": {
+      "bytes": 590985,
+      "sha256": "73d990c91b3ede141fb1de9dc0a4491074d2efebe8334a3ae37c1aaa80377a60"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0041.jsonl": {
+      "bytes": 65557,
+      "sha256": "87cda86b790807f08ceaf05ac407cd7f68053d775de096de220aa1c62ca9d6a7"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0041.npz": {
+      "bytes": 625385,
+      "sha256": "2ce3cb94e02047fc55af5c47015ea1d7faa352869fe828ae3bf14142ca690bff"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0042.jsonl": {
+      "bytes": 147440,
+      "sha256": "6023803d66fa26c65811c1fe62ec1ae742d08dabe3474f0e358f0a2486408043"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0042.npz": {
+      "bytes": 1566273,
+      "sha256": "d0cb00dd731f344b5f1593a0a7dd7ba631e5cab68b04a8658400cc8626926ce6"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0043.jsonl": {
+      "bytes": 62416,
+      "sha256": "3b1a7cf7c460dacd63c1036881408185935928ca18e49f5ca75c4e5fc5d1bc39"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0043.npz": {
+      "bytes": 590129,
+      "sha256": "e69183a2cdaf776f2e8aa1e855276d2a7d83ce1e60d3d258e945e13e819209d9"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0044.jsonl": {
+      "bytes": 63420,
+      "sha256": "1d85dc4fd40fdb06f6ef5022d463c76a05c097b68c25dfda3b82d4693f0b4246"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0044.npz": {
+      "bytes": 601557,
+      "sha256": "f5dfd241a2ceb9016b62bb13060fe0605c1c0aa6236cfadfc61ad4be8550866c"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0045.jsonl": {
+      "bytes": 61941,
+      "sha256": "b33462ec168d6bde67804e87fcc8b7f2448e5213837d7d2f63c5491b6b3ab821"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0045.npz": {
+      "bytes": 577744,
+      "sha256": "4494de9808a4555954d0d2592171c3e5aee690672c3b3a029f894049151a71b9"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0046.jsonl": {
+      "bytes": 63539,
+      "sha256": "669ea83845c7988f8bda62c2518f14fb7672cb2ae9d89bb6aa0148a0a6a29565"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0046.npz": {
+      "bytes": 601934,
+      "sha256": "ed4739e69a670ae27f2f591b2c9a4afa0a329da334ba09e7dafca517ccf457a0"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0047.jsonl": {
+      "bytes": 65215,
+      "sha256": "b1dfe23ab8ccf966e1337cc34d44c022c1d58c5f7175d5f3ca9d8ec12d60adc4"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0047.npz": {
+      "bytes": 620373,
+      "sha256": "7be623cf5778f33362b8a3e659fb847511b5a3df496bf25a94ce562c5ca7c8b9"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0048.jsonl": {
+      "bytes": 147571,
+      "sha256": "64486f1112025e3de76487e2a9823bc51ce309fb7a7e591e2e975062bea7c319"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0048.npz": {
+      "bytes": 1525772,
+      "sha256": "ce346ec6796363779b90048c382512a08de39040922a4b5febbb247d13fa4287"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0049.jsonl": {
+      "bytes": 69308,
+      "sha256": "f8b4970f8f814887df664166867cb769a4a14313c0ef33ef30c0a8b3e51aa2f5"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0049.npz": {
+      "bytes": 657216,
+      "sha256": "541370fee03c9583470beb2b4b260fa85d5ba68ce52a0821a44b0d49a13d5e8a"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0050.jsonl": {
+      "bytes": 68394,
+      "sha256": "4d1379b96c010e6feb970004c0411ec3c18cef3cc54f0315961981dc9ac411dc"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0050.npz": {
+      "bytes": 650487,
+      "sha256": "75312b90355d81fa291df6b4e4f59701fee54c7d2cff5fb2ae5cc8794be2db71"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0051.jsonl": {
+      "bytes": 62463,
+      "sha256": "76a399707680539ccd190be92610eba144755119e50825dbe605cdb514259810"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0051.npz": {
+      "bytes": 595340,
+      "sha256": "08e58d802b6f2c0e38a917e8c5fccaa26760108481563b6cd04761dd10ee46c2"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0052.jsonl": {
+      "bytes": 68216,
+      "sha256": "dec4710f687e1e9a2683317fb458fe8826b4db0545e25b7abd1a94f6df38ca84"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0052.npz": {
+      "bytes": 652197,
+      "sha256": "1be0e82230781b396b4287606ade6ca541e80613af93b647df07fa2fc4cb7ca3"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0053.jsonl": {
+      "bytes": 66295,
+      "sha256": "4de07d909829ac413f338e1ec9cf13b40f4a52618ad2579896aa99fc3c7856cc"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0053.npz": {
+      "bytes": 629251,
+      "sha256": "1f80f2faa161d21ffced6ff41a43103209be1ffaaeef554a3d0da9b8997ffdea"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0054.jsonl": {
+      "bytes": 147945,
+      "sha256": "ab202913f39c293d5632e3f2e7d41f5fbf10cfa173d544700a89c5cecb39e4e5"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0054.npz": {
+      "bytes": 1531876,
+      "sha256": "7a38e052be7457b78bb62e6c6cdcd239435033909c0f89ce201113ceed228b27"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0055.jsonl": {
+      "bytes": 68588,
+      "sha256": "f22c6780f04a919d300c33ba83499297ae6bd51485ee657343856d9caf3560a8"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0055.npz": {
+      "bytes": 651012,
+      "sha256": "bae8c347151933a019cb35d6579d8a2f5aec7f33ccf37e6bf56b23dd82e5ca38"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0056.jsonl": {
+      "bytes": 63768,
+      "sha256": "0677daad95d8b6f26f32d07f36d1449ee222d8903c00fc1e2b5ff13f4836d433"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0056.npz": {
+      "bytes": 601924,
+      "sha256": "575a29e553a86da1690e8678053d86704848365e49de66a1b10a64d7ecceed9f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0057.jsonl": {
+      "bytes": 63728,
+      "sha256": "81a8f52dd660f54246d1cc4c39d283a692909f482c1a414da47b18ade2891827"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0057.npz": {
+      "bytes": 598495,
+      "sha256": "b9d727ce8a02892fc6483367b9714017794959b3d4c04e2d0b6a115d9a2d0716"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0058.jsonl": {
+      "bytes": 65161,
+      "sha256": "e5a2b89896f97a2e071724e3dc332d145439c846293b3f49c4b6480c683f278a"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0058.npz": {
+      "bytes": 619964,
+      "sha256": "486472cc8f42a523cdd053f68c43f75127b570d86a02301755ded11cc36b92c9"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0059.jsonl": {
+      "bytes": 68088,
+      "sha256": "c2e766073af52f4d239509d7a2fdeb10379907c47eb34fe456081951d4ee3860"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0059.npz": {
+      "bytes": 650159,
+      "sha256": "c4d1e64525ee2bd2f56b390f110c387ba3abd11a947a3d47eeadbfa5b613fd93"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0060.jsonl": {
+      "bytes": 148114,
+      "sha256": "80b4b1c094df502f4f1cd8923c1a93d8598b3f7e00460c45a4b84db549f6dddb"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0060.npz": {
+      "bytes": 1549339,
+      "sha256": "89101a5f67c48a5db32a8dec399d87097db311960cae258ea914f50b6de9e558"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0061.jsonl": {
+      "bytes": 67397,
+      "sha256": "3c88db140debc177748de1aee7706ee9b47b59ff0eb30138b5fe6c963d4103b8"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0061.npz": {
+      "bytes": 640697,
+      "sha256": "376625fa0f48a7499ed4ac68e3d9624122b9c3523a738506f92d8e88a5758aeb"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0062.jsonl": {
+      "bytes": 65545,
+      "sha256": "b8ad4ab3ca3aee750ef3a64a4da4c1358303f9e9b3140a26f88066526507cc82"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0062.npz": {
+      "bytes": 619685,
+      "sha256": "ed77b9dbe95a7e1d681ffb500c167f6600205c1a895d6ea09a30755b5fd8ccad"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0063.jsonl": {
+      "bytes": 64589,
+      "sha256": "df66c3e2ade4e65c60bedea19c16dbba5cda7a4a2bd5fcdd6b431389fa3d9aa5"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0063.npz": {
+      "bytes": 610310,
+      "sha256": "74da3ff6cf9cc6a6174f31a50af8688406e20dd8fcf3e0e83140422cc92e1bd8"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0064.jsonl": {
+      "bytes": 64496,
+      "sha256": "7bb9c6a5c0d1f29fa807c4009e901d90ef73a1cb422fd56744846e677acee1e4"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0064.npz": {
+      "bytes": 614820,
+      "sha256": "d5c7b98b8581cb90df67db40b2489a349791b8c9715491f1727f503cebb9cb84"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0065.jsonl": {
+      "bytes": 68258,
+      "sha256": "b43079e263e95ac702d983d6981001e7fe7b53ab5d1f7fa15a42bd4d801952a0"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0065.npz": {
+      "bytes": 644997,
+      "sha256": "9489bd73b704672959ff82fdb0a2faa83abfc063264555884661f1f79c24ce58"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0066.jsonl": {
+      "bytes": 146512,
+      "sha256": "4734ea98903fc7b61024fb9e3c26c75f4ef6148537b3966fba97c7649c44e57d"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0066.npz": {
+      "bytes": 1512218,
+      "sha256": "3fcc2c366ccc15b019bce733e02b684070f375dd490342c63ae6bf65d07ff21c"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0067.jsonl": {
+      "bytes": 59726,
+      "sha256": "a389fdad3417d52a5a89c076e8b2617ebc7a32184b3b339e8755d2de4c03071a"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0067.npz": {
+      "bytes": 561416,
+      "sha256": "bc25e24a22456051c95eee31c7009487962e4abe070ba2e66c17857cc32b490c"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0068.jsonl": {
+      "bytes": 65759,
+      "sha256": "e5282905bd2df93e131b22949a8d12c2fec2ab8cb7e972e4658be2457a3eb016"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0068.npz": {
+      "bytes": 617109,
+      "sha256": "2956b6cb3693155035a8b5dd4e519818ae14d82b724a96ee14683f298b4c1516"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0069.jsonl": {
+      "bytes": 63853,
+      "sha256": "8fde37afe728186e3e49728772c14774d608ac7112ed490a16c928cf06c01560"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0069.npz": {
+      "bytes": 600312,
+      "sha256": "dbcab3503ad02733e2d4de15d2617950d8d001d12377b30a83f0376e80a74b13"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0070.jsonl": {
+      "bytes": 68006,
+      "sha256": "806327a2e0b0d4b4756b4ef8d26e3dd04adc5e4a580a6f8ed2379281e8eeaecc"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0070.npz": {
+      "bytes": 647084,
+      "sha256": "b1c84d309dcf51961c0e14b96df9aa84d25daae55c80d02e44474254546bd1ab"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0071.jsonl": {
+      "bytes": 64404,
+      "sha256": "e8b1596a73f0f3e53d0703c0e3bdb9e273a0d1b71c354b50715e0f52dd4bf3c5"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0071.npz": {
+      "bytes": 607136,
+      "sha256": "4c71bcca58656ea4907e3f310521e5ef303a17be9c46a33a5ea707f9c97d0092"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0072.jsonl": {
+      "bytes": 147796,
+      "sha256": "37f01343057db0ed82a44fbe2d77dbaaa043a350298cdfc0ff0f6b59506af67f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0072.npz": {
+      "bytes": 1566378,
+      "sha256": "d599e083ccce52b9e375f65c062ae6ce09b60fa1c24cda683f0621db99e6a927"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0073.jsonl": {
+      "bytes": 66070,
+      "sha256": "670149edd09385c7a0083f03fb45970fa8bbee95c0029cdb07a88d3eedd4b1d7"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0073.npz": {
+      "bytes": 629757,
+      "sha256": "84e5573652788c421a1d4dc968ef93819c24ff95a21cfce23928c66b59629b90"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0074.jsonl": {
+      "bytes": 62723,
+      "sha256": "c6b4e77c27096d0c0ffe94608ececc5a3a50a8b98fb50fabbac26334aa238c34"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0074.npz": {
+      "bytes": 592573,
+      "sha256": "aac76f1d67a44f6c0044df5a2a054f1e25b1915a025fa3361f80c0a66dd510f2"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0075.jsonl": {
+      "bytes": 67188,
+      "sha256": "75fb353dabe219ec92f774803ca0a8694b3b4def85cdec55a23a79430706ba91"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0075.npz": {
+      "bytes": 637033,
+      "sha256": "a3f454d33fe624e76d9ca3f8c2d97f7f11fce70c0cf6fa4a42cdfc3fa987aa6a"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0076.jsonl": {
+      "bytes": 67267,
+      "sha256": "e8f5a68d9376b655ebab011908a54fa6ff4536c2a7a60edfe7d3dc529a68aecf"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0076.npz": {
+      "bytes": 643530,
+      "sha256": "6c8bbc68aaf111fa4c0d01033f634617d158ca6e0c2469ded3c6e946be97a0d3"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0077.jsonl": {
+      "bytes": 66474,
+      "sha256": "0a36ae7348c24de901202e432b40d235b018f78a7800d8b19847afa17aea4eb3"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0077.npz": {
+      "bytes": 630229,
+      "sha256": "50f35ed784872a96323dc1232a68f3d934eebf50b9bffe440901b48d8cc3663f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0078.jsonl": {
+      "bytes": 147937,
+      "sha256": "c5d4f54febc7cc230be693a6b62a3d10f2b237451dd8e836cb7d3954bb20f53b"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0078.npz": {
+      "bytes": 1527315,
+      "sha256": "99eaf778dcb688e6b34b744817c0a9214a99dda07746843348e98dd02d291af4"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0079.jsonl": {
+      "bytes": 67261,
+      "sha256": "fc16faf1a3f963d86ea3b015224c1f5ab8bb038bb46fc02abafd25a2540ef95e"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0079.npz": {
+      "bytes": 642036,
+      "sha256": "234953e490baac1e157b99d91501dd7d60a9c6dd164c0a6868bd638b910805e3"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0080.jsonl": {
+      "bytes": 63722,
+      "sha256": "666a50e3e18e5c5d03c3a8569a1d18d589d83e76dd52fc5cefa4d9d82ec6a694"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0080.npz": {
+      "bytes": 603847,
+      "sha256": "1ec2a16e45575f4343a4aeadd8d0be918585ce75fee26b94645727d6d82a28c0"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0081.jsonl": {
+      "bytes": 66710,
+      "sha256": "9b24229bf7c8b36cbeec2e9cf4a6d8589553800218ccdbb1b9bc5a5fc5afe4d5"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0081.npz": {
+      "bytes": 627936,
+      "sha256": "dc9e5451582704c59cb24bad2af6e5d03eba6c8ea3421e512cae8429af400494"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0082.jsonl": {
+      "bytes": 67374,
+      "sha256": "108d1941f4b3889a5f4048687fa85e59355225273f25ddfaf5b7afd4c12dbcc1"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0082.npz": {
+      "bytes": 642012,
+      "sha256": "8c890a0f3b4a7d4a3e015c6faae69c6942fe987852b0212f7815d524d19225c4"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0083.jsonl": {
+      "bytes": 62511,
+      "sha256": "bd1bd1d56fd2145eb056e05854030ee18528914f84a49042d01e01acd36a3f54"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0083.npz": {
+      "bytes": 588936,
+      "sha256": "03e566ace1a4521f2e3d4245e81a7d7edddc4721b2178f0b03e98c39e51fbd3b"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0084.jsonl": {
+      "bytes": 147962,
+      "sha256": "ff5ce4d12db7a8e8727e86b075a684685438094f439367d37200bfa189b314a8"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0084.npz": {
+      "bytes": 1565079,
+      "sha256": "80061a47f1ca5afc899a05fdded4221fdba4d4c498084ebb3080ae431ed140d0"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0085.jsonl": {
+      "bytes": 62803,
+      "sha256": "ce7fc6dc960856861848c317212626134e8b57f15a885702f47c2b9bd746ad42"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0085.npz": {
+      "bytes": 584935,
+      "sha256": "cb47fac1f60c325a792344cce43ac7ce3608096ea5b07e1156c832ad58932de8"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0086.jsonl": {
+      "bytes": 67538,
+      "sha256": "6f9a06ef2877982d0b3b3746377a3f5c0b09ff9b309cb9fe903a42b658c2d06f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0086.npz": {
+      "bytes": 641680,
+      "sha256": "6569f8ec1c880e917032161dcf56f122bf27c55edfb42c29296066b4b28f0ef7"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0087.jsonl": {
+      "bytes": 60999,
+      "sha256": "3e4c72fa1862753ee862464123ecee6ceaafe3ccfa9be469e0ffd354ab1bbbbe"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0087.npz": {
+      "bytes": 570401,
+      "sha256": "f131abaef24005af91232a0ef229a147463c51a9786cc019444237e5886d36dc"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0088.jsonl": {
+      "bytes": 64781,
+      "sha256": "a5f1ae62cfedff6e7bfa3f8b2206fb7bec691a58643f89c4e76388a14c7e14a1"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0088.npz": {
+      "bytes": 606195,
+      "sha256": "d66c3dddc0d61cb004c8ef7292514f65ee242119975ab727f30ccec98ddbd047"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0089.jsonl": {
+      "bytes": 65641,
+      "sha256": "139e330d42dece23113f38ac8e491b64eb8e113e060473473242c398be84939a"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0089.npz": {
+      "bytes": 619235,
+      "sha256": "40e826330a90fdb6a78d7ebb4ce64b505962bca2296959a54be535c949698657"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0090.jsonl": {
+      "bytes": 148518,
+      "sha256": "514078d1aa3da28e49c5f14c3e1efc170797d2f8300b8cfc41139d111e713943"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0090.npz": {
+      "bytes": 1524428,
+      "sha256": "3908fe1b94a7cc6bc63c55e2305e8f1a4dcb5c6bd743f7eb8efc664d12a293f0"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0091.jsonl": {
+      "bytes": 67511,
+      "sha256": "13fef641225b63195395b4c1ff496f04e7525edfce98c5718f89f031c8e3bea3"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0091.npz": {
+      "bytes": 638067,
+      "sha256": "d085da6fc7b7722490b0f1404991662a80d37d0e53457c0c3bb411002a582a2b"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0092.jsonl": {
+      "bytes": 68149,
+      "sha256": "d3f39a4bdef43ca199cd2abcff4f04aeb9d2c7d2d5c722594e052e5a62bc40c8"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0092.npz": {
+      "bytes": 654316,
+      "sha256": "8a8f69ccb8219afe37a7464e95b544af8a5ad56bde15fef49f59df594a6e5af5"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0093.jsonl": {
+      "bytes": 64567,
+      "sha256": "fbcf04f72c2af4ac1320459265f2c83d2f0bec7b81d7108e4f777876678ff111"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0093.npz": {
+      "bytes": 617966,
+      "sha256": "f60e9f7b64f3425d192e4511efc909b818f68b580831b8788f4b8f201ce8228a"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0094.jsonl": {
+      "bytes": 66285,
+      "sha256": "4824af9d57c99e85996b199d414fd6ea69d49078a8da1b3023ab6e998972fa0b"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0094.npz": {
+      "bytes": 627756,
+      "sha256": "43b34cf016ac6da667d4e326d057154dab37ccfdc85151cc23c55eef4479f3b0"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0095.jsonl": {
+      "bytes": 63722,
+      "sha256": "f8fe576fc850b8d045e01680c224bb4cec97ca055e196f9999ee7dce16c1ad77"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0095.npz": {
+      "bytes": 601635,
+      "sha256": "cc65ecdbd51c0401d677175fc148c87dffa6d7a73f25afffe099f008acce34c2"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0096.jsonl": {
+      "bytes": 146176,
+      "sha256": "74677c7df35e2eeba3b4f73d3d6bdd9c482a41523c56756c88d2ec3345c9caf4"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0096.npz": {
+      "bytes": 1401193,
+      "sha256": "f3a4d580b05cfd0ab240e45f128c985669fe345c190f8a194653aee917cb3d37"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0097.jsonl": {
+      "bytes": 67024,
+      "sha256": "c862238365307f9482846d3525efc06974de0695be266aed9cbe479648c88ed6"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0097.npz": {
+      "bytes": 641507,
+      "sha256": "d4b0fffb963e322ba9ff2425762a12ec51dd5cc4149d5626c5f20bf923719c06"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0098.jsonl": {
+      "bytes": 67039,
+      "sha256": "2f630b7d51c24e60b3b27d74f95552a2e05d774bc7c5d611c0a9fec105be564f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0098.npz": {
+      "bytes": 646754,
+      "sha256": "d6add3d97d1b0b2e60add630accbe5a79bf45367076055ae3fc5353845f030d5"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0099.jsonl": {
+      "bytes": 65866,
+      "sha256": "3fe8f08ed33726edc07b1d78ffed4f4dfa4ba1123780e699c627fcfb402f5db1"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0099.npz": {
+      "bytes": 615318,
+      "sha256": "982aace4876040a863bfb23087b0acdef48c484ff37a31d45f095aee2ad3859e"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0100.jsonl": {
+      "bytes": 67271,
+      "sha256": "93a4ebbe3f1e2f65beced95c5711474e6da8cd0937a21f42032543c532ade245"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0100.npz": {
+      "bytes": 644806,
+      "sha256": "cbd38b0e5e6e4656cf22ac7443ae6a6fe04f9f64a5e5c3be47e613f62bab76ea"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0101.jsonl": {
+      "bytes": 63756,
+      "sha256": "75a4133661363afb2fea0116e05d1fa6988668c43ed7c19da59cc63583a98aa0"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0101.npz": {
+      "bytes": 606093,
+      "sha256": "cf9392e59ed5accd4272174fa7333447fdd03743ecf09ae33add45f47533491d"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0102.jsonl": {
+      "bytes": 148047,
+      "sha256": "9978e94a8fd8d57ac67dccec39f91c9b1c2463c49aaaef9c0c8f947183f236ed"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0102.npz": {
+      "bytes": 1539822,
+      "sha256": "6e5d32f1fc66a1ba5de109ad8ce8fd6b0fb54763fdc14252bb5ab3cbf384fc82"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0103.jsonl": {
+      "bytes": 66397,
+      "sha256": "e066bd8cec3ef100ecd4c09781c8860abccc5a2101f5452f1c87d1406cac27b7"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0103.npz": {
+      "bytes": 629456,
+      "sha256": "69f08c5a7a90879bf7a80b9d7449a03a56c8f352d7056ec6663064e2fca873c3"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0104.jsonl": {
+      "bytes": 63691,
+      "sha256": "d83ecf39077ce869adc5f8146ccb0ba83f030fc927e57f6211750ee8b8129994"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0104.npz": {
+      "bytes": 604808,
+      "sha256": "2ff847467555518176232ea4ee506acea9f335cd05836b110642bf7e9d73e6f7"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0105.jsonl": {
+      "bytes": 62998,
+      "sha256": "d625999476cbd5564525a74d0fa6cfa6bef8e6a87a96db4b87e2a1824222eed8"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0105.npz": {
+      "bytes": 589681,
+      "sha256": "4cd961121f8e43b12966d7dc2bd79181446a4ed7a6cac190dc1ec4b7eb8df84b"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0106.jsonl": {
+      "bytes": 64302,
+      "sha256": "d24882c4f0b83dc7620e1ec492692070dbfb629dfdb137a0c8a8d537f01ef936"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0106.npz": {
+      "bytes": 616783,
+      "sha256": "e9fa71bfc438ba4c329386ea80300e2db0e17a1608baf4df9935b68317d0fd8f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0107.jsonl": {
+      "bytes": 68327,
+      "sha256": "96b35fb65de16405bcb9932650c90880e0a264232b32a096d58cbf205555f45e"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0107.npz": {
+      "bytes": 650569,
+      "sha256": "16195b93afc587505cd5fb6b0155a619256de70c577f20dbdde602338ab7bf81"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0108.jsonl": {
+      "bytes": 148381,
+      "sha256": "65e44f03537cd4aabf0385ba53ae8d3caa12e66230419f3ad2662e9fc751015b"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0108.npz": {
+      "bytes": 1531358,
+      "sha256": "5859bea8ac53461a4bf6ad5522a466fec8d39bcbb889aede7fe83f065aebaa6a"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0109.jsonl": {
+      "bytes": 61907,
+      "sha256": "98c0af5c7350f29c38c9714692873ad68b0cb28e44403837598d093f40b29aa6"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0109.npz": {
+      "bytes": 581531,
+      "sha256": "35a48b1e64551aa247680a7cd8d5ba42683fb6ce40de99a335040f3946b32333"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0110.jsonl": {
+      "bytes": 64795,
+      "sha256": "e20f7eb02bc4ac18a0947ab1eb089b224512950488f87f133f1bd1686e6b8698"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0110.npz": {
+      "bytes": 615249,
+      "sha256": "e664a4e7d4499102d9337f73f94871fe4fc39e9809129e1990371b626d4bf497"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0111.jsonl": {
+      "bytes": 67293,
+      "sha256": "a0f184ad7c243c756847335114d37f45bfbae5e81c1ada4f67421fbe2cbe7782"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0111.npz": {
+      "bytes": 640109,
+      "sha256": "ee4eefd7d15f7f74af4fb561302819b5010aa612be882efaf58a6c50b08f8a13"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0112.jsonl": {
+      "bytes": 63153,
+      "sha256": "ad94cb9a0d93c15f6ec79b8f13f9e0139ce4dd8b1aa75112f7dbffdd24928305"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0112.npz": {
+      "bytes": 601298,
+      "sha256": "57e414ef68f59e03d7362a4b389da7d69dffb7e6223c3195243ce91f0731e085"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0113.jsonl": {
+      "bytes": 64551,
+      "sha256": "1ade028c5207fb657af86ede77e77a6a43018248de161263049d7624c1a953cb"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0113.npz": {
+      "bytes": 608552,
+      "sha256": "5684a8442059a62804e87dd0d0b955eaaab319f5064ca3875e3243c413bd8edb"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0114.jsonl": {
+      "bytes": 149060,
+      "sha256": "907470812a710da5a25facbe01cd987a556c8ca5aaf73237467dbf5d77e88480"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0114.npz": {
+      "bytes": 1535002,
+      "sha256": "cb079a4c0a5f83397af9286bf8bbe16800f67d0d68ccde80e078be5d75461b74"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0115.jsonl": {
+      "bytes": 66407,
+      "sha256": "1d93a31fc40135a0f926081cc5effc1ec75e9de6190bc8e1ee2a67ae9d92fb38"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0115.npz": {
+      "bytes": 628094,
+      "sha256": "262a6ac7aec53cd9f7ad41d0be7873281fb7dfc4052b753256dbf266b0b2e7a1"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0116.jsonl": {
+      "bytes": 64930,
+      "sha256": "fee6d65109aeb4b7ce3da692e0a2abff9b486e731686ef179f754cdf23a8f49f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0116.npz": {
+      "bytes": 607908,
+      "sha256": "23e545e48253f4da47f9cb40fc86bc86c6cccab6321aa0aad91303205b3ddd02"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0117.jsonl": {
+      "bytes": 60648,
+      "sha256": "b9e1bb430afdd8c1296c3778b3832ea7bbe18763782bf21a112cf0d30e5fb43d"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0117.npz": {
+      "bytes": 572986,
+      "sha256": "1d2d986e0dd674264514afc647161962b441cd6a7780df90bad483de5a9a3ffe"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0118.jsonl": {
+      "bytes": 67338,
+      "sha256": "4363d4fa39cfe8b1f6e62bcc66a9963219d28f91feb0314445e93abc5df82d05"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0118.npz": {
+      "bytes": 645202,
+      "sha256": "d31c7acf735cda3efb80d5fbaf609c36a9b7fc292de04d3840e8d16685ada420"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0119.jsonl": {
+      "bytes": 67980,
+      "sha256": "b7365acf7eb4bbe11e80e9e20eb06321a39c007f0051954161b8205bd777b184"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0119.npz": {
+      "bytes": 656903,
+      "sha256": "f4f896e6112152cb00d376c77dfea2765bd2b68efbbbb2739ac2d6464b9bc21b"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0120.jsonl": {
+      "bytes": 145930,
+      "sha256": "4ca98a83009eeb5b0ca89b232b0a69f0668072b9d616e93199ee5472bffcd358"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0120.npz": {
+      "bytes": 1497333,
+      "sha256": "6baa6582f6180a2da5fab8a401e97f62e94f6ea42e2bbe1b75cb1f8a6b25dc17"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0121.jsonl": {
+      "bytes": 60915,
+      "sha256": "31c2876cfdbba771ba9fef9545d31f5e7e3e5752d7878a1a3eeeebed12c417f1"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0121.npz": {
+      "bytes": 567804,
+      "sha256": "6306afcdff254b21bca7fe973451fa8d9b1cc51f1de1f65dfd35a0b48342700c"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0122.jsonl": {
+      "bytes": 66354,
+      "sha256": "31ce7d369cb14c861d410ae6d01f4b23561dbfa5af52b6acc7c529cfdf9d9181"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0122.npz": {
+      "bytes": 633832,
+      "sha256": "38b1bd8eca3e8bcec10753e198d10485ebae6d8e56792252b68b91ad4d59e8b4"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0123.jsonl": {
+      "bytes": 65327,
+      "sha256": "161c66dbf47dc2cf4302e8511b924c70bfec990d2c771fdaae7c4e690a2dd625"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0123.npz": {
+      "bytes": 621089,
+      "sha256": "ac58b5f5624304b58e9a90367793e8278198c8606b488a2a14e812f952a682fe"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0124.jsonl": {
+      "bytes": 63884,
+      "sha256": "4597ce3a13ac3d3bb414474217bd5aac36fcab1b0b89c15bae6f4393e2c099ff"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0124.npz": {
+      "bytes": 600564,
+      "sha256": "d91b9950b4ab69a85850a46e28055040118b4dae5a319f06886848e6ae1040a6"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0125.jsonl": {
+      "bytes": 66452,
+      "sha256": "d853cb41fa370c1b8d88fce8bf9c9b0a8b68c62f81f106a05421d424e2da8056"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0125.npz": {
+      "bytes": 632470,
+      "sha256": "f18b764527e2b0fd9070a3ace5b408640548dfbb5c9b79795c8e0522214d6e1e"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0126.jsonl": {
+      "bytes": 147149,
+      "sha256": "4e902f49540291b849dff7f6da0424bd9fcf106518c1f746047df31cbea4f5c4"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0126.npz": {
+      "bytes": 1556862,
+      "sha256": "39413ce41e9cbf499a4c6d239bf36cf747aefda0d9ff2099329c1dc0609f428d"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0127.jsonl": {
+      "bytes": 64736,
+      "sha256": "ca5ced2370572de5134283180610f517de8cc4defc72be09340a64a275b4d1ab"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0127.npz": {
+      "bytes": 605171,
+      "sha256": "b26f8cba3999af3f8fef8dd208d382ea8daddcba57c5b7642173afa86dc9ac22"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0128.jsonl": {
+      "bytes": 66374,
+      "sha256": "53c8214bd7ebb05e14a7d4a3ddd06404ebd897ba94e4f17833af54458447ac7b"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0128.npz": {
+      "bytes": 631545,
+      "sha256": "0dcce66c31cee76475d87eb25e38175764bdbdaf1bcbeeeacf18a99e5be7c073"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0129.jsonl": {
+      "bytes": 66488,
+      "sha256": "27aeff1403ed6f1ce456338eac49ba35bd4d3212994b13a85702980b28385058"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0129.npz": {
+      "bytes": 629742,
+      "sha256": "1956a2f08e794e642bc97493252fa92415d0284334e823c2d5aeb58d548b5bae"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0130.jsonl": {
+      "bytes": 64819,
+      "sha256": "1c351afd9658612e8062e5bd1e543f4ac805b9c5247440b318a4e3dd34d45faa"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0130.npz": {
+      "bytes": 608859,
+      "sha256": "f3b2bbbe5ba70b0cce6ef016c1fa48491541ad27852c40b7cf697964fc09c80f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0131.jsonl": {
+      "bytes": 63512,
+      "sha256": "8cd25d8f6cab267a3cc9df0b651a269a690746a67cd1a84e11bbe4f98c115c97"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0131.npz": {
+      "bytes": 600976,
+      "sha256": "0b4e3e43dc48c712ea0e82714f909f8b59dd66c2ac34196c6f7223c4d86ce117"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0132.jsonl": {
+      "bytes": 147283,
+      "sha256": "39d78b1299bcfee3f7e12c1e9be290ce840cb3bf1ea1cbe5921a126c20c38f0b"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0132.npz": {
+      "bytes": 1539948,
+      "sha256": "6de08cce858757b0852706d2f8da5e3fd71b085493491b683e98fd80d513c5e2"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0133.jsonl": {
+      "bytes": 66531,
+      "sha256": "dfc1d6c69dee6485ce43b4f769204f107d5898132675d93abf949195cdc59fa6"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0133.npz": {
+      "bytes": 637527,
+      "sha256": "7a510203f0f1e88d4b7859fddadcff3f6e0d736e4f5416cad5f8fbdc9a07fd37"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0134.jsonl": {
+      "bytes": 61866,
+      "sha256": "6c20b04090d24f0369f6d767af15e9f6fda86bfd34d505783fcdf4682b707ccc"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0134.npz": {
+      "bytes": 587251,
+      "sha256": "0e2d3cf75cde813549067ffe8a48012b2829d62103d43588d5cde90e1341210a"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0135.jsonl": {
+      "bytes": 64590,
+      "sha256": "8593f66f9302a44d7a08f69a0994990aab953f4e263f9466358e1e7a22c147fd"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0135.npz": {
+      "bytes": 613348,
+      "sha256": "2a6324120452f724db58fd59ccccad2485d8474c741efb5a9f3c03364a1940b2"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0136.jsonl": {
+      "bytes": 64570,
+      "sha256": "fdaa7a86939ecd5783a4439d2ad70292842996a52cee073461927b09f1e6ea10"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0136.npz": {
+      "bytes": 609543,
+      "sha256": "fb54fe5a3bdb338c378fd20e1c4b4621c2e9f3ccc5e0c3251822365d9ff5e8a8"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0137.jsonl": {
+      "bytes": 62977,
+      "sha256": "7529b9c4a038bf75ca32243bb324cfc06297ad2697d369abe290ebd0bb496a92"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0137.npz": {
+      "bytes": 591635,
+      "sha256": "013a5e8b190ac54c056cf29c7877f0b14371dfdc870dd00be8a070e19f8bcc8a"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0138.jsonl": {
+      "bytes": 147838,
+      "sha256": "49ca75df9efcbe48d067590ee9123f47586f17c433a73cf505a871047c7f4f9d"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0138.npz": {
+      "bytes": 1540846,
+      "sha256": "87f5cb5f006cfa70642846e7a7c700177510907f0d999e7a90254496803a11b1"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0139.jsonl": {
+      "bytes": 63036,
+      "sha256": "9afad2d22c0f8db3a46ba06cae85d9350324540cf025b5911694adeb0e1d5a21"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0139.npz": {
+      "bytes": 601736,
+      "sha256": "5964ed817bfcbadf34068cd5a8ec2f4d2aa1f4862cf5ea83b6ca4f8eac9a97c8"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0140.jsonl": {
+      "bytes": 64568,
+      "sha256": "8d77b7935159d875eb94ef782f23d5bee98293631951ec89a3f6043be6cc684b"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0140.npz": {
+      "bytes": 610175,
+      "sha256": "b2371fa4204f8a0d29cdacd1447661a8794cd340efd38dd0ef26eb4a565a3cb7"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0141.jsonl": {
+      "bytes": 65712,
+      "sha256": "6abab474d4b208853e92693d72b1bd6daf9ac8924d5388e2744dfc6079ed1a91"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0141.npz": {
+      "bytes": 621412,
+      "sha256": "6d57aac8ec356494d2444ffdcc3fbcfd3c8939ee2e3a259bd935ffe0a81952b6"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0142.jsonl": {
+      "bytes": 63334,
+      "sha256": "689f32f6df6e791d99d530ffb11fe03d797715b63647a3a58b8f9eed2d6fdf50"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0142.npz": {
+      "bytes": 595737,
+      "sha256": "80dfe6f058465fd2373605ca2d886e1a82654a31e1f3b703b9d788ecc53ea269"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0143.jsonl": {
+      "bytes": 66492,
+      "sha256": "e41fbda2f61dd083a326f2697ad6b81c2b8d7ab5924a784cd9dbb99d562ddace"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0143.npz": {
+      "bytes": 627521,
+      "sha256": "ed00426b4d01c7c1cdb3a94d1a6875ce944c42fb4b9709687e3d0d9676a6f0fe"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0144.jsonl": {
+      "bytes": 147802,
+      "sha256": "02b9fb8bb9607c90ce73d30acaef7bb706ba1e3ab374b9defda115ec95c85201"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0144.npz": {
+      "bytes": 1550659,
+      "sha256": "d77fd83a0a50aae786183b2000e6ee2408c6b432cd92a58434d1df5fb332922c"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0145.jsonl": {
+      "bytes": 63576,
+      "sha256": "16c53890cc195abf1db16225d27436c72defcc30e20f4b2bb17f9a22667d5232"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0145.npz": {
+      "bytes": 601347,
+      "sha256": "302fad9991540c9a10d7cf2e75186b05503bb04c28c82cb7d3e872c54e6b9907"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0146.jsonl": {
+      "bytes": 66436,
+      "sha256": "127dacd34818e75735d4aa8978533a30f9532993fe31e05ad012c90801dccd39"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0146.npz": {
+      "bytes": 631751,
+      "sha256": "d901764d441b33d807021b6ad4ba315c60b184bfa3b65210016d573217326a99"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0147.jsonl": {
+      "bytes": 62622,
+      "sha256": "344076e9c3573a1e582588fb00ac971184fb7324b73d5e4fa2f8bf80ce7259a2"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0147.npz": {
+      "bytes": 597728,
+      "sha256": "25254c8ae779fd5790f19cecb27e16dc21d303ccdba348520e338145d7cae78f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0148.jsonl": {
+      "bytes": 64573,
+      "sha256": "a9bafdb304febc2efc71abab16418d03c95e798ccc81cff64a837b932f2999ab"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0148.npz": {
+      "bytes": 610337,
+      "sha256": "aa62f77598d9ff70c5b9ce3c1a92c16649b86c353371ce6dd5c79317b97adc44"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0149.jsonl": {
+      "bytes": 68382,
+      "sha256": "435bb8f85fdaabed13494e1e57e2473cd5d3e7ca8aa3fbbd7ea901596e54bc0b"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0149.npz": {
+      "bytes": 646046,
+      "sha256": "4354099d1136359461281e875fac3de2062c018fd9cb165817b99c5c00078a62"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0150.jsonl": {
+      "bytes": 147890,
+      "sha256": "8d9bd32e88f554e2adb824b77a1371e01d8d6b461b66ee827e4a19b6e1cb7e81"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0150.npz": {
+      "bytes": 1540861,
+      "sha256": "a9da6710990d6dd1c6fcd87a53d11410053b880e6b990cad2b93b25356ed1614"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0151.jsonl": {
+      "bytes": 66511,
+      "sha256": "0903013353537ec637b23be094be1a7f2f77db386804d164006a4aa90f02dd69"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0151.npz": {
+      "bytes": 628934,
+      "sha256": "4db8d549e0de07d2acfeb23343099bee6c4f0cc44796383bf794f55f3e4ad108"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0152.jsonl": {
+      "bytes": 62858,
+      "sha256": "dfb001767f6e320965332cf93d786ef20df5a169adf34033da58dac28b3b4988"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0152.npz": {
+      "bytes": 592909,
+      "sha256": "d74f3ef0a1a042c1d9880e851c6c0c00f16cddf6e8ab1919d8c6d561810306e1"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0153.jsonl": {
+      "bytes": 65617,
+      "sha256": "62a7de49bebd8a8555fe00c570734ba17cc686c6a9a847510985dcb767b15e62"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0153.npz": {
+      "bytes": 624521,
+      "sha256": "e9d17bbcab77fc0e1d71ce5d3ef8edae1a387cf4a6efd33d5aaff25e42532d7f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0154.jsonl": {
+      "bytes": 66246,
+      "sha256": "f7afc4567d280b034acc2fed6ed619c14e152fe9589abc4b1559e81ccecb6cfa"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0154.npz": {
+      "bytes": 630334,
+      "sha256": "06a0e1702841d6cd0fdcd852932d6bb6895b3e04623248ebeaf7ff3cca7dc6fd"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0155.jsonl": {
+      "bytes": 65684,
+      "sha256": "e9fed68a648bc4b57dd339e25f6116424fc09cdb5e5abf9273d00964ceb9ac69"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0155.npz": {
+      "bytes": 617715,
+      "sha256": "9df82f62cbfe5bc931494a76d37f422ad1c49599e0462f34a4507c5a5f7ec677"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0156.jsonl": {
+      "bytes": 148964,
+      "sha256": "da209513b5cfb97189a06ce2a47eecc842bb6dad71639dedd274a062e59cb20f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0156.npz": {
+      "bytes": 1540718,
+      "sha256": "a3d72265cb5806bf65bdde7f8f6a3204a682f965461da3c8ee1a031b059eb6e5"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0157.jsonl": {
+      "bytes": 63701,
+      "sha256": "3926c62c2e8b1745b20b647dcd658412915d47c23960dff7db6c0f8cb7de4803"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0157.npz": {
+      "bytes": 599088,
+      "sha256": "0a0431961bb489d52ea05894ef3a41490b2abb6fe72cc29c13f33fee3320b2b8"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0158.jsonl": {
+      "bytes": 68538,
+      "sha256": "bca1a99a23c7af037d2ca4d538781dcf82891621a6d3014562aed862780dad23"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0158.npz": {
+      "bytes": 655743,
+      "sha256": "f22127dfc6ed1ec1dd9616a3f43dc89bb9504947a4f93f821f080f77c6b540d8"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0159.jsonl": {
+      "bytes": 67189,
+      "sha256": "250e9c6fc31a6014eaad9acf3587de91f4a9cd2b07f7ce3f38e06c1683016164"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0159.npz": {
+      "bytes": 640489,
+      "sha256": "6a7cae138d8f78f7fee58f38c47619727f5a442a8d5d1b89a0cf2101f4a7e383"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0160.jsonl": {
+      "bytes": 68308,
+      "sha256": "02d7f1a3b709682c7567e7304d42560ef105b13f7879fa4ca2ac822114bbb212"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0160.npz": {
+      "bytes": 650499,
+      "sha256": "27e4c08b9692624c0cc434583445563b0bfc025086b05d7e300d0f80df07bf09"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0161.jsonl": {
+      "bytes": 63406,
+      "sha256": "ca7893fd781328f6545b225748eaaad1b038bb53e6b68a8dff0892d3036b1c47"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0161.npz": {
+      "bytes": 599241,
+      "sha256": "83fa5d1ad36236606f35c783976408aca4225741044807ff36a67d4a3dd03045"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0162.jsonl": {
+      "bytes": 147935,
+      "sha256": "739d139d4d8fe75064d3f87496e402466b7d353aaca019023ebf3e8513f8bf12"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0162.npz": {
+      "bytes": 1539696,
+      "sha256": "eb32ad3743b956ad2cb231c22abd53fd08ee4c721a83d4bc1931453fa0b62dbb"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0163.jsonl": {
+      "bytes": 67366,
+      "sha256": "381546b10aa267924d7de576a9fa44b729a92f0af72cf92a25ef1e1eae79a297"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0163.npz": {
+      "bytes": 644271,
+      "sha256": "6926b6206f9c91dc66224efbe692e0fa2dc3c55e6af2b7cf47d2a579a7b31a34"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0164.jsonl": {
+      "bytes": 68358,
+      "sha256": "68e58ffb8024ec7cac656ec6d4f9b57bd9465c8eba97ddab85ec8f09c7099983"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0164.npz": {
+      "bytes": 645939,
+      "sha256": "20ce2377e8aa1f871a0e7a81ed6a5cc1d9859114d381d7f8b06c2fb5673c2805"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0165.jsonl": {
+      "bytes": 67937,
+      "sha256": "e3cfc6d97cf977cf0f046cea601eaa218f232cd99fd8cf518a13e49dcaf55955"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0165.npz": {
+      "bytes": 645989,
+      "sha256": "00bd907e65bf70bbc7ad854651e2812217526b82436d78b70163918b196ce3a5"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0166.jsonl": {
+      "bytes": 65417,
+      "sha256": "5f6f64010ba0f13720e8777b824b88306eedc449749e11ca83913a6261665595"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0166.npz": {
+      "bytes": 616621,
+      "sha256": "26f023eab4e567f17e1a444b97beb3a75034482c2e8309ada9461b3b94a268f0"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0167.jsonl": {
+      "bytes": 65327,
+      "sha256": "7f04b62e921eab41a7962bc4c22e7b3f347cc65bb81a991e32431d854e004bad"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0167.npz": {
+      "bytes": 620213,
+      "sha256": "73e9b2d3abb7e150e609def2d03f2b59306a69d530e85118f853fada3fd8242c"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0168.jsonl": {
+      "bytes": 147382,
+      "sha256": "e9e1e168e1df85c91fe39ac280c6247af36d654f8bd8b239aa2b0f8b9d137a16"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0168.npz": {
+      "bytes": 1533666,
+      "sha256": "c965a4fa5d8f88560ec85825afdc6438cbadde2f18c403a46c5facf0bf21c16a"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0169.jsonl": {
+      "bytes": 63596,
+      "sha256": "d78529e664bfd4e85491507c6f6d89efe2649906f01b5a25c6c51a911db85262"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0169.npz": {
+      "bytes": 599344,
+      "sha256": "08bf21f997d7bf6e9beda60a65ba84060667ed025e74578cbd7d914e72cee9ae"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0170.jsonl": {
+      "bytes": 68039,
+      "sha256": "d7daf48306c3dd0be94c4b39cea9c14604c4584f6b9b95183eb7b18f82e51aec"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0170.npz": {
+      "bytes": 650681,
+      "sha256": "76e28390599eb33f44af6ccf304ad66e26ec1753e620d298266aa2a5d08d89ee"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0171.jsonl": {
+      "bytes": 59770,
+      "sha256": "772c375605a3f6b19178e2aa1b3cd2ac136f119de9057c79d73a9523eb5724e9"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0171.npz": {
+      "bytes": 558902,
+      "sha256": "5d9a8942e9d1fb58d43d0eb4d63264e9ca8649d9d64973d2f04e5378ead872ed"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0172.jsonl": {
+      "bytes": 59847,
+      "sha256": "d6b2fe6d27d2971d701ecd344bd7232d09d86c86dd88577b16e7200ae9eae670"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0172.npz": {
+      "bytes": 559566,
+      "sha256": "8c18c36dbca05fe5f86561ce67054764a3b67f567deb8f58ab74cd8871e10516"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0173.jsonl": {
+      "bytes": 63753,
+      "sha256": "a4da0d2d1a2dbf5f4d1f91ef3a3be60e65917f06bc725ce0c3edc7442e79dca7"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0173.npz": {
+      "bytes": 597568,
+      "sha256": "fbd74d3f3bd8c4594282ed7e879cb454dee0a506be7277f5dc1421ccc2e49e84"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0174.jsonl": {
+      "bytes": 147778,
+      "sha256": "b43c58a964a2bcf10a24a6c2adfc78515d44537a1e1187183e16870b0311be9c"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0174.npz": {
+      "bytes": 1540909,
+      "sha256": "9b9f528e54c26f3bbbefe61b4f995db4c9e3660a9a88d9840a90a38377fd528e"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0175.jsonl": {
+      "bytes": 68084,
+      "sha256": "10bd6bbb60f7f564a1c301978c79da5fc35249f9bdd2c40bbfdbf384b29842ca"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0175.npz": {
+      "bytes": 649612,
+      "sha256": "32cf724bbb57e01c7d68bfc36953a2c88bfa9d6f4b474b6fdc5ec483b847bc7d"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0176.jsonl": {
+      "bytes": 65206,
+      "sha256": "02bfc9ed5bf06831e0d4985f7b93265f1394d9deb6c1a185f6542f968c562082"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0176.npz": {
+      "bytes": 620333,
+      "sha256": "2bebd834dbca45d9e2a3c133f0d0bb216e08e6fc6b9496a3e25920049937b3f3"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0177.jsonl": {
+      "bytes": 67418,
+      "sha256": "6a22cb430104be795cda77fc2a8abcf08c3e040f9016a5ce21c15a04ad406df8"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0177.npz": {
+      "bytes": 637560,
+      "sha256": "d758637eb2276257075f95d6e04d865673eafaf9e0017983488ba7fc9104cdc5"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0178.jsonl": {
+      "bytes": 62817,
+      "sha256": "a2e3eeef8f094cc2999525066ac1c0edd48057f15851e19aa48c782302dbc242"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0178.npz": {
+      "bytes": 589539,
+      "sha256": "f7f35e01eebcd22bc59021e690da275a0f4d7621ef17bbabff4f63774c11ed98"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0179.jsonl": {
+      "bytes": 66260,
+      "sha256": "a352ceb3c6aace98936002d57dece4d7eeadeadbc315fdc64a7d859d90135303"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0179.npz": {
+      "bytes": 632405,
+      "sha256": "432abd1f00387463229321421f8253349205073fe75c647581bddd62a1551ef3"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0180.jsonl": {
+      "bytes": 147430,
+      "sha256": "432669c8eadbd118c788f42ef4125be2cf9db9e47ddc1280c1982a0efd1ca3fa"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0180.npz": {
+      "bytes": 1536233,
+      "sha256": "872d560535f54949227138341bec13e553b77e7cae6db76eb9c0d52c135ff8cf"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0181.jsonl": {
+      "bytes": 66744,
+      "sha256": "8e35378ced849a2fb5333570241a47f14e69efc37aca5d83c84c1eb7cd5679de"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0181.npz": {
+      "bytes": 630543,
+      "sha256": "6df424f35165228d5550084347fbff86046e89c496e93b877c95ea4b2ce3d672"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0182.jsonl": {
+      "bytes": 62567,
+      "sha256": "056344f111e0b0b889cc9f0cf8f0151d54a7524e651c289228b463ec4ed8e1b5"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0182.npz": {
+      "bytes": 589154,
+      "sha256": "74841c0f77ec3cde7468da395d41999f9f8d1bf4879542b1ed077b77b49c787d"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0183.jsonl": {
+      "bytes": 65564,
+      "sha256": "52fa54a35eac681b79ce71884efa771cbc9de21aaa4ecb0541f120170370de96"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0183.npz": {
+      "bytes": 622688,
+      "sha256": "c4f6454b704fa9f66d4ce5897319c8787f23d8f2849dc7279e1665c255cba5b1"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0184.jsonl": {
+      "bytes": 61576,
+      "sha256": "f3f926736f1b2a26556ec19bd35a43ef3516b5af7c5c56c6edbf928b83f21deb"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0184.npz": {
+      "bytes": 577931,
+      "sha256": "320102f02f96cd32c2bf1d66d2e7ce52a1211098bd1f2eb9c8a3274e8cb4d56f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0185.jsonl": {
+      "bytes": 64653,
+      "sha256": "b2dc8bc3c61da47ac17119fdeb7bfeddbb23f65ba50dd40b368c01496ec55602"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0185.npz": {
+      "bytes": 609925,
+      "sha256": "b73bb2e829afe91c0aa211c2b2902840d4443de6458039d938cc0f1ab211b6c9"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0186.jsonl": {
+      "bytes": 148044,
+      "sha256": "d248960e37021c9a00a253b8e498c06aa0698f4031808c12580c17a77d79a302"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0186.npz": {
+      "bytes": 1542469,
+      "sha256": "d89c35c6cd240ed6ea86728cc79c39e1efa5a74484e2eb9e1635c6569475b0dc"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0187.jsonl": {
+      "bytes": 65528,
+      "sha256": "cfa75e39a8c01ba11c5ae97cee642beb22ac1a0e8ed063fe47fd6f83284f4d89"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0187.npz": {
+      "bytes": 618801,
+      "sha256": "bc3e275dc1617817c2e007d46627c19fa890828cb0866328c376301a221d968c"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0188.jsonl": {
+      "bytes": 63631,
+      "sha256": "9160deaa520a2d6723c4deb742cb0f0d4b5cd053f63be4e4acce92acc4b8d4b5"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0188.npz": {
+      "bytes": 597164,
+      "sha256": "20ab279d8b9e9a7b7a3cb80085ee4549daa6974b6fda36a2abca210b60aa5688"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0189.jsonl": {
+      "bytes": 66813,
+      "sha256": "6dd551f0c916c448b7e3931b2f975d75ccb97a18af259e516bf4f0d19862bbbd"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0189.npz": {
+      "bytes": 637816,
+      "sha256": "038f0198d5c712148052c667601ae52a478fa2c1231f8077ec69bde2579280bb"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0190.jsonl": {
+      "bytes": 66709,
+      "sha256": "d4480d45a0f98620876b9b11ec64c4411e02d449567c5d8741c5f203c656a830"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0190.npz": {
+      "bytes": 627673,
+      "sha256": "20535152abdb616fefe496fab45f1c29e68a012a39765e0a73a759272ac08891"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0191.jsonl": {
+      "bytes": 63854,
+      "sha256": "d821ff43811392a38a0c177ce1170662f2d254a0e19337a980cc21aa3e75ce23"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0191.npz": {
+      "bytes": 605154,
+      "sha256": "5edee5dfa2f311ef172a28e1b3a13cd52a66f56cd826632a621caad7b7381206"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0192.jsonl": {
+      "bytes": 148198,
+      "sha256": "88ecaa8475292fb47cdeafa2460f9b7f60034bc7c068b071352ebab2865a3468"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0192.npz": {
+      "bytes": 1566270,
+      "sha256": "481b9cf9f29d91861ef832c696737ee2ebbc7f21df78f6bddd21de290252487f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0193.jsonl": {
+      "bytes": 62456,
+      "sha256": "be743ef73a6c3c01c6c5ae92227828afc4c681c88ffce9b989f6cb4f3c4d8704"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0193.npz": {
+      "bytes": 588576,
+      "sha256": "18a162f2bd96727aa7fd81f47a80b312835de2fb430913957afc32c93fce9945"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0194.jsonl": {
+      "bytes": 63784,
+      "sha256": "472ebf31c86c3a5d8a7b4396021721b7c657698c59dcfb18949caf07b05a8308"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0194.npz": {
+      "bytes": 603202,
+      "sha256": "fc202fc446db739e5f6bbb8b490a49621ddd134a8a7d52bbc7a657c0cff6f7d9"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0195.jsonl": {
+      "bytes": 62686,
+      "sha256": "06d70bb4ff6701f24e583a5c4751a4f609e6dd05f65b9f601502efc7888d32fc"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0195.npz": {
+      "bytes": 588513,
+      "sha256": "b3949ff6ce626915bf188150ab1efef1a8833312023685ff2407209089aaa643"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0196.jsonl": {
+      "bytes": 66076,
+      "sha256": "89614686f7070299b5c178081841e3114e0757471feb382b5c526ded0f72bd7a"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0196.npz": {
+      "bytes": 632536,
+      "sha256": "88cfab3425ec282541a4d14416cc7c025c2b00deaa6ac1a4f2db27a48b7a6a6a"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0197.jsonl": {
+      "bytes": 68321,
+      "sha256": "58180a21dd981615beb44378ab48b12b2342251dfdd4c0026ca055cb7d74be0f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0197.npz": {
+      "bytes": 655506,
+      "sha256": "2c27b339044918b183f8d4b48c39a179141057c77a0b8251bb70aeb4d0ed083b"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0198.jsonl": {
+      "bytes": 148293,
+      "sha256": "b5e8c8aee91cefb090bcf5e6e2efa30aa80d9247115ae77f2fbd03978ca88de0"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0198.npz": {
+      "bytes": 1537901,
+      "sha256": "b8c66bc228fb82ea23fe73a00752cd3cef155439858656565f5ef75eb629d398"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0199.jsonl": {
+      "bytes": 68321,
+      "sha256": "4f383d26cecd570fee4a5986d8784da70b34c063c602aabedef355043e2c4884"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0199.npz": {
+      "bytes": 650444,
+      "sha256": "8f5a8f66c67af06f30a05d7fd491c09a1ec3fa8a30c3780c8f4fd522cec732b9"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0200.jsonl": {
+      "bytes": 59912,
+      "sha256": "a0d063babecc798e3a82cd678c4f743fc6fc6bda96bac8923e512363a8ecc7a5"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0200.npz": {
+      "bytes": 560229,
+      "sha256": "5187f13037fbb6f4b0ebee67dc4d40b028d53e7aad7038976895801d82d44e03"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0201.jsonl": {
+      "bytes": 63996,
+      "sha256": "e6d0f0a8bc8dd1010f95bc20823a37a339d9623b24d9b616338da3d15611b43e"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0201.npz": {
+      "bytes": 606064,
+      "sha256": "483335e904b7072f676a3aebf1b73e49a22ade97ffb2b2fdbe1848c78eead8a6"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0202.jsonl": {
+      "bytes": 65752,
+      "sha256": "28222ff97ee24aa561bfdec3ad060fe23345a5d46d8873a62974d9f3ca0a40eb"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0202.npz": {
+      "bytes": 618551,
+      "sha256": "d4da06ccd9588982c085834f6f71d8556802a3ae2b56f4ee9389f0139801a18c"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0203.jsonl": {
+      "bytes": 64808,
+      "sha256": "5e93896e2962c20e7b6d19647d198e89467e84bceb2d4e3ad39f0f0acc15e863"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0203.npz": {
+      "bytes": 614293,
+      "sha256": "a3318ec8a1907f4319d9ae0bf9386ae1d5b813a2715dbb09017d7fc18f78723c"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0204.jsonl": {
+      "bytes": 148249,
+      "sha256": "176fa3f0be7f5663793af5ed9fbaf16ef8a79104cf3403030d3e153039855fc4"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0204.npz": {
+      "bytes": 1529895,
+      "sha256": "ced15cf248a44c6eb87896bb2421960cabcec552095a2f307d7edb0b1300d979"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0205.jsonl": {
+      "bytes": 66227,
+      "sha256": "dfdb0a079d3d0ac3f7305c8891630632cf408a3abd60d4ea148ccd705e220e8d"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0205.npz": {
+      "bytes": 633991,
+      "sha256": "9691d2758cdbb261ad27ae5f2baddffc020f39c07ef9bd20dd75de5c9872ec14"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0206.jsonl": {
+      "bytes": 66333,
+      "sha256": "c7a6e0530579b1902ca0582926f48fa7707da9c8a46c15bd79fab07851d6a578"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0206.npz": {
+      "bytes": 634673,
+      "sha256": "43902b3f913971eb9661049a9b5f74be45dea0aeac2b023dd4bf1fa1cd0975fd"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0207.jsonl": {
+      "bytes": 64603,
+      "sha256": "be535b982150ed6bd7b1cd07fb1d77c453569b317021cee349009c3079ef324f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0207.npz": {
+      "bytes": 611584,
+      "sha256": "95e6854a743932d3b69c71fa179095b23a948e13dab46ee20d20b8056cd38b34"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0208.jsonl": {
+      "bytes": 67166,
+      "sha256": "bba560b5d6dd37dca18b27f6444a8ea44a523345e1271eaf4cfd67c5831cc8a4"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0208.npz": {
+      "bytes": 649045,
+      "sha256": "be660773593869ad6d4b2f7ac0faeb562a6614682f2674480e3f815683955bb8"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0209.jsonl": {
+      "bytes": 63485,
+      "sha256": "7cf947f9e50edc6b3f81ad80f653bce95ec4c2c98230bc08631bd5049cb714ba"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0209.npz": {
+      "bytes": 600914,
+      "sha256": "e7c5bbd7cbbeac1e4de9726cb3039f639511e72a660c0833cc76472d7108bffd"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0210.jsonl": {
+      "bytes": 148109,
+      "sha256": "2cf5057f049dd33018f449061c7c95cccb4c84aab1399b1f3074658180266978"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0210.npz": {
+      "bytes": 1547489,
+      "sha256": "d9c65a7b7a5841b4ac7edcabb739a9c5bc252c2d454f15d05bd181af5beac4a5"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0211.jsonl": {
+      "bytes": 64833,
+      "sha256": "38ae2fb271fef707004d057e6a12c19f2725a68db4a662b30ed34db3f28876b1"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0211.npz": {
+      "bytes": 613233,
+      "sha256": "d5c8ecdb7b60b05d7a764e2b153b8c5f687bb7c208f7af50c7e8733e5ca68341"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0212.jsonl": {
+      "bytes": 64450,
+      "sha256": "10ebe3773831825555b87eb10121b430e03aef556b572cfc3f247c958af9c288"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0212.npz": {
+      "bytes": 609091,
+      "sha256": "ebccc9a2ba6e33358189d4c4b66b60cc6cc391cdc03cb38ccc52ad2c26276559"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0213.jsonl": {
+      "bytes": 67466,
+      "sha256": "f99b0ba97e5367b4898afb91fac1b0278ed6cfe72f85132341ffbf21420ccfa6"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0213.npz": {
+      "bytes": 639266,
+      "sha256": "7bc0d43a021662ef874ace6bf34b1ac7bc5c5be14a059a4f9709b108ba3d4267"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0214.jsonl": {
+      "bytes": 68299,
+      "sha256": "b40a27ddef943f1e26050798013f1f6f0d3ee92ad774438644d3aef6f96b5e06"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0214.npz": {
+      "bytes": 648326,
+      "sha256": "9a80e9e5d0453ca5e4dd6f01223a7ba4ab8c4279416dc2a035fb02d6188f9486"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0215.jsonl": {
+      "bytes": 61690,
+      "sha256": "c53b5b4f6260229530f2ff6a745e300f0fd9e0ae7b71423e323978704a6a30f8"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0215.npz": {
+      "bytes": 582683,
+      "sha256": "2bac584d1886faf06c79955c97db2bcfec3e0202b0a6dbce00d23ac0bb025ac9"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0216.jsonl": {
+      "bytes": 146196,
+      "sha256": "f352d28ae677c6e1c85909a924668a442a15c3d6a36dc0a18d7d7aecc9bf5f3a"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0216.npz": {
+      "bytes": 1491627,
+      "sha256": "5fb03e672a6e4a996a6d682c02d3ddc5d11b9adbad28c5029ee54e5d5d7f6058"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0217.jsonl": {
+      "bytes": 63731,
+      "sha256": "d7a13a534398b3f312c5d9b63badfe93ad374e359b3de374fb2aff57a12d7868"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0217.npz": {
+      "bytes": 602138,
+      "sha256": "5810a99f518dfadbe0383d0118d260d3811bbb40a6de365f0b0817c1c808ba79"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0218.jsonl": {
+      "bytes": 66196,
+      "sha256": "4885ec5c44d7400022ac3e751b1b922457f5fa247365523933371df810b4f3b6"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0218.npz": {
+      "bytes": 636202,
+      "sha256": "b07594a25f68ec0ce3288fc5cadad3e1f7be2485296607c291d184c41e1a2c76"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0219.jsonl": {
+      "bytes": 66279,
+      "sha256": "ca9588640e4f0382fa240ad3d1eb0a5514ce03fca99e5b33a3dc801dd6c78716"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0219.npz": {
+      "bytes": 628785,
+      "sha256": "367878966237f8b12983fbe41509980f6c9ebfa334a5d754b0db3b2b8a540555"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0220.jsonl": {
+      "bytes": 68553,
+      "sha256": "ed0fbedb8402d8a5a9df3d7d10610c9d5bfb982c956c6ce5b6d506d5d12e2e42"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0220.npz": {
+      "bytes": 656160,
+      "sha256": "2a1a1c9844432967938d2e830b909e6460743bc3bcfa76b2092e32e8ae5af73d"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0221.jsonl": {
+      "bytes": 64634,
+      "sha256": "e454c21c95d08541a9b4fbb6aded6ce55e8cae243a26ee883d6f3d77835cca26"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0221.npz": {
+      "bytes": 609441,
+      "sha256": "67c79dc6389d987cc68839c0189856ac879e151b6b830b13ee0abeacfeb0afd4"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0222.jsonl": {
+      "bytes": 147262,
+      "sha256": "4e98ae2b61a9c637f6ff91c338e4339da795dcd2530d818df3c8f6cc944b69e4"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0222.npz": {
+      "bytes": 1550990,
+      "sha256": "b72475cbd5ce865118d20112c4c12e0929c8dfb367b90e3ced9cad8fd5f367f8"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0223.jsonl": {
+      "bytes": 63840,
+      "sha256": "5268259710b4684c4ae105ad52ea17622c34402d04d342c6573e9f291f5fb3e2"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0223.npz": {
+      "bytes": 605356,
+      "sha256": "6302d1f9b1ebd1e56c29475fcd50f555b63d1cef204d8d3ebd48335ec06c8665"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0224.jsonl": {
+      "bytes": 66410,
+      "sha256": "1b5e218c66eedc876fadb41ad1c0c1ede0820feb2a240ff87d90b1b6f7117caf"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0224.npz": {
+      "bytes": 633804,
+      "sha256": "25d5609e85769ff8646b5885356853cdbedfd40d1173c39d2cfd1e83757c1e8b"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0225.jsonl": {
+      "bytes": 63744,
+      "sha256": "abf2ae041992cfed920d9545568024523f73bd1dfea78f473ca93e5aaadf25dc"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0225.npz": {
+      "bytes": 600449,
+      "sha256": "97aa981488b1b7ab4600fcad794c9355da5c21ec083870fd852216b464180ac4"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0226.jsonl": {
+      "bytes": 68260,
+      "sha256": "0153aa4e7f26a2ed2973b1a561fd94de6afba6362a9ccdd49f5827c7604bbede"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0226.npz": {
+      "bytes": 649147,
+      "sha256": "4af1d9067555a66d55ef81ea46aabcaaf69bf7182ef3143e6849010833f2461c"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0227.jsonl": {
+      "bytes": 67216,
+      "sha256": "5d83a51f45d6e0dcbc2f33c9b4f5ae52e88b52bd8223d78f63e14b9e22e8b3f6"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0227.npz": {
+      "bytes": 639207,
+      "sha256": "2363cfb238ba87eb382633afbb70e2b71cf29b1ba4917418fbb3b1af882971be"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0228.jsonl": {
+      "bytes": 147611,
+      "sha256": "6cb9b8cbd6e59035fbc41f31c8cb21715d33974329ae3c10b46ebf878e09779e"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0228.npz": {
+      "bytes": 1548895,
+      "sha256": "952590358adeae20819edae252756a696992ba026bce6bde033366a0ab565b98"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0229.jsonl": {
+      "bytes": 60697,
+      "sha256": "051aa0f68993b5367f38920bef611e79e875133c199fc7c08497f90f5107d900"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0229.npz": {
+      "bytes": 576460,
+      "sha256": "d4102be414c3d6eee1a11e04de4a0531c2b74172cbdc0962dfcb9abc9d746ed7"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0230.jsonl": {
+      "bytes": 67428,
+      "sha256": "caf5e9ff58f3ccb296091bb0367c5d08e48611e5f75b402346f90dd5698f467b"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0230.npz": {
+      "bytes": 638676,
+      "sha256": "7744d902b4c8073de5e890d7d79d93ed4815505b0cbcd9dfb03a5b54dfdfcbf4"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0231.jsonl": {
+      "bytes": 65536,
+      "sha256": "c21afdc178ca332943a46206072c4342943a4b6b4dbb063edd864d279b32bd0d"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0231.npz": {
+      "bytes": 618838,
+      "sha256": "638e1846b59f6c6944e98c230039f962017f252fc1f229aa239b66da22e90858"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0232.jsonl": {
+      "bytes": 60573,
+      "sha256": "c5158293a4c17a46f356ac716ae3bf8526349d348537df09e02f342d34f985bf"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0232.npz": {
+      "bytes": 569266,
+      "sha256": "8a8ba46de967e91ca33ac6d4b0f5e108a9802fd1c719f92c0b6426d07326862f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0233.jsonl": {
+      "bytes": 65518,
+      "sha256": "3ca068a8ff634b9d98ac32c6d65a18c6b02c23c22b01437305adfb3f58b749e7"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0233.npz": {
+      "bytes": 617606,
+      "sha256": "d1f3c229c3c046c41d65510b5ed419a58bb6988c5eaba3a5a76d05f95cd9b199"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0234.jsonl": {
+      "bytes": 147298,
+      "sha256": "3b6d82351ee268465c0b6b4aa4599ca8eadda178bd8665d0f2c2ca051562abf3"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0234.npz": {
+      "bytes": 1534138,
+      "sha256": "b405dcfbfa871537ca16f577e3debc60e041e855cdc3b8f6cf1c2d095d84f3f8"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0235.jsonl": {
+      "bytes": 64367,
+      "sha256": "f73dfaab395ce04a885f2c40817196a1e1d1fab19c06b5e65ae5becc3154bd7e"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0235.npz": {
+      "bytes": 610479,
+      "sha256": "4c4eda41d256f76fa09a9f83b35a76fec4cab12b0ac1ba2369fe64382b2231de"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0236.jsonl": {
+      "bytes": 61944,
+      "sha256": "1af491e212a4b565a5a6f993d9586071f0d773c4f65cc3b809598276d11c11db"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0236.npz": {
+      "bytes": 582953,
+      "sha256": "ce70a1d365849b7a69f91232f78f3fa0959572c88c90833e19453993910c2c21"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0237.jsonl": {
+      "bytes": 65232,
+      "sha256": "a41ffe6fa88d3b07faa1d8b7d9967e37ffe4e0e1cc3ac2905ab03a1e3f780851"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0237.npz": {
+      "bytes": 623377,
+      "sha256": "60cd852033654333eb29fcc2fd4b011fc61eb7c773528ffe3a8dde8e3101690e"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0238.jsonl": {
+      "bytes": 62812,
+      "sha256": "fc6fd3d1aaceaa9f8c87946c79edcb46aa335256c635d11f1d04b0141e43a696"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0238.npz": {
+      "bytes": 588621,
+      "sha256": "e186de39207386ea071a44b843a8e48cd6af7e17b862613a332c09878aad0d41"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0239.jsonl": {
+      "bytes": 67199,
+      "sha256": "a80544d8789b367d97c4bc499de0cd4c376766f744d84dad2f4ed03610502da6"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0239.npz": {
+      "bytes": 639354,
+      "sha256": "77da80f12cf457b103dc99c21e36d0970c35ca40208c26c2bf1146bb9bec774b"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0240.jsonl": {
+      "bytes": 44536,
+      "sha256": "9a8331110239f5eff63376b1e663c6d5ac662c85eec253b5ca0616c6b814183b"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0240.npz": {
+      "bytes": 502481,
+      "sha256": "67772f779e16a1ef03f85995e7f0cc70ddc9ed65bd6d564b4ea5d27548b3926f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0241.jsonl": {
+      "bytes": 61720,
+      "sha256": "af35f32f73c80ab3eaccdd9ae9590f45251a2d7e79fbe92f993adae6e288d82f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0241.npz": {
+      "bytes": 579780,
+      "sha256": "0e0cefdb8381907bd872953118e75b8bb0db2fde601cecd7d963d4ae7549f14c"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0242.jsonl": {
+      "bytes": 60679,
+      "sha256": "827c6bbb0eb96bcca2d572d4e10aa1a32759ac2d5e8f6df1c9cc7aeea73ba446"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0242.npz": {
+      "bytes": 569312,
+      "sha256": "d1d8dcba38692931581a003ba53cc639cb9f905a6bca464617d3ead477a0dab0"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0243.jsonl": {
+      "bytes": 67297,
+      "sha256": "d6a538850fab3abac3056ec9c7240ad7cd8ec897f47d93afa09c738b90bc4a5d"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0243.npz": {
+      "bytes": 639005,
+      "sha256": "fa9ef7e78fc22a718d292bd01d79c3f6c51325b1451ee6db50c9e7f2719594d1"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0244.jsonl": {
+      "bytes": 65311,
+      "sha256": "b03d888f58a00ec7d81463754d6b06e32514e39caad1c226a567e711eb503d4a"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0244.npz": {
+      "bytes": 619560,
+      "sha256": "daa7ccc7b260c055d793eaeeceb221ffc712dd9b5c2b829e870d045a01c0a9de"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0245.jsonl": {
+      "bytes": 64778,
+      "sha256": "fb7af81edc30f0a2611fac3b9a13fd2c1f18f2e400f42a59073c05a27c7c7b6e"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0245.npz": {
+      "bytes": 610971,
+      "sha256": "e5e10fcdb2964d470885ad51c22ea18a7cdefaa264fe39364fd2d34a8f1db60f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0246.jsonl": {
+      "bytes": 146919,
+      "sha256": "211d2f829c70f294c9fb7afbe99c1286783f213ca46fbcae88520a51907f3e7f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0246.npz": {
+      "bytes": 1530420,
+      "sha256": "8db5bd3ca3ae9be788a891650ee0271958f8c4722b0f1d710f76956cb304a5ff"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0247.jsonl": {
+      "bytes": 62860,
+      "sha256": "cb491c4eb1e3903c65a783a396350dde36277cc22cbb49ff6871b79d5c1b0a93"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0247.npz": {
+      "bytes": 589269,
+      "sha256": "fc2da15549ded83ab0488ae218953825582269bffab163a1c2d1a84fea3cab84"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0248.jsonl": {
+      "bytes": 61659,
+      "sha256": "60991050a5df6a109ae03448c3b30239642c7fd4c164aeca2f277c948f98347c"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0248.npz": {
+      "bytes": 579917,
+      "sha256": "0b4370fdae3b878ca9160c14dd8d7e487102d55587697f3e664b0bd3e9cd11b1"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0249.jsonl": {
+      "bytes": 67222,
+      "sha256": "a16c609d1693f295ac0d8e2ed1f9a191224cd6619aee0fbe19c60cdabbeeeb60"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0249.npz": {
+      "bytes": 646382,
+      "sha256": "8aa4e5b964a6f56367ab6b40c1781872453ae3dec9ec2b36f5275b1f2e8a0bc3"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0250.jsonl": {
+      "bytes": 63698,
+      "sha256": "992410aa57e9b72b59df6de5500a9689c4686241732cd3efabcd1215e40a6f7c"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0250.npz": {
+      "bytes": 600731,
+      "sha256": "0476579d106333fc52a92474b4a00ea9f6ee0a8f0decebc32c32df97ee91ef09"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0251.jsonl": {
+      "bytes": 65413,
+      "sha256": "a9dbcf3e4cc1813efec364bcec42aae2fdb0cb120efe9771bf30b8bac425fb18"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0251.npz": {
+      "bytes": 621102,
+      "sha256": "e773923b10cc1325334289708fad066a30893e4787fced67c012b69c0a7aa837"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0252.jsonl": {
+      "bytes": 94253,
+      "sha256": "0c5cee36cb99c9f7d51862c0eabf20f221fb8ac900396c6b3165110b12a32784"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0252.npz": {
+      "bytes": 1012048,
+      "sha256": "ee6b834a18fa3043278dd5da5485ed745cb32d36968af438cf812cde8a568de9"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0253.jsonl": {
+      "bytes": 67473,
+      "sha256": "644f653c1505d8f3debd56c9288bb35a8bd9540dc69cae6b30e6816560ed4ff9"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0253.npz": {
+      "bytes": 642282,
+      "sha256": "e71a54745921d2fffc393dd481a4bc5352923c6049b5cd135433134cc3434a59"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0254.jsonl": {
+      "bytes": 65574,
+      "sha256": "1efc69c137959062fb22a6186047e42d840fafca1c20cb91284bad2752f9048b"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0254.npz": {
+      "bytes": 620151,
+      "sha256": "c0e09040af63a9da1b848ab1709b32a5b60126315e40f274e3c17428db0bb502"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0255.jsonl": {
+      "bytes": 67631,
+      "sha256": "6986f0ab0d1c0f89b85213795d8576e8055f602b7015ed18fd01003b55098fd9"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0255.npz": {
+      "bytes": 643021,
+      "sha256": "3039915714ad34c089fcc508d19d27bc3c2783121343c5f200b3857dc4c46253"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0256.jsonl": {
+      "bytes": 68251,
+      "sha256": "0465948a55d4550a16751f89a14b89bce547cb99d11a3c7ff5fc3e5a1895480a"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0256.npz": {
+      "bytes": 646768,
+      "sha256": "d0dc31f2c0e7aa30e4330654dceb9c29e11fb7dde8496005862388be849ed30b"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0257.jsonl": {
+      "bytes": 61356,
+      "sha256": "a65c7c7efc119de99306735c05ef841acc41e9e6082e1523d592dc01613dd70a"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0257.npz": {
+      "bytes": 580359,
+      "sha256": "fa4297c29ee1fd950224512930e9b2e065a5bcd61a0aeac5f7714cbd1b788b01"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0258.jsonl": {
+      "bytes": 147638,
+      "sha256": "6d45140c628db02fccfc08a4ec4b48dccf369fdaa6785fb7e5696a83704132f4"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0258.npz": {
+      "bytes": 1539938,
+      "sha256": "969258bd9e078c2fc954c48e462f6294297b44faad487b93a893f5390bb6ee1d"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0259.jsonl": {
+      "bytes": 64862,
+      "sha256": "5aa73fffd82815be7711911ece183066f4317fc20524ae5cd36469668426b253"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0259.npz": {
+      "bytes": 610790,
+      "sha256": "9b37ecaef3e46e2d1ae491e26662846dd8f585e5438b526fd7c459e1f9c0a04a"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0260.jsonl": {
+      "bytes": 63713,
+      "sha256": "c5668c06114536df3e942e7f8ff05b932971bd46250dfef604c2924c127cafa8"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0260.npz": {
+      "bytes": 603431,
+      "sha256": "1fb4e975aa8ac129f3c82c3a6a94f9aa9f5ac7f35140909cd1f9eacd02ecdb1d"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0261.jsonl": {
+      "bytes": 62680,
+      "sha256": "0601e71a0358947b7d1252935f520d03ddf4bfa876d5cae6ef0dfb9d7343cafb"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0261.npz": {
+      "bytes": 587800,
+      "sha256": "96a6a4dc5e869f30faeabff743eca306951005120ab93e1c587040b25028c328"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0262.jsonl": {
+      "bytes": 61479,
+      "sha256": "f6f3d844f3a15e56e84060fed4cf89773f2f2de56ae65d9f4446a71d2b5509a4"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0262.npz": {
+      "bytes": 583987,
+      "sha256": "709a28da34f2117d599fa158cdf0274598c32caf3d3c9c52b38cc9a565244d21"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0263.jsonl": {
+      "bytes": 61644,
+      "sha256": "f089586a36e8a88a126b1b21f418872c4f1502c414a6c99450d6e6d952e2a90f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0263.npz": {
+      "bytes": 580645,
+      "sha256": "f336bf8cdfa66b9370e181897329605dced56d5b4794a5850af3e6a59dbe5228"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0264.jsonl": {
+      "bytes": 147590,
+      "sha256": "3bea20332634cf1c04d3751e2fdd7ac3d02bc10fdbff0e452a19a719d2ec64d8"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0264.npz": {
+      "bytes": 1536994,
+      "sha256": "fcccf4510282eb9a079d3bbbdfc7cb7030ca841424519f658860b10a03f5cf22"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0265.jsonl": {
+      "bytes": 64593,
+      "sha256": "5505c8b60c1c045f3b7edd96018f513cb5995b9784f2f756a76025b5e6ce7932"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0265.npz": {
+      "bytes": 607946,
+      "sha256": "e6f1b77e5e28c7ec21866589dce492fa15b811fe9196c668cdf8d4769e2aeb8f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0266.jsonl": {
+      "bytes": 64553,
+      "sha256": "d73679988b09d0a946c0aa45608de21d4decc9eb3d184db9db79271f0eb9624e"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0266.npz": {
+      "bytes": 606821,
+      "sha256": "c0d62cc0e2e4873ea45ad788f72a3219a50ac9e638296294b77e8d229073c9ba"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0267.jsonl": {
+      "bytes": 67461,
+      "sha256": "0e59f3e6d85804ac206ddb48feddb7ca1a993afee95d73a0281f372861ed1b60"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0267.npz": {
+      "bytes": 640340,
+      "sha256": "958e81255fd1993a1be00ec989e07832559bb32177939c57a6038ac23a3f2811"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0268.jsonl": {
+      "bytes": 64662,
+      "sha256": "4a1f4b7ed7cac875db41ec19b5a1906f7c3ae7bc3938c494c63b7797b3fdbe79"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0268.npz": {
+      "bytes": 615009,
+      "sha256": "6d3948034d46af091828760eab2c5c4b7a0a498afda61df26715e3d3461dfd67"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0269.jsonl": {
+      "bytes": 64659,
+      "sha256": "59c924565fabb0a1680577dc3a2f70a7540d76ce9f67dd02e2f8f176995dc44d"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0269.npz": {
+      "bytes": 611082,
+      "sha256": "6873dea477ae7b9174627e830618165bfc6db89237e48bfc3eab9b1428c4542b"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0270.jsonl": {
+      "bytes": 147718,
+      "sha256": "ef482c9831111306b58b91de651574a3333128e4c6eb9234edb6f2a58573720c"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0270.npz": {
+      "bytes": 1527286,
+      "sha256": "5ae8c41f497245b1646bf05471f733a9d03a17c8809bbfa0eccd4d55fb344d96"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0271.jsonl": {
+      "bytes": 61513,
+      "sha256": "77db817d2ffeaf3ce4c23feeadc71e4eb76423c8db8d36bdd3dd7361005e2fc2"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0271.npz": {
+      "bytes": 582694,
+      "sha256": "d5609e862d9c9cceab4f9a28cd71c06aadee7ca9ead69c29abe0f564db6be743"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0272.jsonl": {
+      "bytes": 68453,
+      "sha256": "d91b394cba5e0f52a1ea0d9e99d35e0414e877e507108e4637ccf19c8941020f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0272.npz": {
+      "bytes": 648826,
+      "sha256": "4d49e7fa9bb0e374479ed2dee94de535c0e05009a2910b9520b4e6267dfc22f6"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0273.jsonl": {
+      "bytes": 65495,
+      "sha256": "734a847fffa0fd09d46eb8d3f53c44fe5257eb195a832efb14203596e0b13717"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0273.npz": {
+      "bytes": 617862,
+      "sha256": "54a3c1539595bbb4eeb4380443bd50f2a883a9f1c134ae76327a2507a65e973d"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0274.jsonl": {
+      "bytes": 64730,
+      "sha256": "f3ca6a0839a709129f6c83328c2cd867c8c3ca19e5f8e8a21e2c68a295b8ae42"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0274.npz": {
+      "bytes": 619578,
+      "sha256": "36f2365f65e0273d488f72615ffb53448909c9daa01c15ddd696e068b79d8426"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0275.jsonl": {
+      "bytes": 67229,
+      "sha256": "08a4c92160153df17fc413baa1cf4ae45db857fd9ec933584cb438f0123ce212"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0275.npz": {
+      "bytes": 642298,
+      "sha256": "a7da84eeb1e24e05aec7826fe83d3a82141319051de9789fb796fde5ed278d49"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0276.jsonl": {
+      "bytes": 148353,
+      "sha256": "9e60ef6cf660c4e2e76a886cda61c311ed408b024941bdd56bdd9a89731209fe"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0276.npz": {
+      "bytes": 1546788,
+      "sha256": "b8fe60b7057edddd551c5dc07844cafff89b251546870a9b2df4bbbe66c7d805"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0277.jsonl": {
+      "bytes": 65462,
+      "sha256": "e913d509b0b546613bf8eb2b9b185fefea1b4e6eca47b51cf4c8610351cdbe88"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0277.npz": {
+      "bytes": 618345,
+      "sha256": "ae61ffe786cbb2edaccded5b0aafbe3064891b1c8ac8bd432acb07a73e53e242"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0278.jsonl": {
+      "bytes": 67308,
+      "sha256": "ae3f8b56df8892f8a5d0d5b92e2aa093070fc60f971dbfefdf279fe74a3c1653"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0278.npz": {
+      "bytes": 638664,
+      "sha256": "b9397dffd82c43c4ef9bc14ab7eb0d64faeda7224b37f110f870f99955724c88"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0279.jsonl": {
+      "bytes": 67977,
+      "sha256": "1e6407fa60a84c89305aaf4ca4f6dff5c8b2d4b9f0aff2ec4416272fd66157a4"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0279.npz": {
+      "bytes": 645490,
+      "sha256": "0b1867d92bd410a63f233212dd0d638bc70933900735bb80dceafa84c87a5f8f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0280.jsonl": {
+      "bytes": 62448,
+      "sha256": "59f8755c44f3498d16a509db64a6f564eeed943928fead4482e06ec581faa003"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0280.npz": {
+      "bytes": 592558,
+      "sha256": "0dcac8ae2d984894af92f7e40867af1c500964b595cc38fd841ac504ef7f1295"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0281.jsonl": {
+      "bytes": 67421,
+      "sha256": "d8229876eb1ee84c76d6f473456164e6e6d1f9120d48f55f3541517da6a8fdb4"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0281.npz": {
+      "bytes": 637179,
+      "sha256": "4d5e711b62f954798172ed3cccfcad32663098effe81f5500de234b60d0f3ffb"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0282.jsonl": {
+      "bytes": 147855,
+      "sha256": "07a5e6729603ea6233ac0833f3509fb3488e8d7408c8d8e1c3830d98c560b09f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0282.npz": {
+      "bytes": 1562404,
+      "sha256": "c3478d1f288b76ed8b6ebecb5a10e430affcd31fb301b4c8d42deefe4669702c"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0283.jsonl": {
+      "bytes": 64413,
+      "sha256": "882935eee55321618c1833b2829bd5da83142d5da6be5ff4db6456ee3b70cc6b"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0283.npz": {
+      "bytes": 610150,
+      "sha256": "a250392b183996451f313c05cd741c4b202b83179d799c553d1a9a036c37ba43"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0284.jsonl": {
+      "bytes": 66689,
+      "sha256": "ffb93cf469cb747713ad7ad2f0f6094a18740e8745a857fddc3157fa50bbd5cf"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0284.npz": {
+      "bytes": 630547,
+      "sha256": "59a73305d6aaa9b2837a54104b2b76ddbaacc7f09689449cb8afb8552b6ad36e"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0285.jsonl": {
+      "bytes": 64561,
+      "sha256": "8f9aa7e76c3b091f16896fc7edc906e23e9a8e71272873881b509de3af90a430"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0285.npz": {
+      "bytes": 606498,
+      "sha256": "a2c41ad0e5d39263576202935092548dc3eabddb12285b0818616fb938ac4c7f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0286.jsonl": {
+      "bytes": 64638,
+      "sha256": "e68456aa5673a62b90360c641eb69ec749e39300082976e3d89da90ddf72a483"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0286.npz": {
+      "bytes": 606190,
+      "sha256": "0b8662dd06fa0705d8b29356d84ee2a21a366fb5979588c0fe6b5e24724c33aa"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0287.jsonl": {
+      "bytes": 62896,
+      "sha256": "054bb2a45d4df72b9e7dc46a1fc60a5b276adf25d0894e4d4efd02be09e16e77"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0287.npz": {
+      "bytes": 590936,
+      "sha256": "e4d58f8bceca34014de1d68b80ac9b71c0289be3cfbe4145783ec96b8a4b1736"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0288.jsonl": {
+      "bytes": 147713,
+      "sha256": "5deee17546695fecbdf820b796e63c04ac0b4f1b6ab753e32cf6cfb20c51116c"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0288.npz": {
+      "bytes": 1552068,
+      "sha256": "d4569a00f966e2a356f904ab6db27eb55dd5883e12294a6200dfb58b93f42122"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0289.jsonl": {
+      "bytes": 66093,
+      "sha256": "cda44abb5c9929dae6bc7033ba76b2606c94f440a1897f2990f39363026ff842"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0289.npz": {
+      "bytes": 634039,
+      "sha256": "ce175c5fd05f493dc430bf03860b84069bfdcc96370c97fa19368a848c47de2f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0290.jsonl": {
+      "bytes": 64713,
+      "sha256": "c6145c805462081dcabae03f8a20cab7293de9a11fe4eca21e294b37ed52f1ab"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0290.npz": {
+      "bytes": 607006,
+      "sha256": "a2b8cc8c5d9428fff73bfcec649d0b092eb83aece0678b7226bf440032d756b3"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0291.jsonl": {
+      "bytes": 67139,
+      "sha256": "c483aa29bd157d14c587204ec24db828321bf8b54aa83e09f45808a193f46f6d"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0291.npz": {
+      "bytes": 641545,
+      "sha256": "96e7dc8ae3df88714c5226acc6692182c47e29a82a80ec3e21f546bc8d1559f7"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0292.jsonl": {
+      "bytes": 65529,
+      "sha256": "08d53b519320bf59b5863b064d4cee89484175d0d29b605a5f8a6c573b47b352"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0292.npz": {
+      "bytes": 622648,
+      "sha256": "539aad0016b450e7fcdff690cb4470aeed6765c76e611cf6a1656a915dd159d6"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0293.jsonl": {
+      "bytes": 67449,
+      "sha256": "02a45e2d03779dc376ca78f3d37298df80177906fa9c08442b925945be888001"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0293.npz": {
+      "bytes": 641173,
+      "sha256": "6a264d595dc38fb3374be7037a53d993c744bf455e404db370c2a453574b7a0c"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0294.jsonl": {
+      "bytes": 148430,
+      "sha256": "43a2046d2aa4251cf02c848c94af3122e266e7a51dcf6db99975693de0a05772"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0294.npz": {
+      "bytes": 1520624,
+      "sha256": "913dadbdff8361702a2ac1930f88a56a4ce62381dadce3d513bc9c8a56b0d84f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0295.jsonl": {
+      "bytes": 66261,
+      "sha256": "cf5a543d17030b08ce95e0d0090d773c66d762dc5e879752e8919c88de15d520"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0295.npz": {
+      "bytes": 630536,
+      "sha256": "4e97466d2d72112ec9005914bcd259ee6cf20920efd5a4ebe423f060337c9333"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0296.jsonl": {
+      "bytes": 63647,
+      "sha256": "9676c0b76e2d2050cb70026771bd53623fdd9e36510c4a405dca5b5660629656"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0296.npz": {
+      "bytes": 599683,
+      "sha256": "78ef0fb55eb3660af77a18f5a72d22a927364914c5aed879f3943f9c8f1f163a"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0297.jsonl": {
+      "bytes": 66629,
+      "sha256": "26715ce2a768fd80bba83338e2a10f07c674e6329b4847a4542e373f41a7ba72"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0297.npz": {
+      "bytes": 626878,
+      "sha256": "b62d0a3f2ab1a8f6c125745a21d64751ba887ecebda8a222ae90e388aaefd920"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0298.jsonl": {
+      "bytes": 66617,
+      "sha256": "a107b66c7518ebfe9ad5b5700e72b091a93f4ef823327061426eb12aab470d99"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0298.npz": {
+      "bytes": 629682,
+      "sha256": "121b69196caadd71e750eb6356668a3eecef6e595488f974492df72bf59cca2f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0299.jsonl": {
+      "bytes": 65573,
+      "sha256": "63f4d6e848c0dc40357bf32295d9aa5768052699fca9a3be1d94b649410012d4"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0299.npz": {
+      "bytes": 619233,
+      "sha256": "646497e22a2f2f232d3fd98c9defb2b9673146744f037b8fb7dda7fd5076acf4"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0300.jsonl": {
+      "bytes": 147267,
+      "sha256": "5d93ec3bf4342e586ea6e1c9da34dba9d32876a17d227de74ad12058b5c99e71"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0300.npz": {
+      "bytes": 1548082,
+      "sha256": "32fc0331b6698a10501cc61810d48c68b037ece53f8933ee9c124aeefed8e26b"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0301.jsonl": {
+      "bytes": 67098,
+      "sha256": "b193f541dc985cc7a39c2148d28b4f79086f4f4cafa89b3763cdf769788d86b6"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0301.npz": {
+      "bytes": 637054,
+      "sha256": "f53b19bdc515e21c41f3934e522cf01822c40d60ff57e70e32338bf4bbfff5eb"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0302.jsonl": {
+      "bytes": 62561,
+      "sha256": "99c8fc86cae9c2c3a89545651d61df20860ffbb23641e7c1e3ac461d18f61ce7"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0302.npz": {
+      "bytes": 588860,
+      "sha256": "70154133343afb0f2a73df77f640443d9561fa330b5cc8731410f534c4d194c8"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0303.jsonl": {
+      "bytes": 65475,
+      "sha256": "927868cbea553015dfcffe91fbd0da26b3e4343d2f08e5cbad9b3bbdc5576331"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0303.npz": {
+      "bytes": 619785,
+      "sha256": "15b873eee6dafc707b3e3615f0003a44c6ff2cf5003294df6f6c84a715cd5bfa"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0304.jsonl": {
+      "bytes": 68313,
+      "sha256": "14bc142a17f562037e89f6c9429a1e6dfb7578586e9b67f12392676388328bbf"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0304.npz": {
+      "bytes": 650415,
+      "sha256": "18ed318bcce3fbb9b6fba3668d6c0901d0fefa16993e4500c2b04d2245397b24"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0305.jsonl": {
+      "bytes": 63869,
+      "sha256": "94301970a035730511d3b033e24c633169eb39022c88c0ca5a2d90403817ebb5"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0305.npz": {
+      "bytes": 599336,
+      "sha256": "230a856e205f07bd847338e36c238e6cb378821e5eeb6f31c954157c875f4013"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0306.jsonl": {
+      "bytes": 147999,
+      "sha256": "a27360bb3f3969406f3e5803d02575c71808ad00494647dfc302e86ce970fb63"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0306.npz": {
+      "bytes": 1533439,
+      "sha256": "f1f6fbbcf51727711e0fc367e723cd8f76c277f64797c285f39e942e4e98a3ce"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0307.jsonl": {
+      "bytes": 65410,
+      "sha256": "1915f8e9d127d0b580b802b13901570e20c5b1f8b6c01b45b2488942057159ca"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0307.npz": {
+      "bytes": 618156,
+      "sha256": "1e4677ee1629b871520e3a547cfa735298b28157b040f9c55a0f6eebc4c68f31"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0308.jsonl": {
+      "bytes": 65456,
+      "sha256": "617a26375ceaead341209a85e89e01740128a40417ae319845b28f2be9ddd7fd"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0308.npz": {
+      "bytes": 619487,
+      "sha256": "fb1ad1bb5ecc20f59e02513d6bd6d7a164a3a4f6244fadc9d8d72c5120057839"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0309.jsonl": {
+      "bytes": 63703,
+      "sha256": "3fd1fae46dbb80e28334cefa78ea65417a8ab0df36f288d02e43630e3f4be5d7"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0309.npz": {
+      "bytes": 601452,
+      "sha256": "aebb1bb95cefe2d4939ce9caa9306d9203fa1fe13bad52491d465da27e1637c7"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0310.jsonl": {
+      "bytes": 63711,
+      "sha256": "0bfd1d77ffb3a553d941307e3f1b0b2cd21a021473249ee840a7f94108d8afca"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0310.npz": {
+      "bytes": 601078,
+      "sha256": "f519cbd0a3b6f43790a8c61594a8a06cdf7cb3b9e902662ea47024ce0d4e5a89"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0311.jsonl": {
+      "bytes": 68371,
+      "sha256": "688ecb073bdcca0649d4813946af29d21c8a9a3add78af1ced685cf2f2620abc"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0311.npz": {
+      "bytes": 651357,
+      "sha256": "4f0c34ca6778fa66009475cc8a2db49ee57ca3e0ad9a9c5f2c3b4be3acee306b"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0312.jsonl": {
+      "bytes": 147850,
+      "sha256": "e58662d10a15e554c4bd260dd4939b7a87453efb6d12bc940f5be9b1546af5f5"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0312.npz": {
+      "bytes": 1571547,
+      "sha256": "2e5e70ee930ae6b29fec0e2a12174eef6a7fedfeb8287f31d9e0a064f8c48f44"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0313.jsonl": {
+      "bytes": 62726,
+      "sha256": "8b7574489acae954ef8505cc90f741acbdd6c96a4324440eb6f043738719a680"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0313.npz": {
+      "bytes": 591687,
+      "sha256": "50ceb1f49edb92e457e3f818d99c2ef48a9528cd60b09005f83e4061108bb649"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0314.jsonl": {
+      "bytes": 62343,
+      "sha256": "2c92f89a0c31c97ad9daa18f966a365aab7da23f7c98fc8d804d192757e48e17"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0314.npz": {
+      "bytes": 591733,
+      "sha256": "fba07dae6403feb6e84f39dfed033146588ebc07f8ca7e60cf0c30d8e90f5c06"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0315.jsonl": {
+      "bytes": 63469,
+      "sha256": "9fed36a41d1d9f049df88313203eb694e7f98affd3761618c26293b1780e0e03"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0315.npz": {
+      "bytes": 599901,
+      "sha256": "f89d7b4313a8829399b2c14521b403145e4f56b2d701b0f59d5bc16bd2ccb63a"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0316.jsonl": {
+      "bytes": 66619,
+      "sha256": "88c022b0f42cffd6f060ac1f7b7fc78e7a3350d51382061f8b4d05da764e4a45"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0316.npz": {
+      "bytes": 634318,
+      "sha256": "f6653b772bce2dcc6ab07e60630193e82c72457e93f21cc6d51a74b536cec5b4"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0317.jsonl": {
+      "bytes": 64280,
+      "sha256": "5dfd6940677a03680519df0bd338f4ef1ebe3b0af169cc117ac7e6c6626679f0"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0317.npz": {
+      "bytes": 613136,
+      "sha256": "459dfd358148ff1c13c9f480e52e89717122c622dadffff1dd69156a1f380a02"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0318.jsonl": {
+      "bytes": 148244,
+      "sha256": "84c817f4602dd3766e3d3729e8c919fea2ed1c67396aec3da99c975d463e0ffe"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0318.npz": {
+      "bytes": 1551338,
+      "sha256": "acba4202ab6d2dddf483e1f4cfec3a50a54329a53acdb0a07cbb2c02912c047b"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0319.jsonl": {
+      "bytes": 61642,
+      "sha256": "7b9d438895e36789b82a8a6b0457cdf3242d15844fd0878768d98e3f77b3bb04"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0319.npz": {
+      "bytes": 577243,
+      "sha256": "cdaa9077970d80eab7685459cc51423d9150d6f683451285a217eee8c7db5194"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0320.jsonl": {
+      "bytes": 64665,
+      "sha256": "14fbc5e5743efef2e8bac62852315c56c56c0054b02eaec3eb3eaf2175f68632"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0320.npz": {
+      "bytes": 611773,
+      "sha256": "eb33bf4353297dcdaf0d6ae865669e1940a2e1e03a6e526efbdf7fe45d5378bd"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0321.jsonl": {
+      "bytes": 64691,
+      "sha256": "0a2f4d61d04d91c651694d523830a6b5e79c165edab0a73353d41af5fece35f0"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0321.npz": {
+      "bytes": 609661,
+      "sha256": "5f313a5ee1d6b381cbb3edadb6b1388a21f40f1b546e7d2da7725706b6bdd5b1"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0322.jsonl": {
+      "bytes": 61652,
+      "sha256": "8d21afd850154829e8840e03df0bb5fe3b64bd643713c03450f71d436d18ce84"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0322.npz": {
+      "bytes": 579378,
+      "sha256": "84b7752b19a814e8f633a4d68b9aa5d9a001db286283c256dd1f4c933faf8201"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0323.jsonl": {
+      "bytes": 68615,
+      "sha256": "688f52603c75677dd09d4229077842a6ef366ff8f67994b08f6c9c788fbf8aec"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0323.npz": {
+      "bytes": 648028,
+      "sha256": "c2285cc167e7d44d0d4cd85069b04284d3bd9203f12a603cca1ed743c782f805"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0324.jsonl": {
+      "bytes": 148046,
+      "sha256": "25666f244754f6e0aefab7e8871c227f7d47f17e128515af602790f4c22f5d0f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0324.npz": {
+      "bytes": 1527527,
+      "sha256": "43969dcd246005d3ca6f1bc49d0022bc7fa21545f85dd1e9e60d15a7aff0a033"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0325.jsonl": {
+      "bytes": 64723,
+      "sha256": "8e0fb60e38102c4058e497eefd31229d0f6374752e7d6527969f1036b41bde43"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0325.npz": {
+      "bytes": 609457,
+      "sha256": "ef05619a5e6414b6e38b92a11b0e51c770986df8b108147308023fb6150212e6"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0326.jsonl": {
+      "bytes": 62956,
+      "sha256": "a718e1143a7988b28ef510828763f4cceb6bbe5036a4d95c0d91fee31d61f886"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0326.npz": {
+      "bytes": 585245,
+      "sha256": "1cf3688a478026d8335ecad8412ca3ec240d7a92860b94d43c121b7f11f676e2"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0327.jsonl": {
+      "bytes": 63428,
+      "sha256": "cae6eece86932bb14f6c6bb738c84fc128c8179d6ce6aee659a0de4d9461f085"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0327.npz": {
+      "bytes": 600528,
+      "sha256": "6c2e609502c3063e42b2847790a3b1a5d72fe395880cd417fbf96f39d4236c51"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0328.jsonl": {
+      "bytes": 66724,
+      "sha256": "2f460703b11673d0f2de15fa71e702bd12976d417208f3f3240c487dfa221f35"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0328.npz": {
+      "bytes": 634166,
+      "sha256": "41a759cd5e33315e5763ed70efba961e9f1ecb5d3eec636c741686e97bb3383d"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0329.jsonl": {
+      "bytes": 67461,
+      "sha256": "d6b208cd8b579cb85c435d239c2dcb22395c9bb17ae16a1811c8d3146afd74c7"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0329.npz": {
+      "bytes": 640061,
+      "sha256": "686d061f5f4a63e5dd484aaf74a16240fb3bcec73ed2af1dc4567b1f6b700862"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0330.jsonl": {
+      "bytes": 147431,
+      "sha256": "75defa49a3260eae8f944a815e8645fe461abd096da43e98e8da8158e145ab61"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0330.npz": {
+      "bytes": 1563833,
+      "sha256": "16114507b56b33a0dc4de1cf9674e427fd53b3390b371e9583b1b9df6325b864"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0331.jsonl": {
+      "bytes": 65572,
+      "sha256": "4780c84a3970d6a99008fd27e3374915eb66bc7401e90344bce142fc2b04d80d"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0331.npz": {
+      "bytes": 617281,
+      "sha256": "ecc503f2b11b54099425d6e3eaff35ae176e65119d14d33f8eabf343233a3486"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0332.jsonl": {
+      "bytes": 65389,
+      "sha256": "1d9acc668cd5cfaecb88fec089bc1732f610cc81c5a6aab7a48f5336b5300af6"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0332.npz": {
+      "bytes": 620162,
+      "sha256": "98af35c4a3f77487d0ad668f3c0d85f56c3d4c005122406c0037b0e5d5ed654c"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0333.jsonl": {
+      "bytes": 62669,
+      "sha256": "197a741b8644f730adfd43c10722307354cd4eb26f29c9f5b9cc95112ba4fde0"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0333.npz": {
+      "bytes": 592128,
+      "sha256": "aa51b0636c5688fd89eec2758f2e79383111b42fc509442f4bbe16c00c84d84b"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0334.jsonl": {
+      "bytes": 68446,
+      "sha256": "dd7bdf1cd36196fec4608be594ad44133743521b5b7e403de6ce092220bb74d6"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0334.npz": {
+      "bytes": 647512,
+      "sha256": "bf3f158e4a62b3459216fcb2b6fca6b42ffdba8b7aa4a63ee258a867cb78fdd7"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0335.jsonl": {
+      "bytes": 67616,
+      "sha256": "bebe82bb97f54eff03d1fb07058d55e905a4ac311da1e809e44ae1fb5ca3db93"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0335.npz": {
+      "bytes": 637400,
+      "sha256": "8b3bf1c6b9fedfc8e9d9da893e2ee1457308da167a03d7b337d2e3b14d8f4f34"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0336.jsonl": {
+      "bytes": 148156,
+      "sha256": "78bdec4cc84411a4f35715bbfc48a71a73af8395da2845fe302020a71b4737d0"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0336.npz": {
+      "bytes": 1548106,
+      "sha256": "ebeb3f3a0e1b280751f94578364f0960063383703d018fe02da6990b6d17ee49"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0337.jsonl": {
+      "bytes": 66628,
+      "sha256": "3e9e895c23d16905e4ee081f22575ff8e34ade0730be4054f491065db9923c3a"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0337.npz": {
+      "bytes": 625797,
+      "sha256": "a94f441436aab1f93d0b4af66f2171aa99861b4f13a758c178c616a11226fef7"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0338.jsonl": {
+      "bytes": 66221,
+      "sha256": "0b45e292ba71dd3bf39148b51d47b52556e7c6dfc303e9502064f28b880edeb0"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0338.npz": {
+      "bytes": 632663,
+      "sha256": "22fb5ff1c5189aee4ab46e52586a4d3ebf7a4d762ea6eed1631c23893e74bac3"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0339.jsonl": {
+      "bytes": 63810,
+      "sha256": "97b5a93421356d488ddccfa2b2adcce3329f6227d7fadfb62311658eebbd5d3f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0339.npz": {
+      "bytes": 601204,
+      "sha256": "cc3e8e0e8002b29565b2353355ddea1b353d712dda016aeebe7fe8ce3c2324d9"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0340.jsonl": {
+      "bytes": 68332,
+      "sha256": "949a638347f65c42ce6cc67b7a357eefd9dab85af49bb2e52304304eb4f9bcf4"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0340.npz": {
+      "bytes": 654046,
+      "sha256": "42a1b857a6325d4926e1c2136d6fa7ad2fa77c45df91f8f19e61dbe1b4a3c0c1"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0341.jsonl": {
+      "bytes": 67178,
+      "sha256": "911ea94b38667611b2953276f5378422d5489c5979103ef26fc2d94cfb54f679"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0341.npz": {
+      "bytes": 640716,
+      "sha256": "9a2be6a280d2aaf245e10c2ddcc70143aa000ba7f30d300bc17ce2f6ff8aa0ed"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0342.jsonl": {
+      "bytes": 148128,
+      "sha256": "71a6d279804b026c97ee8bc966384551446db7e1b4cf59e6dfe9e646bb708b62"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0342.npz": {
+      "bytes": 1550645,
+      "sha256": "1adbd9d49d1e4bbcd3cd05c86af46c4e307c9e00b08ad97ea513445d78716c21"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0343.jsonl": {
+      "bytes": 66332,
+      "sha256": "11af87c7de83d61970a2230e563c546dc092c0741bfe57837e96409652da12bc"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0343.npz": {
+      "bytes": 632738,
+      "sha256": "822c316e981c3a5703740d1035034eaf5974f622ce38990e4b6721a7ae20e4fd"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0344.jsonl": {
+      "bytes": 67357,
+      "sha256": "eadc7f1a6cf27bc32e2bbdea34c50b0b4c565fd55bac841cb81b9c5353d08d0f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0344.npz": {
+      "bytes": 637093,
+      "sha256": "831d4afe95033c92db27ba4b2bb8e2388d1c373e80c3cbdc90d3e2be803ca389"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0345.jsonl": {
+      "bytes": 65333,
+      "sha256": "bb87d193e856ea57583b5a92456fa9f71d75e7d7fa10c0fb67f08b58cea22c0f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0345.npz": {
+      "bytes": 622047,
+      "sha256": "75b115aef2b788862ba92472002c9c99ca6e1ab9c941c2f982643558e17004fe"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0346.jsonl": {
+      "bytes": 67269,
+      "sha256": "dd0a4cb5b278e4e86467bc0dc2bcf4bd9352310434e8b79eb5033ac868c9630b"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0346.npz": {
+      "bytes": 638397,
+      "sha256": "466e9f571b74175e9e9aaf28bffd44d9d89469a5b0190fcb862b62165b6c1280"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0347.jsonl": {
+      "bytes": 67172,
+      "sha256": "00938dbd773ab0ec6ed1a67557ebbeeae526643bc0c47247188010cabdea8274"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0347.npz": {
+      "bytes": 637498,
+      "sha256": "0d427438e0c91f885ffd0bae13c4fb1c45d6da5fb529cca03d5586c5280c3c03"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0348.jsonl": {
+      "bytes": 148460,
+      "sha256": "8ddccd9343fbec852670e19bea53a1e60d28070534902631588922485349bf90"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0348.npz": {
+      "bytes": 1531345,
+      "sha256": "bffab752fc376d9a7fa559e3a414592a22fd243e494f39ca93865602cd9132e6"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0349.jsonl": {
+      "bytes": 66458,
+      "sha256": "d3080ccf371db3972d889198902c325384d7b7e850ba3443afaae122917d8072"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0349.npz": {
+      "bytes": 628204,
+      "sha256": "760c25e45e93b85b06128c7906d820bd472a488262c1d0e3dada3fdba94f8d5f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0350.jsonl": {
+      "bytes": 68313,
+      "sha256": "98cddf6c215fda5bffa96c163eeec9cf55b3ad1378803918d178378876a3b6de"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0350.npz": {
+      "bytes": 652298,
+      "sha256": "c8d47c25530bfb4ae5d22f957fcdb1cb682470a32e23f8e8bb90764c6910938a"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0351.jsonl": {
+      "bytes": 63663,
+      "sha256": "4911b417ab8d9bf1685cac33ef3963b490436002eb9d92f2285149c1eef69f8b"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0351.npz": {
+      "bytes": 600518,
+      "sha256": "0cf5b26d09fde13c4eb17af7905cc897679e775d3273447883dc1ffb7639cf5d"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0352.jsonl": {
+      "bytes": 61677,
+      "sha256": "dfaa72a0c30d61256040adfc2bdb4edf846df0e9f138789ad92b5e7ce78ecc48"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0352.npz": {
+      "bytes": 579486,
+      "sha256": "4353b433fc22ea14fe557d792692bed841c8a39390ee6f0161e35ba8478a57db"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0353.jsonl": {
+      "bytes": 68132,
+      "sha256": "5d71a85d53ea7696c208b1de06bff5122dd4a484da6f6e8c626a4dbdb52e8b1c"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0353.npz": {
+      "bytes": 649284,
+      "sha256": "5246b5285c37c32fe05b7dde05a95edb4a8618b3a256d667490e81af3fd74dc4"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0354.jsonl": {
+      "bytes": 147869,
+      "sha256": "dbffe53903faad8fe17ebc5570d133d85b4b0db9304a2574b1b52f6cdab3789b"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0354.npz": {
+      "bytes": 1545902,
+      "sha256": "2dfe2b49341fe24effa5b1c7b995e847191b9f4c806a412d35e743c84eed721f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0355.jsonl": {
+      "bytes": 67211,
+      "sha256": "0e4e434b8fbe81a52dda13e96352797c345b5034f75ce68b12041a25458438d8"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0355.npz": {
+      "bytes": 638923,
+      "sha256": "7211af2de1f99af9412eccad2426480d6c4b3ce9b66cc006c1555df93ef9fc24"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0356.jsonl": {
+      "bytes": 66492,
+      "sha256": "5a35f745203dc948fbf040da01b837177cd5dfdf4ee6095bed888700bedb161d"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0356.npz": {
+      "bytes": 630485,
+      "sha256": "e79b263260a0df6899839fd25b126d0e4cc3abbc0fdc44c4df3183b5795fd912"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0357.jsonl": {
+      "bytes": 67986,
+      "sha256": "286c96f512d06db85ac1801f852c4ddedd137aa243ffa6a2d2a5bfb2ea0d7447"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0357.npz": {
+      "bytes": 646329,
+      "sha256": "65f1cb25dbb1fe22da91730b3d3b7414c9c165a4e0f565eb6d8c53963344b977"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0358.jsonl": {
+      "bytes": 62698,
+      "sha256": "1b55b4496a6f6a35ba06645d6ca8037477221c077ea5595b737ab558521437e9"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0358.npz": {
+      "bytes": 591705,
+      "sha256": "25a19892e3c58b3614c82dd3519e7e6d998f153cdf6145a2124385dff1ce3b30"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0359.jsonl": {
+      "bytes": 67398,
+      "sha256": "fd87fcd83bdc4283542cd28ac95093b653283495fd4a605c846215986f90df83"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/episodes/episode_0359.npz": {
+      "bytes": 637756,
+      "sha256": "f321e67c194212fd32f7950c54369ad61ce2a493859e5592a26f8f319e52e743"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/model.xml": {
+      "bytes": 4143,
+      "sha256": "34eece0ba70cddb058aa2898add9026c76c6f9cd902b9aab3048eca66b271109"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/previews/classifier_error_1096_label_1.png": {
+      "bytes": 15409,
+      "sha256": "48f6ad4dd60ca93eb49d13cee55b8649c0783cf68c1a580447c895b7884c149f"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/previews/classifier_error_1115_label_0.png": {
+      "bytes": 15523,
+      "sha256": "cc307921e7ce9e9653794fb16e5faa6d5472b11bca7191b03bf393ace673cfb3"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/previews/classifier_error_1116_label_0.png": {
+      "bytes": 15463,
+      "sha256": "7c8cd6798e21533fded345bace69787eb2eda69c0f71cd62677402e9c0b9e309"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/previews/classifier_error_559_label_0.png": {
+      "bytes": 15628,
+      "sha256": "45680099ec307d98f706f5ff602a7755af85eb29f24bd7fc44dc508e3e9fad82"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/previews/episode_0.mp4": {
+      "bytes": 71674,
+      "sha256": "80903c6f56d428bddb898617ed984e4ed57aaa8cbca3b6c504b68e7bc7ebd01b"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/previews/episode_0_final.png": {
+      "bytes": 16890,
+      "sha256": "9f1343e545f8349d4edcdbe2007ec499ddc069fa964479abec98bd2c7987ca53"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/previews/episode_0_initial.png": {
+      "bytes": 17587,
+      "sha256": "69a2d77f9b47faab23ef3afad144a1e13ebd0e6a05c70bddf7e8adcf4afc1b2c"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/previews/episode_1.mp4": {
+      "bytes": 61480,
+      "sha256": "a7783beae2596e7105ccc51786ff225389aece32815f4b82a422c88edba7e483"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/previews/episode_1_final.png": {
+      "bytes": 15566,
+      "sha256": "0908898638b22d2129cd51f6b3735ce7aabf63c11293f786ef7b33acb801412d"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/previews/episode_1_initial.png": {
+      "bytes": 17593,
+      "sha256": "658e0fa7ab99dc0aa859bd3fc75613a48ad488474dc26c26e6a82cf378b4e96a"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/previews/episode_2.mp4": {
+      "bytes": 61329,
+      "sha256": "cde9b58661bcdee9369c6db77c5bfd2b40fe50a094b6b0896ff423f51f0cbe82"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/previews/episode_2_final.png": {
+      "bytes": 15585,
+      "sha256": "9e03369af6ff16e89f81f4afd4c85825693ca5a233e8a6af225a4fb7cfab2c3a"
+    },
+    "docs/reports/stage3/runs/review-lclebayy/previews/episode_2_initial.png": {
+      "bytes": 17618,
+      "sha256": "9a73b8dddf673d84519f537e6820a610693422ee68eb53019a18d81268e936ea"
+    }
+  },
+  "finished_utc": "2026-09-10T05:35:28.077390+00:00",
+  "elapsed_s": 363.71625939849764
+}

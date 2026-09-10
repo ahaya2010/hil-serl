@@ -1,0 +1,4 @@
+-c constraints-server.txt
+mujoco==3.3.5
+glfw==2.10.2
+PyOpenGL==3.1.10

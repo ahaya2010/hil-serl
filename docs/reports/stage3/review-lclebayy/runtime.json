@@ -1,0 +1,18 @@
+{
+  "python": "3.10.21",
+  "packages": {
+    "mujoco": "3.3.5",
+    "glfw": "2.10.2",
+    "PyOpenGL": "3.1.10",
+    "jax": "0.4.35",
+    "jaxlib": "0.4.34",
+    "flax": "0.8.5",
+    "optax": "0.2.3",
+    "numpy": "1.26.4"
+  },
+  "render_backend": "EGL",
+  "gl_vendor": "NVIDIA Corporation",
+  "gl_renderer": "NVIDIA H20/PCIe/SSE2",
+  "gl_version": "4.6.0 NVIDIA 535.161.08",
+  "driver": "535.161.08"
+}

@@ -4,6 +4,7 @@ setup(
     name="serl_robot_infra",
     version="0.0.1",
     packages=find_packages(),
+    package_data={"nubelax": ["assets/*.xml"]},
     install_requires=[
         "gymnasium",
         "pyrealsense2",

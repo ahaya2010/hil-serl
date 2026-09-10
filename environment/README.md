@@ -70,3 +70,9 @@ sha256sum examples/experiments/resnet10_params.pkl ~/.serl/resnet10_params.pkl
 已新增 `nubelax_mock` 实验、无网络的环境规格路径，以及 Mock HTTP / Actor / Learner 联调入口。RAM/USB 的规格构造已避开机器人请求和奖励模型加载，RAM 的键盘依赖改为真实环境初始化时导入。没有将全部真机实验改造为无硬件任务。
 
 运行方式、接口和恢复边界见 [Mock 开发指南](../docs/stage2-mock-guide.md)，验收记录见 [第二阶段报告](../docs/stage2-results-20260910.md)。继续使用原 `hilserl` 环境与锁定版本，无需新建环境或安装仿真器。
+
+## 第 6～9 天更新
+
+已安装 MuJoCo 3.3.5 及 EGL 渲染依赖，新增版本锁定在 [requirements-sim.txt](requirements-sim.txt)，原第二阶段依赖锁定保留。运行 `python -m pip install -r environment/requirements-sim.txt` 补齐这三个包；源码包含新增模型资源。
+
+验证使用 `MUJOCO_GL=egl`、`PYOPENGL_PLATFORM=egl`，实际后端为 NVIDIA H20。详细命令见 [仿真指南](../docs/stage3-simulation-guide.md)，结果及 BC 闭环性能限制见 [第三阶段报告](../docs/stage3-results-20260910.md)。

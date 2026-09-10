@@ -1,0 +1,12 @@
+test_collision_force_stops_motion (test_stage3.SimulationTests) ... ok
+test_delay_and_time_limit (test_stage3.SimulationTests) ... ok
+test_expert_succeeds_across_delays (test_stage3.SimulationTests) ... ok
+test_invalid_actions_leave_state_unchanged (test_stage3.SimulationTests) ... ok
+test_pause_close_and_workspace_clipping (test_stage3.SimulationTests) ... ok
+test_schema_does_not_construct_physics_or_renderer (test_stage3.SimulationTests) ... ok
+test_seed_and_dual_view_contract (test_stage3.SimulationTests) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 2.716s
+
+OK

@@ -1,0 +1,36 @@
+2026-09-10 05:33:43.077756: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:485] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-09-10 05:33:43.093772: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:8454] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-09-10 05:33:43.098466: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1452] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+The ResNet-10 weights already exist at '/root/.serl/resnet10_params.pkl'.
+Loaded 5.418792M parameters from ResNet-10 pretrained on ImageNet-1K
+replaced conv_init in pretrained_encoder
+replaced norm_init in pretrained_encoder
+replaced ResNetBlock_0 in pretrained_encoder
+replaced ResNetBlock_1 in pretrained_encoder
+replaced ResNetBlock_2 in pretrained_encoder
+replaced ResNetBlock_3 in pretrained_encoder
+BC 1/1000: {'actor_loss': 12.717411041259766, 'mse': 6.078805446624756}
+BC 50/1000: {'actor_loss': 6.8605875968933105, 'mse': 2.268800735473633}
+BC 100/1000: {'actor_loss': 4.858772277832031, 'mse': 1.0669928789138794}
+BC 150/1000: {'actor_loss': 4.55492639541626, 'mse': 1.2626769542694092}
+BC 200/1000: {'actor_loss': 3.004915237426758, 'mse': 0.9395442008972168}
+BC 250/1000: {'actor_loss': 2.66353178024292, 'mse': 0.7716603875160217}
+BC 300/1000: {'actor_loss': 2.1308131217956543, 'mse': 0.5177335739135742}
+BC 350/1000: {'actor_loss': 1.6864869594573975, 'mse': 0.7385001182556152}
+BC 400/1000: {'actor_loss': 0.5941911935806274, 'mse': 0.5546280145645142}
+BC 450/1000: {'actor_loss': -0.949181079864502, 'mse': 0.21761198341846466}
+BC 500/1000: {'actor_loss': -0.7246708869934082, 'mse': 0.342155784368515}
+WARNING:absl:The `aggregate` option is deprecated and will be ignored.
+WARNING:absl:The transformations API will eventually be replaced by an upgraded design. The current API will not be removed until this point, but it will no longer be actively worked on.
+BC 550/1000: {'actor_loss': 0.4977686405181885, 'mse': 0.6478208303451538}
+BC 600/1000: {'actor_loss': -2.949584722518921, 'mse': 0.14100651443004608}
+BC 650/1000: {'actor_loss': -2.263540267944336, 'mse': 0.2830045223236084}
+BC 700/1000: {'actor_loss': -3.540573835372925, 'mse': 0.1322791874408722}
+BC 750/1000: {'actor_loss': -1.3124879598617554, 'mse': 0.4632101356983185}
+BC 800/1000: {'actor_loss': -2.9141860008239746, 'mse': 0.22684666514396667}
+BC 850/1000: {'actor_loss': -3.8245110511779785, 'mse': 0.16476970911026}
+BC 900/1000: {'actor_loss': -3.519573926925659, 'mse': 0.31035688519477844}
+BC 950/1000: {'actor_loss': -0.7334334850311279, 'mse': 0.3953258991241455}
+BC 1000/1000: {'actor_loss': -3.9598042964935303, 'mse': 0.38580575585365295}
+WARNING:absl:The transformations API will eventually be replaced by an upgraded design. The current API will not be removed until this point, but it will no longer be actively worked on.
+WARNING:absl:The transformations API will eventually be replaced by an upgraded design. The current API will not be removed until this point, but it will no longer be actively worked on.

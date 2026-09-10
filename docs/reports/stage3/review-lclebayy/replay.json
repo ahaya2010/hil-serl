@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "episodes": [
+    {
+      "index": 0,
+      "transitions": 160,
+      "max_state_error": 0.0,
+      "images_identical": true,
+      "delay_steps": 0
+    },
+    {
+      "index": 1,
+      "transitions": 62,
+      "max_state_error": 0.0,
+      "images_identical": true,
+      "delay_steps": 0
+    },
+    {
+      "index": 4,
+      "transitions": 66,
+      "max_state_error": 0.0,
+      "images_identical": true,
+      "delay_steps": 2
+    }
+  ],
+  "source_sha256": "df8b767f35dfcd21ac4d9b953c82b765756fe0e914cfe8c75deed878a10d70b7",
+  "elapsed_s": 10.452678926289082
+}

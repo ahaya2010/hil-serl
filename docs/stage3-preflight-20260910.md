@@ -9,12 +9,12 @@
 | 干净源码检出 | 已建立 detached worktree，起始 `git status --porcelain` 为空 |
 | 导入来源隔离 | 通过；`serl_launcher`、`nubelax`、`franka_env` 均来自干净检出 |
 | `reproduce_stage2.sh` | 已通过并归档：19/19 协议、9/9 GPU 基线、1000 步联调、checkpoint 读回 |
-| Git push | 用户已确认继续，实际尝试失败：HTTPS 无凭据；SSH 身份 `ahaya2010` 无上游写权限 |
-| 仿真实现与依赖安装 | 等上述前置项通过后启动 |
+| Git push | 已添加 `ahaya2010` 远端并成功推送 main；远端 HEAD 已核对为 `2554c1a12000243f74dd4ddbb89894bee6b0ba5e` |
+| 仿真实现与依赖安装 | 前置项通过后已启动，见阶段三运行指南与报告 |
 
 用户确认后已向当前 origin 尝试推送。HTTPS 在读取用户名阶段失败；使用同一仓库的 SSH 地址重试，GitHub 返回 `Permission to rail-berkeley/hil-serl.git denied to ahaya2010`。SSH 认证本身成功，因此问题是仓库写权限，不能仅靠重试或补一个同账号 HTTPS token 解决。两次命令均返回 128，远端没有接收提交；未修改 origin，未尝试 force push。主工作区 `docs/plan-0909-2.md` 新增的审查文字保持原样。
 
-后续需要一个当前账号有写权限的开发仓库 URL，或明确将推送从前置条件改为后补事项。已提出可继续本地仿真、认证/写权限补齐后再推送的选项；收到选择之前保留原先的先推送再仿真顺序。
+用户随后提供 `git@github.com:ahaya2010/hil-serl.git`，已以 `ahaya2010` 命名添加远端，保留原 origin。`git push -u ahaya2010 main` 成功，`git ls-remote` 核对远端 main 与本地提交一致，推送前置阻塞解除。
 
 ## 2. 干净复现方式
 
@@ -33,7 +33,7 @@ env PYTHONPATH="$PWD/serl_launcher:$PWD/serl_robot_infra" \
 
 本次持久归档：[clean-20260910T040502Z](reports/stage2/clean-20260910T040502Z/README.md)。协议检查 19/19（18.005 s），基线 9/9；整链时间 `04:06:24～04:08:08 UTC`，实际运行 1000 步、10 轮更新、100 条纠正，接收 6 次参数广播，checkpoint 读回 state.step=20。98 个源码 SHA 与提交一致；87 个产物 SHA 与干净检出生成值一致，跨账户读取校验通过。
 
-Git push 已执行但被 GitHub 权限拒绝，因此尚未进入依赖安装或仿真训练。后续提供可写目标或明确调整前置条件后，再依下表开始实现。
+干净复现及开发仓库推送均已完成，按下表执行第 6～9 天，操作入口见 [阶段三运行指南](stage3-simulation-guide.md)。
 
 ## 3. 第 6～9 天执行顺序
 

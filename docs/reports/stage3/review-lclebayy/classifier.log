@@ -1,0 +1,24 @@
+2026-09-10 05:34:56.065010: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:485] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-09-10 05:34:56.081248: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:8454] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-09-10 05:34:56.086047: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1452] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+The ResNet-10 weights already exist at '/root/.serl/resnet10_params.pkl'.
+Loaded 5.418792M parameters from ResNet-10 pretrained on ImageNet-1K
+replaced conv_init in encoder_wrist_1
+replaced norm_init in encoder_wrist_1
+replaced ResNetBlock_0 in encoder_wrist_1
+replaced ResNetBlock_1 in encoder_wrist_1
+replaced ResNetBlock_2 in encoder_wrist_1
+replaced ResNetBlock_3 in encoder_wrist_1
+Classifier 1/500: loss=0.7535
+Classifier 50/500: loss=0.0120
+Classifier 100/500: loss=0.0300
+Classifier 150/500: loss=0.0083
+Classifier 200/500: loss=0.0260
+Classifier 250/500: loss=0.1341
+Classifier 300/500: loss=0.0249
+Classifier 350/500: loss=0.0026
+Classifier 400/500: loss=0.0046
+Classifier 450/500: loss=0.0170
+Classifier 500/500: loss=0.0029
+WARNING:absl:The `aggregate` option is deprecated and will be ignored.
+WARNING:absl:The transformations API will eventually be replaced by an upgraded design. The current API will not be removed until this point, but it will no longer be actively worked on.
