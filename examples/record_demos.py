@@ -40,7 +40,7 @@ def main(_):
                 next_observations=next_obs,
                 rewards=rew,
                 masks=1.0 - done,
-                dones=done,
+                dones=done or truncated,
                 infos=info,
             )
         )
@@ -49,7 +49,7 @@ def main(_):
         pbar.set_description(f"Return: {returns}")
 
         obs = next_obs
-        if done:
+        if done or truncated:
             if info["succeed"]:
                 for transition in trajectory:
                     transitions.append(copy.deepcopy(transition))

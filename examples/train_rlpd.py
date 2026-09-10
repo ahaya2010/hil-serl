@@ -11,6 +11,7 @@ from flax.training import checkpoints
 import os
 import copy
 import pickle as pkl
+import threading
 from gymnasium.wrappers.record_episode_statistics import RecordEpisodeStatistics
 from natsort import natsorted
 
@@ -31,6 +32,10 @@ from serl_launcher.utils.launcher import (
     make_wandb_logger,
 )
 from serl_launcher.data.data_store import MemoryEfficientReplayBufferDataStore
+from serl_launcher.utils.stage_runtime import (
+    last_buffer_step, save_summary, confirmed_update, flush_transitions,
+    close_trainer_client, close_trainer_server,
+)
 
 from experiments.mappings import CONFIG_MAPPING
 
@@ -46,6 +51,10 @@ flags.DEFINE_string("checkpoint_path", None, "Path to save checkpoints.")
 flags.DEFINE_integer("eval_checkpoint_step", 0, "Step to evaluate the checkpoint.")
 flags.DEFINE_integer("eval_n_trajs", 0, "Number of trajectories to evaluate.")
 flags.DEFINE_boolean("save_video", False, "Save video.")
+flags.DEFINE_integer("max_steps", None, "Override actor steps or learner update count.")
+flags.DEFINE_integer("trainer_port", 5588, "Agentlace request port.")
+flags.DEFINE_integer("broadcast_port", 5589, "Agentlace parameter broadcast port.")
+flags.DEFINE_integer("completion_timeout", 180, "Seconds to wait for actor readiness/completion.")
 
 flags.DEFINE_boolean(
     "debug", False, "Debug mode."
@@ -65,6 +74,36 @@ def print_green(x):
 
 
 def actor(agent, data_store, intvn_data_store, env, sampling_rng):
+    client = None
+    pending = {"online": [], "demo": [], "step": -1}
+    try:
+        # Compile before resetting/arming the environment's command watchdog.
+        jax.block_until_ready(agent.sample_actions(
+            observations=jax.device_put(env.observation_space.sample()),
+            seed=jax.random.PRNGKey(0), argmax=False))
+        if not FLAGS.eval_checkpoint_step:
+            offset = last_buffer_step(os.path.join(FLAGS.checkpoint_path, "buffer"))
+            data_store.latest_seq_id = offset
+            intvn_data_store.latest_seq_id = offset
+            client = TrainerClient(
+                "actor_env", FLAGS.ip,
+                make_trainer_config(FLAGS.trainer_port, FLAGS.broadcast_port),
+                data_stores={"actor_env": data_store, "actor_env_intvn": intvn_data_store},
+                wait_for_server=True, timeout_ms=1000,
+            )
+        return _actor(agent, data_store, intvn_data_store, env, sampling_rng, client, pending)
+    finally:
+        try:
+            env.close()
+        finally:
+            try:
+                flush_transitions(FLAGS.checkpoint_path, pending, interrupted=True)
+            finally:
+                if client is not None:
+                    close_trainer_client(client)
+
+
+def _actor(agent, data_store, intvn_data_store, env, sampling_rng, client, pending):
     """
     This is the actor loop, which runs when "--actor" is set to True.
     """
@@ -93,6 +132,7 @@ def actor(agent, data_store, intvn_data_store, env, sampling_rng):
                 actions = np.asarray(jax.device_get(actions))
 
                 next_obs, reward, done, truncated, info = env.step(actions)
+                done = done or truncated
                 obs = next_obs
 
                 if done:
@@ -109,35 +149,23 @@ def actor(agent, data_store, intvn_data_store, env, sampling_rng):
         print(f"average time: {np.mean(time_list)}")
         return  # after done eval, return and exit
     
-    start_step = (
-        int(os.path.basename(natsorted(glob.glob(os.path.join(FLAGS.checkpoint_path, "buffer/*.pkl")))[-1])[12:-4]) + 1
-        if FLAGS.checkpoint_path and os.path.exists(FLAGS.checkpoint_path)
-        else 0
-    )
-
-    datastore_dict = {
-        "actor_env": data_store,
-        "actor_env_intvn": intvn_data_store,
-    }
-
-    client = TrainerClient(
-        "actor_env",
-        FLAGS.ip,
-        make_trainer_config(),
-        data_stores=datastore_dict,
-        wait_for_server=True,
-        timeout_ms=3000,
-    )
+    start_step = last_buffer_step(os.path.join(FLAGS.checkpoint_path, "buffer")) + 1
+    if start_step >= config.max_steps:
+        raise ValueError("--max_steps must exceed the saved actor step count")
+    received_networks = 0
 
     # Function to update the agent with new params
     def update_params(params):
-        nonlocal agent
-        agent = agent.replace(state=agent.state.replace(params=params))
+        nonlocal agent, received_networks
+        agent = agent.replace(state=agent.state.replace(params=jax.device_put(params, sharding.replicate())))
+        received_networks += 1
+        if hasattr(env.unwrapped, "policy_version"):
+            env.unwrapped.policy_version = received_networks
 
     client.recv_network_callback(update_params)
 
-    transitions = []
-    demo_transitions = []
+    transitions = pending["online"]
+    demo_transitions = pending["demo"]
 
     obs, _ = env.reset()
     done = False
@@ -183,6 +211,8 @@ def actor(agent, data_store, intvn_data_store, env, sampling_rng):
                 already_intervened = True
             else:
                 already_intervened = False
+            if "executed_action" in info:
+                actions = info.pop("executed_action")
 
             running_return += reward
             transition = dict(
@@ -191,15 +221,18 @@ def actor(agent, data_store, intvn_data_store, env, sampling_rng):
                 next_observations=next_obs,
                 rewards=reward,
                 masks=1.0 - done,
-                dones=done,
+                dones=done or truncated,
             )
             if 'grasp_penalty' in info:
                 transition['grasp_penalty']= info['grasp_penalty']
             data_store.insert(transition)
             transitions.append(copy.deepcopy(transition))
+            pending["step"] = step
             if already_intervened:
-                intvn_data_store.insert(transition)
-                demo_transitions.append(copy.deepcopy(transition))
+                # Corrections can be nonadjacent: preserve each transition's own frames.
+                demo_transition = dict(transition, dones=True)
+                intvn_data_store.insert(demo_transition)
+                demo_transitions.append(copy.deepcopy(demo_transition))
 
             obs = next_obs
             if done or truncated:
@@ -212,31 +245,27 @@ def actor(agent, data_store, intvn_data_store, env, sampling_rng):
                 intervention_count = 0
                 intervention_steps = 0
                 already_intervened = False
-                client.update()
+                if not confirmed_update(client):
+                    raise RuntimeError("Learner unavailable; stopping actor instead of continuing motion")
                 obs, _ = env.reset()
 
         if step > 0 and config.buffer_period > 0 and step % config.buffer_period == 0:
-            # dump to pickle file
-            buffer_path = os.path.join(FLAGS.checkpoint_path, "buffer")
-            demo_buffer_path = os.path.join(FLAGS.checkpoint_path, "demo_buffer")
-            if not os.path.exists(buffer_path):
-                os.makedirs(buffer_path)
-            if not os.path.exists(demo_buffer_path):
-                os.makedirs(demo_buffer_path)
-            with open(os.path.join(buffer_path, f"transitions_{step}.pkl"), "wb") as f:
-                pkl.dump(transitions, f)
-                transitions = []
-            with open(
-                os.path.join(demo_buffer_path, f"transitions_{step}.pkl"), "wb"
-            ) as f:
-                pkl.dump(demo_transitions, f)
-                demo_transitions = []
+            flush_transitions(FLAGS.checkpoint_path, pending)
 
         timer.tock("total")
 
         if step % config.log_period == 0:
             stats = {"timer": timer.get_average_times()}
             client.request("send-stats", stats)
+
+    flush_transitions(FLAGS.checkpoint_path, pending, interrupted=True)
+    if not confirmed_update(client):
+        raise RuntimeError("Final actor upload was not acknowledged")
+    summary = dict(steps=config.max_steps - start_step, received_networks=received_networks,
+                   online_last_id=data_store.latest_data_id(),
+                   intervention_last_id=intvn_data_store.latest_data_id())
+    save_summary(FLAGS.checkpoint_path, "actor", summary)
+    client.request("send-stats", {"actor_done": summary})
 
 
 ##############################################################################
@@ -246,26 +275,39 @@ def learner(rng, agent, replay_buffer, demo_buffer, wandb_logger=None):
     """
     The learner loop, which runs when "--learner" is set to True.
     """
-    start_step = (
-        int(os.path.basename(checkpoints.latest_checkpoint(os.path.abspath(FLAGS.checkpoint_path)))[11:])
-        + 1
-        if FLAGS.checkpoint_path and os.path.exists(FLAGS.checkpoint_path)
-        else 0
-    )
-    step = start_step
+    latest = checkpoints.latest_checkpoint(os.path.abspath(FLAGS.checkpoint_path))
+    start_step = int(os.path.basename(latest)[11:]) + 1 if latest else 0
+    if start_step >= config.max_steps:
+        raise ValueError("--max_steps must exceed the saved learner update count")
+    progress = {"step": start_step}
+    actor_done = threading.Event()
 
     def stats_callback(type: str, payload: dict) -> dict:
         """Callback for when server receives stats request."""
         assert type == "send-stats", f"Invalid request type: {type}"
+        if "actor_done" in payload:
+            actor_done.set()
         if wandb_logger is not None:
-            wandb_logger.log(payload, step=step)
+            wandb_logger.log(payload, step=progress["step"])
         return {}  # not expecting a response
 
     # Create server
-    server = TrainerServer(make_trainer_config(), request_callback=stats_callback)
+    server = TrainerServer(
+        make_trainer_config(FLAGS.trainer_port, FLAGS.broadcast_port),
+        request_callback=stats_callback,
+    )
     server.register_data_store("actor_env", replay_buffer)
     server.register_data_store("actor_env_intvn", demo_buffer)
     server.start(threaded=True)
+    try:
+        _learner_updates(rng, agent, replay_buffer, demo_buffer, wandb_logger,
+                         server, start_step, progress, actor_done)
+    finally:
+        close_trainer_server(server)
+
+
+def _learner_updates(rng, agent, replay_buffer, demo_buffer, wandb_logger,
+                     server, start_step, progress, actor_done):
 
     # Loop to wait until replay_buffer is filled
     pbar = tqdm.tqdm(
@@ -275,7 +317,10 @@ def learner(rng, agent, replay_buffer, demo_buffer, wandb_logger=None):
         position=0,
         leave=True,
     )
+    deadline = time.monotonic() + FLAGS.completion_timeout
     while len(replay_buffer) < config.training_starts:
+        if time.monotonic() > deadline:
+            raise TimeoutError("Timed out waiting for actor transitions")
         pbar.update(len(replay_buffer) - pbar.n)  # Update progress bar
         time.sleep(1)
     pbar.update(len(replay_buffer) - pbar.n)  # Update progress bar
@@ -314,6 +359,7 @@ def learner(rng, agent, replay_buffer, demo_buffer, wandb_logger=None):
     for step in tqdm.tqdm(
         range(start_step, config.max_steps), dynamic_ncols=True, desc="learner"
     ):
+        progress["step"] = step
         # run n-1 critic updates and 1 critic + actor update.
         # This makes training on GPU faster by reducing the large batch transfer time from CPU to GPU
         for critic_step in range(config.cta_ratio - 1):
@@ -354,13 +400,40 @@ def learner(rng, agent, replay_buffer, demo_buffer, wandb_logger=None):
                 os.path.abspath(FLAGS.checkpoint_path), agent.state, step=step, keep=100
             )
 
+    if not all(np.isfinite(np.asarray(value)).all()
+               for value in jax.tree_util.tree_leaves(update_info)):
+        raise FloatingPointError("Nonfinite final learner metrics")
+    checkpoints.save_checkpoint(os.path.abspath(FLAGS.checkpoint_path), agent.state,
+                                step=config.max_steps - 1, keep=100, overwrite=True)
+    server.publish_network(agent.state.params)
+    if getattr(config, "wait_for_actor", False):
+        if not actor_done.wait(FLAGS.completion_timeout):
+            raise TimeoutError("Actor did not finish before completion deadline")
+    save_summary(FLAGS.checkpoint_path, "learner", dict(
+        updates=config.max_steps - start_step, online_slots=len(replay_buffer),
+        demo_slots=len(demo_buffer), last_update_ids=server.last_update_id_map,
+        metrics=jax.tree_util.tree_map(lambda value: np.asarray(value).tolist(), update_info),
+        checkpoint_step=config.max_steps - 1))
+
 
 ##############################################################################
 
 
 def main(_):
     global config
+    if FLAGS.actor == FLAGS.learner:
+        raise ValueError("Select exactly one of --actor or --learner")
+    if FLAGS.exp_name not in CONFIG_MAPPING:
+        raise ValueError(f"Unknown experiment: {FLAGS.exp_name}")
+    if not FLAGS.checkpoint_path:
+        raise ValueError("--checkpoint_path is required")
     config = CONFIG_MAPPING[FLAGS.exp_name]()
+    if FLAGS.max_steps is not None:
+        if FLAGS.max_steps < 1:
+            raise ValueError("--max_steps must be positive")
+        config.max_steps = FLAGS.max_steps
+    if FLAGS.learner and (not FLAGS.demo_path or any(not os.path.isfile(p) for p in FLAGS.demo_path)):
+        raise ValueError("Learner requires existing --demo_path files")
 
     assert config.batch_size % num_devices == 0
     # seed
@@ -416,8 +489,8 @@ def main(_):
         jax.tree_map(jnp.array, agent), sharding.replicate()
     )
 
-    if FLAGS.checkpoint_path is not None and os.path.exists(FLAGS.checkpoint_path):
-        input("Checkpoint path already exists. Press Enter to resume training.")
+    latest = checkpoints.latest_checkpoint(os.path.abspath(FLAGS.checkpoint_path))
+    if latest:
         ckpt = checkpoints.restore_checkpoint(
             os.path.abspath(FLAGS.checkpoint_path),
             agent.state,
@@ -464,12 +537,14 @@ def main(_):
                         transition['grasp_penalty'] = transition['infos']['grasp_penalty']
                     demo_buffer.insert(transition)
         print_green(f"demo buffer size: {len(demo_buffer)}")
+        if len(demo_buffer) == 0:
+            raise ValueError("Demonstration files are empty")
         print_green(f"online buffer size: {len(replay_buffer)}")
 
         if FLAGS.checkpoint_path is not None and os.path.exists(
             os.path.join(FLAGS.checkpoint_path, "buffer")
         ):
-            for file in glob.glob(os.path.join(FLAGS.checkpoint_path, "buffer/*.pkl")):
+            for file in natsorted(glob.glob(os.path.join(FLAGS.checkpoint_path, "buffer/*.pkl"))):
                 with open(file, "rb") as f:
                     transitions = pkl.load(f)
                     for transition in transitions:
@@ -481,9 +556,9 @@ def main(_):
         if FLAGS.checkpoint_path is not None and os.path.exists(
             os.path.join(FLAGS.checkpoint_path, "demo_buffer")
         ):
-            for file in glob.glob(
+            for file in natsorted(glob.glob(
                 os.path.join(FLAGS.checkpoint_path, "demo_buffer/*.pkl")
-            ):
+            )):
                 with open(file, "rb") as f:
                     transitions = pkl.load(f)
                     for transition in transitions:

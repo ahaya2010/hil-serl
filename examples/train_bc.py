@@ -74,6 +74,7 @@ def eval(
             actions = bc_agent.sample_actions(observations=obs, seed=key)
             actions = np.asarray(jax.device_get(actions))
             next_obs, reward, done, truncated, info = env.step(actions)
+            done = done or truncated
             obs = next_obs
             if done:
                 if reward:
@@ -128,6 +129,9 @@ def train(
 
 def main(_):
     config: DefaultTrainingConfig = CONFIG_MAPPING[FLAGS.exp_name]()
+    demo_path = glob.glob(os.path.join(os.getcwd(), "demo_data", "*.pkl"))
+    if FLAGS.eval_n_trajs == 0 and not demo_path:
+        raise ValueError("No demonstration files found in ./demo_data/*.pkl")
 
     assert config.batch_size % num_devices == 0
     assert FLAGS.exp_name in CONFIG_MAPPING, "Experiment folder not found."
@@ -172,16 +176,14 @@ def main(_):
             debug=FLAGS.debug,
         )
 
-        demo_path = glob.glob(os.path.join(os.getcwd(), "demo_data", "*.pkl"))
-        
-        assert demo_path is not []
-
         for path in demo_path:
             with open(path, "rb") as f:
                 transitions = pkl.load(f)
                 for transition in transitions:
                     if np.linalg.norm(transition['actions']) > 0.0:
                         bc_replay_buffer.insert(transition)
+        if len(bc_replay_buffer) == 0:
+            raise ValueError("Demonstration files contain no usable nonzero-action transitions")
         print(f"bc replay buffer size: {len(bc_replay_buffer)}")
 
         # learner loop

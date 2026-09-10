@@ -1,0 +1,33 @@
+test_server_restart_replays_retained_queue (test_stage2.CommunicationTests) ... WARNING:root:Failed to send message to 127.0.0.1:48847: Resource temporarily unavailable, potential timeout
+WARNING:root:Failed to get last update id
+ok
+test_empty_checkpoint_buffer_directory (test_stage2.HeadlessStartupTests) ... ok
+test_interrupted_flush_preserves_bootstrap_and_ends_segment (test_stage2.HeadlessStartupTests) ... ok
+test_ram_and_mock_specs_without_hardware (test_stage2.HeadlessStartupTests) ... Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+INFO:absl:Created `ArrayHandler` with primary_host=0, replica_id=0
+2026-09-10 02:06:28.347737: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:485] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-09-10 02:06:28.363653: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:8454] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-09-10 02:06:28.368313: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1452] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+ok
+test_a_thousand_transitions_stay_bounded (test_stage2.MockProtocolTests) ... ok
+test_corrupt_observation_latches_fault (test_stage2.MockProtocolTests) ... ok
+test_dropped_response_and_recovery (test_stage2.MockProtocolTests) ... ok
+test_duplicate_sequence_rejected (test_stage2.MockProtocolTests) ... ok
+test_episode_audit_log (test_stage2.MockProtocolTests) ... ok
+test_estop_is_latched (test_stage2.MockProtocolTests) ... ok
+test_force_limit_and_watchdog (test_stage2.MockProtocolTests) ... ok
+test_invalid_actions_never_move (test_stage2.MockProtocolTests) ... ok
+test_reset_determinism_and_contract (test_stage2.MockProtocolTests) ... ok
+test_schema_only_never_connects (test_stage2.MockProtocolTests) ... ok
+test_socket_disconnect_and_server_restart (test_stage2.MockProtocolTests) ... ok
+test_success_and_correction_action (test_stage2.MockProtocolTests) ... ok
+test_time_limit_requires_reset (test_stage2.MockProtocolTests) ... ok
+test_timeout_invalidates_delayed_motion (test_stage2.MockProtocolTests) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 16.405s
+
+OK

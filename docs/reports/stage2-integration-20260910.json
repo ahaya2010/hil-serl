@@ -1,0 +1,48 @@
+{
+  "started_utc": "2026-09-10T02:06:25.650722+00:00",
+  "artifacts": "/mnt/training-model/algorithm/zhichao.wang/workspace/hilserl-stage2-artifacts/hilserl-stage2-abzl9pec",
+  "scope": "mock protocol and real SAC software; no contact physics",
+  "synthetic_demo_transitions": 380,
+  "status": "passed",
+  "actor": {
+    "steps": 1000,
+    "received_networks": 6,
+    "online_last_id": 999,
+    "intervention_last_id": 99
+  },
+  "learner": {
+    "updates": 10,
+    "online_slots": 1025,
+    "demo_slots": 600,
+    "last_update_ids": {
+      "actor_env": 999,
+      "actor_env_intvn": 99
+    },
+    "metrics": {
+      "actor": {
+        "actor_loss": -0.35086745023727417,
+        "entropy": -0.3667917251586914,
+        "temperature": 0.009982035495340824
+      },
+      "actor_lr": 0.0003000000142492354,
+      "critic": {
+        "critic_loss": 0.3674200475215912,
+        "predicted_qs": 0.3266282379627228,
+        "rewards": 0.0,
+        "target_qs": 0.09494604915380478
+      },
+      "critic_lr": 0.0003000000142492354,
+      "temperature": {
+        "temperature_loss": 0.015477897599339485
+      },
+      "temperature_lr": 0.0003000000142492354
+    },
+    "checkpoint_step": 9
+  },
+  "saved_transitions": 1000,
+  "time_limit_boundaries": 25,
+  "correction_transitions": 100,
+  "correction_frame_samples": 200,
+  "audit_steps": 1000,
+  "finished_utc": "2026-09-10T02:08:11.209648+00:00"
+}

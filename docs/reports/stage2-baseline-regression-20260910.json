@@ -1,0 +1,185 @@
+{
+  "started_utc": "2026-09-10T02:10:05.338766+00:00",
+  "python": "3.10.21 (main, Aug 27 2026, 14:42:07) [GCC 14.3.0]",
+  "executable": "/opt/conda/envs/hilserl/bin/python",
+  "git_commit": "c32939bccb65f3b8c43a9f9add3d322d4ab0264a",
+  "scope": "Synthetic tensor checks only; no robot, simulator or rollout.",
+  "checks": [
+    {
+      "name": "syntax",
+      "detail": {
+        "count": 93
+      },
+      "status": "passed",
+      "seconds": 0.184
+    },
+    {
+      "name": "dependencies",
+      "detail": {
+        "pip_check": "No broken requirements found.",
+        "versions": {
+          "jax": "0.4.35",
+          "jaxlib": "0.4.34",
+          "jax-cuda12-plugin": "0.4.35",
+          "flax": "0.8.5",
+          "optax": "0.2.3",
+          "chex": "0.1.87",
+          "orbax-checkpoint": "0.6.4",
+          "tensorflow": "2.17.1",
+          "tensorflow-probability": "0.24.0",
+          "gymnasium": "0.29.1",
+          "numpy": "1.26.4",
+          "scipy": "1.11.4",
+          "agentlace": "0.1.3",
+          "pyrealsense2": "2.58.4.10922",
+          "serl_launcher": "0.1.2",
+          "serl_robot_infra": "0.0.1"
+        }
+      },
+      "status": "passed",
+      "seconds": 0.435
+    },
+    {
+      "name": "core_imports",
+      "detail": [
+        "agentlace.trainer",
+        "agentlace.data.data_store",
+        "serl_launcher.agents.continuous.bc",
+        "serl_launcher.agents.continuous.sac",
+        "serl_launcher.agents.continuous.sac_hybrid_single",
+        "serl_launcher.agents.continuous.sac_hybrid_dual",
+        "serl_launcher.data.data_store",
+        "serl_launcher.networks.reward_classifier",
+        "serl_launcher.utils.launcher",
+        "serl_launcher.wrappers.serl_obs_wrappers",
+        "serl_launcher.wrappers.chunking",
+        "franka_env.envs.franka_env",
+        "franka_env.envs.relative_env",
+        "franka_env.envs.wrappers",
+        "pyrealsense2",
+        "cv2"
+      ],
+      "status": "passed",
+      "seconds": 4.797
+    },
+    {
+      "name": "jax_device_and_jit",
+      "detail": [
+        "cuda:0"
+      ],
+      "status": "passed",
+      "seconds": 0.161
+    },
+    {
+      "name": "replay_and_contract",
+      "detail": {
+        "inserted_transitions": 16,
+        "buffer_slots": 17,
+        "action_shape": [
+          6
+        ],
+        "observation_shapes": {
+          "state": [
+            1,
+            19
+          ],
+          "wrist_1": [
+            1,
+            128,
+            128,
+            3
+          ],
+          "wrist_2": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "trainer_ports": [
+          5588,
+          5589
+        ]
+      },
+      "status": "passed",
+      "seconds": 0.004
+    },
+    {
+      "name": "pretrained_weights",
+      "detail": {
+        "path": "/root/.serl/resnet10_params.pkl",
+        "sha256": "175745d43d30233eb01b5369465d1c24c11b8ee71ccb734cc1c1bca13e07f57b"
+      },
+      "status": "passed",
+      "seconds": 0.03
+    },
+    {
+      "name": "bc_forward_update_checkpoint",
+      "detail": {
+        "action": [
+          0.6612576842308044,
+          -1.6320630311965942,
+          5.560551643371582,
+          -0.33451586961746216,
+          -1.1589810848236084,
+          -1.2155507802963257
+        ],
+        "optimizer_updates": 1,
+        "checkpoint_roundtrip": true,
+        "metrics": {
+          "actor_loss": 6.704897880554199,
+          "mse": 4.80935525894165
+        }
+      },
+      "status": "passed",
+      "seconds": 19.418
+    },
+    {
+      "name": "sac_forward_update_checkpoint",
+      "detail": {
+        "action": [
+          -0.11046092212200165,
+          -0.6425171494483948,
+          0.9365114569664001,
+          0.7687543630599976,
+          0.15060120820999146,
+          -0.3355640470981598
+        ],
+        "optimizer_updates": 1,
+        "checkpoint_roundtrip": true,
+        "metrics": {
+          "actor": {
+            "actor_loss": 0.7787631750106812,
+            "entropy": -0.38143789768218994,
+            "temperature": 0.010000010952353477
+          },
+          "actor_lr": 0.0003000000142492354,
+          "critic": {
+            "critic_loss": 2.76898455619812,
+            "predicted_qs": -0.8589062094688416,
+            "rewards": 0.0,
+            "target_qs": -1.9406826496124268
+          },
+          "critic_lr": 0.0003000000142492354,
+          "temperature": {
+            "temperature_loss": 0.02970374934375286
+          },
+          "temperature_lr": 0.0003000000142492354
+        }
+      },
+      "status": "passed",
+      "seconds": 27.624
+    },
+    {
+      "name": "reward_classifier_forward_update",
+      "detail": {
+        "binary_cross_entropy": 0.7147012948989868,
+        "optimizer_updates": 1
+      },
+      "status": "passed",
+      "seconds": 8.872
+    }
+  ],
+  "status": "passed",
+  "finished_utc": "2026-09-10T02:11:07.478902+00:00"
+}

@@ -1,0 +1,634 @@
+{
+  "timestamp_utc": "2026-09-10T03:15:30.743763+00:00",
+  "root": "/mnt/training-model/algorithm/zhichao.wang/workspace/hil-serl",
+  "hostname": "di-20260819092649-nj79f",
+  "uid": 0,
+  "mount_namespace": "mnt:[4026543245]",
+  "status": "passed",
+  "probes": [
+    {
+      "command": [
+        "bash",
+        "--noprofile",
+        "--norc",
+        "-c",
+        "pwd"
+      ],
+      "returncode": 0,
+      "stdout": "/tmp",
+      "stderr": "",
+      "seconds": 0.0014
+    },
+    {
+      "command": [
+        "bash",
+        "-lc",
+        "pwd"
+      ],
+      "returncode": 0,
+      "stdout": "/mnt/training-model/algorithm/zhichao.wang/workspace/hil-serl",
+      "stderr": "",
+      "seconds": 0.0025
+    },
+    {
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "c32939bccb65f3b8c43a9f9add3d322d4ab0264a",
+      "stderr": "",
+      "seconds": 0.0063
+    },
+    {
+      "command": [
+        "git",
+        "status",
+        "--short",
+        "--untracked-files=normal"
+      ],
+      "returncode": 0,
+      "stdout": "M examples/experiments/mappings.py\n M examples/experiments/ram_insertion/config.py\n M examples/experiments/ram_insertion/wrapper.py\n M examples/experiments/usb_pickup_insertion/config.py\n M examples/record_demos.py\n M examples/train_bc.py\n M examples/train_rlpd.py\n M serl_robot_infra/franka_env/envs/franka_env.py\n?? AGENTS.md\n?? \"docs/NubelaX \\350\\277\\221\\346\\234\\237\\344\\270\\232\\345\\212\\241\\345\\217\\212\\347\\240\\224\\345\\217\\221\\350\\247\\204\\345\\210\\222 - 0906.docx\"\n?? docs/plan-0909-2.md\n?? docs/plan0909.md\n?? docs/reports/\n?? docs/stage1-interfaces.md\n?? docs/stage1-results-20260910.md\n?? docs/stage2-mock-guide.md\n?? docs/stage2-results-20260910.md\n?? docs/stage2-review-response-20260910.md\n?? environment/\n?? examples/__pycache__/\n?? examples/experiments/__pycache__/\n?? examples/experiments/egg_flip/__pycache__/\n?? examples/experiments/nubelax_mock/\n?? examples/experiments/object_handover/__pycache__/config.cpython-312.pyc\n?? examples/experiments/object_handover/__pycache__/wrapper.cpython-312.pyc\n?? examples/experiments/ram_insertion/__pycache__/config.cpython-312.pyc\n?? examples/experiments/ram_insertion/__pycache__/wrapper.cpython-312.pyc\n?? examples/experiments/usb_pickup_insertion/__pycache__/config.cpython-312.pyc\n?? examples/experiments/usb_pickup_insertion/__pycache__/wrapper.cpython-312.pyc\n?? scripts/\n?? serl_launcher/serl_launcher/utils/stage_runtime.py\n?? serl_robot_infra/__pycache__/\n?? serl_robot_infra/franka_env/__init__.py\n?? serl_robot_infra/franka_env/camera/__pycache__/__init__.cpython-312.pyc\n?? serl_robot_infra/franka_env/camera/__pycache__/multi_video_capture.cpython-312.pyc\n?? serl_robot_infra/franka_env/camera/__pycache__/rs_capture.cpython-312.pyc\n?? serl_robot_infra/franka_env/camera/__pycache__/video_capture.cpython-312.pyc\n?? serl_robot_infra/franka_env/envs/__pycache__/__init__.cpython-312.pyc\n?? serl_robot_infra/franka_env/envs/__pycache__/dual_franka_env.cpython-312.pyc\n?? serl_robot_infra/franka_env/envs/__pycache__/franka_env.cpython-312.pyc\n?? serl_robot_infra/franka_env/envs/__pycache__/franka_wrench_env.cpython-312.pyc\n?? serl_robot_infra/franka_env/envs/__pycache__/relative_env.cpython-312.pyc\n?? serl_robot_infra/franka_env/envs/__pycache__/wrappers.cpython-312.pyc\n?? serl_robot_infra/franka_env/spacemouse/__pycache__/__init__.cpython-312.pyc\n?? serl_robot_infra/franka_env/spacemouse/__pycache__/pyspacemouse.cpython-312.pyc\n?? serl_robot_infra/franka_env/spacemouse/__pycache__/spacemouse_expert.cpython-312.pyc\n?? serl_robot_infra/franka_env/spacemouse/__pycache__/spacemouse_test.cpython-312.pyc\n?? serl_robot_infra/franka_env/utils/__pycache__/__init__.cpython-312.pyc\n?? serl_robot_infra/franka_env/utils/__pycache__/rotations.cpython-312.pyc\n?? serl_robot_infra/franka_env/utils/__pycache__/transformations.cpython-312.pyc\n?? serl_robot_infra/nubelax/\n?? serl_robot_infra/robot_servers/__pycache__/__init__.cpython-312.pyc\n?? serl_robot_infra/robot_servers/__pycache__/franka_eggflip_server.cpython-312.pyc\n?? serl_robot_infra/robot_servers/__pycache__/franka_gripper_server.cpython-312.pyc\n?? serl_robot_infra/robot_servers/__pycache__/franka_server.cpython-312.pyc\n?? serl_robot_infra/robot_servers/__pycache__/gripper_server.cpython-312.pyc\n?? serl_robot_infra/robot_servers/__pycache__/robotiq_gripper_server.cpython-312.pyc\n?? tests/",
+      "stderr": "",
+      "seconds": 0.0408
+    },
+    {
+      "command": [
+        "findmnt",
+        "-T",
+        "/mnt/training-model/algorithm/zhichao.wang/workspace/hil-serl",
+        "-o",
+        "TARGET,SOURCE,FSTYPE,OPTIONS"
+      ],
+      "returncode": 0,
+      "stdout": "TARGET              SOURCE                                                         FSTYPE OPTIONS\n/mnt/training-model cnbjsd3addb8efc413.26q3d8zv308hs4zopsz8mbyzm.nas.ivolces.com:/ nfs4   rw,relatime,vers=4.1,rsize=1048576,wsize=1048576,namlen=255,hard,noresvport,proto=tcp,timeo=600,retrans=2,sec=sys,clientaddr=10.21.3.26,local_lock=none,addr=10.21.0.134",
+      "stderr": "",
+      "seconds": 0.0028
+    },
+    {
+      "command": [
+        "df",
+        "-h",
+        "/mnt/training-model/algorithm/zhichao.wang/workspace/hil-serl",
+        "/tmp"
+      ],
+      "returncode": 0,
+      "stdout": "Filesystem                                                      Size  Used Avail Use% Mounted on\ncnbjsd3addb8efc413.26q3d8zv308hs4zopsz8mbyzm.nas.ivolces.com:/   10P  449T  9.6P   5% /mnt/training-model\noverlay                                                         138G   77G   61G  56% /",
+      "stderr": "",
+      "seconds": 0.0025
+    },
+    {
+      "command": [
+        "dmesg",
+        "--level=err,warn"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "dmesg: read kernel buffer failed: Operation not permitted",
+      "seconds": 0.0018
+    }
+  ],
+  "filesystem": [
+    {
+      "path": "environment",
+      "entries": [
+        "README.md",
+        "constraints-server.txt",
+        "requirements-server.lock.txt"
+      ],
+      "mode": "drwxr-xr-x",
+      "uid": 0,
+      "read_write_fsync": true,
+      "seconds": 0.0078
+    },
+    {
+      "path": "docs/reports",
+      "entries": [
+        "stage1-20260910.json",
+        "stage1-20260910.log",
+        "stage2",
+        "stage2-baseline-regression-20260910.json",
+        "stage2-baseline-regression-20260910.log",
+        "stage2-integration-20260910.json",
+        "stage2-unit-20260910.log"
+      ],
+      "mode": "drwxr-xr-x",
+      "uid": 0,
+      "read_write_fsync": true,
+      "seconds": 0.0076
+    },
+    {
+      "path": "docs/reports/stage2",
+      "entries": [
+        ".gitignore",
+        "original-files.sha256",
+        "original-readability.log",
+        "recheck-20260910T031217Z-7Iba",
+        "runs"
+      ],
+      "mode": "drwxr-xr-x",
+      "uid": 0,
+      "read_write_fsync": true,
+      "seconds": 0.0108
+    }
+  ],
+  "source_sha256": {
+    "environment/constraints-server.txt": "ba6a56abd2f9b9c1205704fad1b79a6af75494e8948a427f534bf30138189c9a",
+    "environment/requirements-server.lock.txt": "4888fd6233691d5a809fd4aa4a110e67678d67e93315b280da2daee98a402470",
+    "examples/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "examples/experiments/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "examples/experiments/config.py": "124d6a16424e17964ebef46eaf74ace1cf186367584e6b09ec06d929c1b8c2d0",
+    "examples/experiments/egg_flip/config.py": "f4b2a1e12977e24280cf9e84a51e614ba1970289beb63743e9b429bd82f5e6cc",
+    "examples/experiments/egg_flip/wrapper.py": "151158f7f3a11f12aec60e3e9180b2b9cea3fd74c0cdbde78e9179c37e1afe81",
+    "examples/experiments/mappings.py": "e8ef3ecc05b2e8aeb9718f05603996f036b4dc95aedb3fb629b3c467b4ec5d00",
+    "examples/experiments/nubelax_mock/__init__.py": "220b49341b58e5c07415f2e3780d761c46b10bee102b88f3cc04351a4d29f730",
+    "examples/experiments/nubelax_mock/config.py": "17da255e97b79fa541a105382a410b1ec294b1a2aa48b3c397c23bad01a9564a",
+    "examples/experiments/object_handover/config.py": "7e77ece980c6a6af7eec586c4a7f7714d40c944bcf7067864f4bc460d5a40d03",
+    "examples/experiments/object_handover/wrapper.py": "709483522c72e0f1ec4dffe167afaf37fb0b80b435caff568373a1c8a5d0a2d2",
+    "examples/experiments/ram_insertion/config.py": "f9759a28925246e6f66bc8a6654c3cf3394f852754e4ace80aa1dc60eb0bf642",
+    "examples/experiments/ram_insertion/wrapper.py": "4612c4f530b1dc3d2daf9b618e46ece5c39601e6b065fc6cb98cbcf3358d67a9",
+    "examples/experiments/usb_pickup_insertion/config.py": "6bea112b43ec2f81e356df5336975ad503ebe76d729959b200572d27a7aed109",
+    "examples/experiments/usb_pickup_insertion/wrapper.py": "727450cd897b55777165093422bc156834a6a7ab2d508f9ae121ad061c0e53a0",
+    "examples/record_demos.py": "3ff25b1f87e1e5b789b5b437396de9ff63540e9fa73d2983fa856706bc497448",
+    "examples/record_success_fail.py": "5537773f1362f66b6aff88e10ce535bac52e22f20aaeae98011add307f395b04",
+    "examples/train_bc.py": "cdc0c456f50d419aa5f7151e1d67aa330ab556ef79c937b5fce5e9af009f5d2e",
+    "examples/train_hgdagger.py": "57791c31145c194ad3fbd63b396e4bf9732bc36e22a8d197ae8a63293cb05564",
+    "examples/train_reward_classifier.py": "02a663a3e41ac65b62bbce9789f7f3ca0264fb15b95619939a73f2bbed94b2ef",
+    "examples/train_rlpd.py": "385ff5047fb18b5025b2a0d2af9734aa3a26c5358e9809ad21308094f33486f8",
+    "scripts/audit_stage2.py": "05a7bd081116b507797ef36c2fc8665428ea7a3f08630e07856880b122a37cf7",
+    "scripts/reproduce_stage2.sh": "814b1876295e5bd0d744caddd061a34d9207432aba4a9a16a09655c72688563f",
+    "scripts/verify_stage1.py": "2bb5190bbfc4a61155c9ca6c8401a1529b2c6b46f5ba159ba71f31482a0d7e99",
+    "scripts/verify_stage2.py": "646100d90589c15acb173717170bd1e14fd5bec33452360c601e74dc3a9b4d7b",
+    "serl_launcher/serl_launcher/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "serl_launcher/serl_launcher/agents/__init__.py": "98d26e8444481af5001e0a8559974f7e650b555e8e8dc6490d431ab1b308120a",
+    "serl_launcher/serl_launcher/agents/continuous/bc.py": "331ce44c126552a418f56ca66fecbec6bd84ac4d20ddf8b5ca8370c8c2dd03db",
+    "serl_launcher/serl_launcher/agents/continuous/sac.py": "11ef6e9f312d0d39272e93f40a1ae28b6ae5e52bc332424327f0a47617e967f8",
+    "serl_launcher/serl_launcher/agents/continuous/sac_hybrid_dual.py": "0c307d5c60424f2ffac072e6d0ccfffd8f6ed03b6f9bdc64c4cbe0a546d868a9",
+    "serl_launcher/serl_launcher/agents/continuous/sac_hybrid_single.py": "543464c282a130d1ed3bbfbd065103c919ffd94d00a44703e79478e1416c3f36",
+    "serl_launcher/serl_launcher/common/common.py": "df499e5618834328f74e4e758b480f9d7104b3e4a142b95c8d8c322f12e9b3e6",
+    "serl_launcher/serl_launcher/common/encoding.py": "8363374917ef584f1c78687ad92e4e2e65f6f625fc42e0819ffb20f50c6c6c1b",
+    "serl_launcher/serl_launcher/common/evaluation.py": "cfb295ca3df0b18e0e7aab63c9fa79d3da649640e14fc87bf01b3b9a1dd91d57",
+    "serl_launcher/serl_launcher/common/optimizers.py": "231b0753a66a6e61d93dde671a724068c594c6b7977bd16b24ac711b99e5c692",
+    "serl_launcher/serl_launcher/common/typing.py": "6da000bef2db4ea764cd4eca6b68da8df6eeb958f205fb080a748ce8d0aadcf4",
+    "serl_launcher/serl_launcher/common/wandb.py": "0ddfcf263eac386eabcb4bb0d6b943f66000c19d60c62ad774b06e9032885ec1",
+    "serl_launcher/serl_launcher/data/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "serl_launcher/serl_launcher/data/data_store.py": "67233694d3ea241fd05c33ae38bc3170da94d48275f4ef66ddb90fce421744d1",
+    "serl_launcher/serl_launcher/data/dataset.py": "30a9cd1f89eb40d1aed9e02f9cd416931a0989ca4f0e1aa3799122b49623e33a",
+    "serl_launcher/serl_launcher/data/memory_efficient_replay_buffer.py": "abf398353e6f43dedb9f3e7566494e7404edd25c62a5fee60b2fdeb5389f5814",
+    "serl_launcher/serl_launcher/data/replay_buffer.py": "5ab0cdfef677e913e96fde825c0ea21906026d0abd59d33e140579a411f33d05",
+    "serl_launcher/serl_launcher/networks/actor_critic_nets.py": "8f69e5963234822c6dcc023051710c9c0b72fef6a946e0a91c2cd6f8eded1723",
+    "serl_launcher/serl_launcher/networks/classifier.py": "fd9af0a1a17eefc5852b70f5e86dd5d41ca2d172607fd790cc3773a3c2692d31",
+    "serl_launcher/serl_launcher/networks/lagrange.py": "71cf2cae25a44867cdbf15e2bfe39dd79be59d1ccd8034b2a8363296700ebe35",
+    "serl_launcher/serl_launcher/networks/mlp.py": "8d48b0a191908d15a3bd977acce7f2012b683f2b73948a350d18b436dd7ea8d8",
+    "serl_launcher/serl_launcher/networks/reward_classifier.py": "cea716eb0470a74e8a6355ae43db0b7ae376fa44e000a2b35c7f8e28571d3ce2",
+    "serl_launcher/serl_launcher/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "serl_launcher/serl_launcher/utils/jax_utils.py": "3af120fb4b04c179659cf5c7bcc1565ac914498a7caf162e32cf5baf458c31d4",
+    "serl_launcher/serl_launcher/utils/launcher.py": "d342d1b0ea01409e703913d78de11fbe77bf646b222203d70118b2ded2075211",
+    "serl_launcher/serl_launcher/utils/logging_utils.py": "04e74ddae4b356669c85a12904ff7ed4b692e5f0450e3587f6c54ef844aa800b",
+    "serl_launcher/serl_launcher/utils/stage_runtime.py": "c6fef3ca8ae89fbd39e3826c51f41a3e6d9ad6197aff08d36c2d39052ccbc9e2",
+    "serl_launcher/serl_launcher/utils/timer_utils.py": "f00e2796b70cd6b3d7f584f39a846b254eada3ff720f55b298931aa8c93e31ae",
+    "serl_launcher/serl_launcher/utils/tools.py": "0597888976713b827e63458db08437ca57e3a4359795fa7c58cf853853b8bd6a",
+    "serl_launcher/serl_launcher/utils/train_utils.py": "46b7eaec3d98f60519a74184f20969eb1ac8ccc754fa0276af613183fd210d9c",
+    "serl_launcher/serl_launcher/vision/__init__.py": "34ca158f934f964ed0028be9820d7e19549f2064bc68984594628df6492c0cf9",
+    "serl_launcher/serl_launcher/vision/data_augmentations.py": "f99fa8eae7e95d0ee2a39850f2ce5056a7cd13a070425adc67829d76747149a4",
+    "serl_launcher/serl_launcher/vision/film_conditioning_layer.py": "c36a370bf75692902e4233889ec0732296594ce2f714dc2ca8e75b76111c896a",
+    "serl_launcher/serl_launcher/vision/resnet_v1.py": "5582fb42145da35eceaaaf058758f9a6f850bfb1ea1c278a1b14526d4608c7bd",
+    "serl_launcher/serl_launcher/vision/spatial.py": "031944b90195adf57cb72d52ac1d928535e2b1a0d9c54dfdf2c6969b4f19d55d",
+    "serl_launcher/serl_launcher/wrappers/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "serl_launcher/serl_launcher/wrappers/chunking.py": "0148ffa641b129b73e80c009a6b02e05efa76e8b59e0970a43c585402aaebdea",
+    "serl_launcher/serl_launcher/wrappers/norm.py": "9c397bc4e4b5768c66e01d7a025112c46c45091e4f5a48d66362ce769d28176e",
+    "serl_launcher/serl_launcher/wrappers/remap.py": "f334c6d81e80cf4bd4212b3255458aa245a1aad01175ebae3d9cd927063ef3bf",
+    "serl_launcher/serl_launcher/wrappers/serl_obs_wrappers.py": "51837e124fa6c35bdd87f3c65abcf37c53aa508f6fca0197052fc45bc225b4ff",
+    "serl_launcher/serl_launcher/wrappers/video_recorder.py": "cc8e192bee264d3b19470115d9ef24692c3d1310f21ea96941e41ce075cfe8de",
+    "serl_launcher/serl_launcher/wrappers/video_wrapper.py": "c419067ff497be04ae612974b9a21df1ec4c11338262ea4009c96fc8fe11fcf0",
+    "serl_launcher/setup.py": "943e072981e4861797bbfb5cd4d7cf14841dc1f554f59298fe158782b28efefc",
+    "serl_robot_infra/franka_env/__init__.py": "bb4328d1a69156c4132382acf8aa4bf6a769cf2e7b6736da9e5f90dbc3426b68",
+    "serl_robot_infra/franka_env/camera/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "serl_robot_infra/franka_env/camera/multi_video_capture.py": "8dad770702acab1ffb6fe9f1360b3c491c675f4349818fb449a4cd7736301573",
+    "serl_robot_infra/franka_env/camera/rs_capture.py": "b11de0b8c3ca2cbde4a491e32c65e91684e2de56f4dceb987a0f56599a1264d4",
+    "serl_robot_infra/franka_env/camera/video_capture.py": "09644a22b33874ce06b87c6b96d7db20a62c18ec69691e2398184c67313ab195",
+    "serl_robot_infra/franka_env/envs/__init__.py": "8c1b85ddd155f5c64cac23596f49044349ed1ef2d9283e84d0343303c10f647f",
+    "serl_robot_infra/franka_env/envs/dual_franka_env.py": "6d759b7022fb7410e83158cce27ea8e2e2bf1230f92296c29b76bf10963707b7",
+    "serl_robot_infra/franka_env/envs/franka_env.py": "44d68a2773da102bf39606ae3946757d17b473554bd6bd7cd0f8e200576c8d5f",
+    "serl_robot_infra/franka_env/envs/franka_wrench_env.py": "b66199a4d4280d9806400042f3db552053790595d9c42bc062c378bc8f349d2c",
+    "serl_robot_infra/franka_env/envs/relative_env.py": "7fb29caf4671ba2ae127b6e904b5ceabb6faa298ca5915a704c12969409789bb",
+    "serl_robot_infra/franka_env/envs/wrappers.py": "afdf243f4bae3176f8bc1d58bd84089680dfbe41e1c5012874942454e8c49d0e",
+    "serl_robot_infra/franka_env/spacemouse/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "serl_robot_infra/franka_env/spacemouse/pyspacemouse.py": "73e2e7989d3dd57ea8d7332557a08fc22dd2d2a9bacaf7cdb4364a97dfad4907",
+    "serl_robot_infra/franka_env/spacemouse/spacemouse_expert.py": "ab560c63bc7589fe6db214f6c51c91bdafeb59e11ce7ffb21417a7fb4370a79e",
+    "serl_robot_infra/franka_env/spacemouse/spacemouse_test.py": "ae443f7bb393864c500a441a6635d86b9a2dda3dba2a63dde257dd97b417f9a8",
+    "serl_robot_infra/franka_env/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "serl_robot_infra/franka_env/utils/rotations.py": "5e14a2a7c652ef5415d8835658beded31c9e607a898d561eb0532fd5e95bd4d9",
+    "serl_robot_infra/franka_env/utils/transformations.py": "d8666b8354498a63d06607034cd54535e969506bfc614d373e573717404b2c3c",
+    "serl_robot_infra/nubelax/__init__.py": "db75babb936e7742eebee8c00f32801d4bee9b9e64dcd3ca90f74635bcbce14e",
+    "serl_robot_infra/nubelax/env.py": "14e781e200df40b65d6fe8a9f296e7e7b580562570532cbdd67d4d8c720b2f7a",
+    "serl_robot_infra/nubelax/mock_server.py": "1ce8ab5b98f5d20445d4b7bc577ec9909cd025a6112099d08e069f0d5b26a783",
+    "serl_robot_infra/robot_servers/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "serl_robot_infra/robot_servers/franka_eggflip_server.py": "27e4ee425b66eb1fc239f71b3a36dd4f96af91fbd641952112981d4ab588d5e2",
+    "serl_robot_infra/robot_servers/franka_gripper_server.py": "44efee9b3b232ec7744c52f39af682e0a1fa771d127ba6d442d96b63b8173ee6",
+    "serl_robot_infra/robot_servers/franka_server.py": "03afb14ffbb95e17890eb75d44441458747e2ddb27e64c8c622febb63523b339",
+    "serl_robot_infra/robot_servers/gripper_server.py": "e56383660745a06834d29accf5addc92408347d0244a6b323e13414a80aee33b",
+    "serl_robot_infra/robot_servers/robotiq_gripper_server.py": "be2051c670d1737120efce8f6ef3fa3c6b5a7459fbdb07fd4a2a684e94c4d3d8",
+    "serl_robot_infra/setup.py": "d23bd582b05136853f993b00068811db116ad5344163ba3dc448450a701a78bb",
+    "tests/test_stage2.py": "4874982e9cebd14a06545af1cbd760e6242a5561c4f0ffd013cfe3d811524f75"
+  },
+  "artifacts": "/mnt/training-model/algorithm/zhichao.wang/workspace/hil-serl/docs/reports/stage2/runs/hilserl-stage2-55m402eo",
+  "artifact_files": {
+    "actor.log": {
+      "bytes": 44174,
+      "sha256": "85f8bb76d84af81a11c8ec4e27efda0baa387f0f33491d3d7a384c39d877b150",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/actor_summary.json": {
+      "bytes": 101,
+      "sha256": "351218da8ad24090c80eb617eb6ec88ec738cfeb3137046c548e0e3226f3641d",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/buffer/transitions_100.pkl": {
+      "bytes": 19908449,
+      "sha256": "b69b04b00c742eba1ee23dfa54aab062856fed5bf6e5caa5a2f3f683eca16fb5",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/buffer/transitions_200.pkl": {
+      "bytes": 19711338,
+      "sha256": "dd17cc4e744adda4ea9377a18c1d3bc5874a94e55f9e72242786283e72830bad",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/buffer/transitions_300.pkl": {
+      "bytes": 19711338,
+      "sha256": "25ec548ccdecfeca4699bffe979f14225e59de412b0daae0f6b2365b0c1d51a9",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/buffer/transitions_400.pkl": {
+      "bytes": 19711338,
+      "sha256": "3a10d988b78db62f8d8148501f8494a59563a5c7d77b36e8333c5e697c277458",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/buffer/transitions_500.pkl": {
+      "bytes": 19711338,
+      "sha256": "b62280fc3a1c810238c386046e4c21ff0b3902b2af64fced47aafc63c34b010f",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/buffer/transitions_600.pkl": {
+      "bytes": 19711338,
+      "sha256": "10c229b044db8459584e33319e4c9bcdf1eb1a5fcd0483e6939d9b8befe61be7",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/buffer/transitions_700.pkl": {
+      "bytes": 19711338,
+      "sha256": "b6f94a7f79d5566126d07927b93805329d8339edbb2453e21a1e2e82fc00acb2",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/buffer/transitions_800.pkl": {
+      "bytes": 19711338,
+      "sha256": "a0f86e1e80f98b7de1b22666f6d13cf5ab3103e9acec232aa4f18907b430b0ff",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/buffer/transitions_900.pkl": {
+      "bytes": 19711338,
+      "sha256": "b5439f95d25732767f1ec5721e015017145ed24e8a415d923e5f35e42dc44172",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/buffer/transitions_999.pkl": {
+      "bytes": 19514227,
+      "sha256": "e9b28433505117f1a9ceb0124c732bff5cf2aef9dae880085add345dc67edfa8",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/checkpoint_5/_CHECKPOINT_METADATA": {
+      "bytes": 92,
+      "sha256": "47dfc30004e7e4e77d8022f098fe5fa495475d86566163ff08873121bb322be6",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/checkpoint_5/_METADATA": {
+      "bytes": 355930,
+      "sha256": "41b817e9c113b129935009e3881ce7ab3558aeaaa28555076b6b062632d4f5c4",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/checkpoint_5/_sharding": {
+      "bytes": 132023,
+      "sha256": "fa1b6b2983ceda0384675d0c5c469caebf05df304d9e1faffcf7dc4cfd053d7b",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/checkpoint_5/d/096b40d1964ee9eaba6937389ed298b6": {
+      "bytes": 73049,
+      "sha256": "936b930ec38d734066b7de60521110595aeffbd896ef56bbddd9d2c1490afd97",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/checkpoint_5/manifest.ocdbt": {
+      "bytes": 119,
+      "sha256": "97edac87f5649b865f6922582e16e1ea0faf4c5534b8d4dc2ebcdd4c35049219",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/checkpoint_5/ocdbt.process_0/d/312be73203669ce878fec715ea2d80d0": {
+      "bytes": 27524137,
+      "sha256": "fa6201e0f6c48cfa8ce1c2f8e24cb7f4542740a0b58d76fc0fba8570e48175ca",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/checkpoint_5/ocdbt.process_0/d/630812cedb5385659d46014c4346ec1d": {
+      "bytes": 17458,
+      "sha256": "3be74814940a2c2d4ce509805b69560d366ee68eef6854f6d421d6769fc3ac34",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/checkpoint_5/ocdbt.process_0/d/6aa16cf32836784abec4ce8d6375e0f7": {
+      "bytes": 171,
+      "sha256": "4322e96cd3829e98d2a117a6ec7128cdaa27f5f3a65c63fc53133c63c1413e9b",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/checkpoint_5/ocdbt.process_0/d/a537c0cd388420304368c53ef3fa1c58": {
+      "bytes": 1463,
+      "sha256": "dcf1781c08a6ce7b26f14c06431216f3e9bd9ddf5beaec9499b55975f0bcb874",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/checkpoint_5/ocdbt.process_0/d/a727e902eb1eed894ac4abf6dd0fc2da": {
+      "bytes": 1147,
+      "sha256": "cfac05ee5322ab4faad3ee80888c235716c24eeaac462a58597b13116e19557f",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/checkpoint_5/ocdbt.process_0/d/d4572c6b64838bdb1170ebd5ad2dc3c6": {
+      "bytes": 1499,
+      "sha256": "2377a77aa0aee2dff507e83518488a1da561e9bf79e8c5f21d399015e09b8438",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/checkpoint_5/ocdbt.process_0/d/f11531b750e71bf1b1d755583ff7acb2": {
+      "bytes": 1232,
+      "sha256": "830f4af8e7cdbbd426433abef363759cc429351edfdc316ebda287daa8ea974d",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/checkpoint_5/ocdbt.process_0/d/f6b89c9427d22db37af9646448e7884b": {
+      "bytes": 50217335,
+      "sha256": "2b3aa8d914721cc5463d1ce33b314e70228be42e5e620238ccab04fc1b457042",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/checkpoint_5/ocdbt.process_0/manifest.ocdbt": {
+      "bytes": 420,
+      "sha256": "0541615f07fe0f774266d1c9c48ccf42d27705f35d6c4cfdf2f48268ef4fdd71",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/checkpoint_9/_CHECKPOINT_METADATA": {
+      "bytes": 92,
+      "sha256": "0bf085bd49a200ec485d4d74c87aba60d139ddce663f56f0bd61d4e589e1d4ff",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/checkpoint_9/_METADATA": {
+      "bytes": 355930,
+      "sha256": "41b817e9c113b129935009e3881ce7ab3558aeaaa28555076b6b062632d4f5c4",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/checkpoint_9/_sharding": {
+      "bytes": 132023,
+      "sha256": "fa1b6b2983ceda0384675d0c5c469caebf05df304d9e1faffcf7dc4cfd053d7b",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/checkpoint_9/d/2553d99b3d8541f628a9002dbd2c97a8": {
+      "bytes": 70122,
+      "sha256": "4bcd3784dd4c268871081beb64bd9fe386de950a7aba433b5af0ce8f3928014b",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/checkpoint_9/manifest.ocdbt": {
+      "bytes": 119,
+      "sha256": "60d7f6bd422f6986f7563813346be90905d099a745c667f37e1e9138880a8cae",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/checkpoint_9/ocdbt.process_0/d/363ba5651b76d742330ebe1bb3119d3a": {
+      "bytes": 833,
+      "sha256": "26076d5100b01f96fb8fd6629ac0397a247dde9b974b0519dfd3ed8243bc8b91",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/checkpoint_9/ocdbt.process_0/d/417cdbea693496464d36be5724548bc0": {
+      "bytes": 418711,
+      "sha256": "386be8f12593d4e3db488708c032f272048f61c2afdb3024c761dc2648434dca",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/checkpoint_9/ocdbt.process_0/d/991768276afdea3ba13e1a2dde7e63cf": {
+      "bytes": 1143,
+      "sha256": "990b9ffb9485c4eb64e6c8171443c76de387618beb4ef1f0a556bd85ea09e975",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/checkpoint_9/ocdbt.process_0/d/a062943e822975303951a440f40a7227": {
+      "bytes": 1499,
+      "sha256": "2377a77aa0aee2dff507e83518488a1da561e9bf79e8c5f21d399015e09b8438",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/checkpoint_9/ocdbt.process_0/d/a165d7bdd1f49c64dfd465505b30995f": {
+      "bytes": 171,
+      "sha256": "4322e96cd3829e98d2a117a6ec7128cdaa27f5f3a65c63fc53133c63c1413e9b",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/checkpoint_9/ocdbt.process_0/d/a77fdc9ff573b6484917e89bef24371c": {
+      "bytes": 30837535,
+      "sha256": "3f25ab99967e23490948b504176130949d762b523f67e51c92fc7c1f0efcaca3",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/checkpoint_9/ocdbt.process_0/d/c8a339f780632e5804673283524e1189": {
+      "bytes": 46582258,
+      "sha256": "e9ae1a2b5de759c1afb2ed8aa48fc252f8839394ba2c7f87f4f47bb31167fc5b",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/checkpoint_9/ocdbt.process_0/manifest.ocdbt": {
+      "bytes": 388,
+      "sha256": "3e2bbcd7b42de5a2cab18d09637907c8aa324ef22e297c55366ba7e271a04f73",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/demo_buffer/transitions_100.pkl": {
+      "bytes": 1971348,
+      "sha256": "bff836550a7b5c2e457bb16273b9822faa30619fcdfd73a4e1a91d5e84013340",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/demo_buffer/transitions_200.pkl": {
+      "bytes": 1971348,
+      "sha256": "96864df1c0ad9b206b53dd63fb6057e2d42f28816eb98a21c2ab5fe7b79c7a5e",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/demo_buffer/transitions_300.pkl": {
+      "bytes": 1971348,
+      "sha256": "0a6e9dce86b301cbc0d5c2e6279d43c7a7f369ddb72adf08a2e8bca86f2eaa43",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/demo_buffer/transitions_400.pkl": {
+      "bytes": 1971348,
+      "sha256": "8edce6e0b7dab858517e77b128e1d7d6e67ed0ebd52537118f8e9f8c41137aab",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/demo_buffer/transitions_500.pkl": {
+      "bytes": 1971348,
+      "sha256": "dd1a74748b06e49abebf220381eaae025e7d0d8875c68dfe39972ed0c5dba9ef",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/demo_buffer/transitions_600.pkl": {
+      "bytes": 1971348,
+      "sha256": "727e4cbc9abf46497fc93ce1c2993260581a94c06c75cbda7f1ec2b819c8cfc9",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/demo_buffer/transitions_700.pkl": {
+      "bytes": 1971348,
+      "sha256": "9fe488811990888e98c8fbd0f300cb986505d226ec89f5859e8a32977235b2e9",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/demo_buffer/transitions_800.pkl": {
+      "bytes": 1971348,
+      "sha256": "8e0a792a95c1310c12423113aa0d6be885fee944d8abe97d8a3dcece55031d9d",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/demo_buffer/transitions_900.pkl": {
+      "bytes": 1971348,
+      "sha256": "c039796b6c1ad7d05edea9830efd3e937ee9d4651d94d7709422bbe4132f07be",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/demo_buffer/transitions_999.pkl": {
+      "bytes": 1971348,
+      "sha256": "793d8791d4cf9dfa340c2259699a3bff231b3890ff75a479235b745259b90d75",
+      "mode": "-rw-r--r--"
+    },
+    "checkpoints/learner_summary.json": {
+      "bytes": 695,
+      "sha256": "9f0fcbec6f115a3532b3c939e4b81d138b85823c29fa0318740da8ed7907a070",
+      "mode": "-rw-r--r--"
+    },
+    "episodes/1a41277bc884408ea7b83331b619d370.jsonl": {
+      "bytes": 34648,
+      "sha256": "c70edfec7ad957a3306988efa13f928a7aa5ed69ff9001ff70f4d83600d3cf04",
+      "mode": "-rw-r--r--"
+    },
+    "episodes/20626c229fa44855b901290d9494c118.jsonl": {
+      "bytes": 32776,
+      "sha256": "8f2dad77497f3289fef346cfb35bbfcbc2067da70530dbb9229f4b491ec9ece9",
+      "mode": "-rw-r--r--"
+    },
+    "episodes/29224902dc3f4a70871b846c70cc2e47.jsonl": {
+      "bytes": 34419,
+      "sha256": "1b1854a1642e10970be588620964076fb4a79ce9df2de117fab597affe42a72e",
+      "mode": "-rw-r--r--"
+    },
+    "episodes/3bf2466e289f41db967f1bb05412b102.jsonl": {
+      "bytes": 34392,
+      "sha256": "ec042e80881e11876adde6aeef1d91b91d771a565331eacb0748263227696f2d",
+      "mode": "-rw-r--r--"
+    },
+    "episodes/3d51376c3fb94ceeb6cc0ad19d547687.jsonl": {
+      "bytes": 621,
+      "sha256": "408fcad694851fec7718eca702d867971fb93f613da24d881887adfe545105df",
+      "mode": "-rw-r--r--"
+    },
+    "episodes/497bbaca53314cb1a9a83d76fd99bd8b.jsonl": {
+      "bytes": 34118,
+      "sha256": "92d6cebc8f2db2b202d0de5ce96190d3d7500fe490641c005206ea3010c855c8",
+      "mode": "-rw-r--r--"
+    },
+    "episodes/4aafee5100a24fa1aadbff063c20479f.jsonl": {
+      "bytes": 34110,
+      "sha256": "636d7cdbd338df43dab85e507101146c92077e38c6ed767e669a603c84345f9a",
+      "mode": "-rw-r--r--"
+    },
+    "episodes/58d9142a65b9420dac40c33a30e3b44c.jsonl": {
+      "bytes": 34893,
+      "sha256": "63f3625458e25925aff6d6d2d249e601a013bfd83eb59f53d644fab27863beca",
+      "mode": "-rw-r--r--"
+    },
+    "episodes/5dcf26a90a2042d19635380cfea0ca05.jsonl": {
+      "bytes": 34423,
+      "sha256": "bef4e7088f764db8e6f73d711a1b19c18504a6f822bba9b3709b8881d099ab2c",
+      "mode": "-rw-r--r--"
+    },
+    "episodes/5ff81d88e5764ddc8dcdb6d9af4f73e6.jsonl": {
+      "bytes": 33241,
+      "sha256": "d2926a2e6a333d0c4ca8c245345060e0ce13af3fc26bc00cf2ed091711245cd5",
+      "mode": "-rw-r--r--"
+    },
+    "episodes/617d5339f45a45c592cc5ab139de24f7.jsonl": {
+      "bytes": 33977,
+      "sha256": "5ae591e2eac9be993347f6e054698492b9b224693b09e7e1e7fc57b4eb73292b",
+      "mode": "-rw-r--r--"
+    },
+    "episodes/722c9f07c5ae40f4b9f63bcd3c31a2b0.jsonl": {
+      "bytes": 33094,
+      "sha256": "b5219ae0469222bc4f61c5dd6f28af9bf058b185a076b889c1fb9583653b1ce8",
+      "mode": "-rw-r--r--"
+    },
+    "episodes/7f5114d8cf7a48e1a5cbc0d3f17a9ba2.jsonl": {
+      "bytes": 32861,
+      "sha256": "5820b8f267694cae93b430b25ee90dfa6f5bf37afcef38be1610344398df39bd",
+      "mode": "-rw-r--r--"
+    },
+    "episodes/81ab679451ba49f5b8d52a81f140a21c.jsonl": {
+      "bytes": 32956,
+      "sha256": "c9b0be21dfe395d4bf0ef7025eea23bbfcb82fd7c5534614cc3833706b91dc9e",
+      "mode": "-rw-r--r--"
+    },
+    "episodes/981539efc46547ef8453e2416722cd1b.jsonl": {
+      "bytes": 33427,
+      "sha256": "c24e7afc0a030c03a8cab94517e1774dfdab6676cf1a38ddabcb6de5cbbce637",
+      "mode": "-rw-r--r--"
+    },
+    "episodes/abc06f2645da420a93a37a5a21194452.jsonl": {
+      "bytes": 33792,
+      "sha256": "63bf748c997fda6fa8627a629872a93cd0245c488e88d436d819a2cb01b27967",
+      "mode": "-rw-r--r--"
+    },
+    "episodes/ad0f47c864ff41adb43b8be9086c848d.jsonl": {
+      "bytes": 33759,
+      "sha256": "a8efdd54a60c5b35d047bb5084c9e2981e29aacf6b17401a118a552dfecc0f71",
+      "mode": "-rw-r--r--"
+    },
+    "episodes/b3552e396c064f77a948d77758dc3ada.jsonl": {
+      "bytes": 33801,
+      "sha256": "5c4591ea5daccda35c5b9778316e12f3fdec2d38ce2c4a06606c2ffa6c0ebd6f",
+      "mode": "-rw-r--r--"
+    },
+    "episodes/ba79b131409542eea8f299c146807133.jsonl": {
+      "bytes": 34074,
+      "sha256": "fb775c6f5fb6f4a26a983c24d9294df12f81731378d1143a4c2e96431830b906",
+      "mode": "-rw-r--r--"
+    },
+    "episodes/c03dc6e30d9846c6a4ebee43359f12ac.jsonl": {
+      "bytes": 33483,
+      "sha256": "6116e5438725f5abcaf47a67f160374673e772faf59994cba17c464543b22679",
+      "mode": "-rw-r--r--"
+    },
+    "episodes/d1b7c537ec694255a69b2c2b5dd8b7fa.jsonl": {
+      "bytes": 34759,
+      "sha256": "e1b7a6e01901cf21ae7749c4d23de5509c58baea7d9b45f9422ade779917b280",
+      "mode": "-rw-r--r--"
+    },
+    "episodes/d21d578faf0b456eba5bad42d43cc1f7.jsonl": {
+      "bytes": 33473,
+      "sha256": "8f42466b9a102a7bdd88635b3ad6ecac4fd0b5a723ef802a84e69396ba25321d",
+      "mode": "-rw-r--r--"
+    },
+    "episodes/ea1a20d3ad174856ad7ceac6f40b521c.jsonl": {
+      "bytes": 33993,
+      "sha256": "5fd5a80d9d1ef739b34bf38637800770e988bd344c60bceff30479420405cc90",
+      "mode": "-rw-r--r--"
+    },
+    "episodes/f4425858c08b4246bde99b8c9eac0b55.jsonl": {
+      "bytes": 33469,
+      "sha256": "61f4fa3a4374b2fea40e369c95b9daae03f9ddef013ad01bdff254f290faa015",
+      "mode": "-rw-r--r--"
+    },
+    "episodes/f7aa62c665d346399d21d5fee79f5a7e.jsonl": {
+      "bytes": 34539,
+      "sha256": "1d8f08dfa91b955b41be60b49e67d1b8077dffc1c012dd6b965a98ffa01586ff",
+      "mode": "-rw-r--r--"
+    },
+    "episodes/f92c759a1e1a480885ba94a8a231ea6a.jsonl": {
+      "bytes": 33802,
+      "sha256": "9ec07c3126a98262f4b18092001036af46a4b5197088ef9d83d628ea8a7ff22c",
+      "mode": "-rw-r--r--"
+    },
+    "learner.log": {
+      "bytes": 13639,
+      "sha256": "be9fa68d061cd9c70290f22d046da315003065e81b722efe23006b50e28350f2",
+      "mode": "-rw-r--r--"
+    },
+    "mock.log": {
+      "bytes": 94836,
+      "sha256": "ee6d31997f1e4f924a5fd20219806935cd0d58d6ba40f4fa013b6e6b50425b8b",
+      "mode": "-rw-r--r--"
+    },
+    "synthetic_demos.pkl": {
+      "bytes": 39440234,
+      "sha256": "694f0b3fd0f5ff0fc908417e78c17bfadbe356bbd5316db1fc0df7b2209e7ce9",
+      "mode": "-rw-r--r--"
+    }
+  }
+}

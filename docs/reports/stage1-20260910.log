@@ -1,0 +1,53 @@
+START syntax
+PASS syntax
+START dependencies
+PASS dependencies
+START core_imports
+2026-09-10 01:22:19.505331: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:485] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-09-10 01:22:19.520349: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:8454] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-09-10 01:22:19.524690: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1452] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+PASS core_imports
+START jax_device_and_jit
+PASS jax_device_and_jit
+START replay_and_contract
+PASS replay_and_contract
+START pretrained_weights
+PASS pretrained_weights
+START bc_forward_update_checkpoint
+The ResNet-10 weights already exist at '/root/.serl/resnet10_params.pkl'.
+Loaded 5.418792M parameters from ResNet-10 pretrained on ImageNet-1K
+replaced conv_init in pretrained_encoder
+replaced norm_init in pretrained_encoder
+replaced ResNetBlock_0 in pretrained_encoder
+replaced ResNetBlock_1 in pretrained_encoder
+replaced ResNetBlock_2 in pretrained_encoder
+replaced ResNetBlock_3 in pretrained_encoder
+WARNING:absl:The `aggregate` option is deprecated and will be ignored.
+WARNING:absl:The transformations API will eventually be replaced by an upgraded design. The current API will not be removed until this point, but it will no longer be actively worked on.
+PASS bc_forward_update_checkpoint
+START sac_forward_update_checkpoint
+The ResNet-10 weights already exist at '/root/.serl/resnet10_params.pkl'.
+Loaded 5.418792M parameters from ResNet-10 pretrained on ImageNet-1K
+replaced conv_init in pretrained_encoder
+replaced norm_init in pretrained_encoder
+replaced ResNetBlock_0 in pretrained_encoder
+replaced ResNetBlock_1 in pretrained_encoder
+replaced ResNetBlock_2 in pretrained_encoder
+replaced ResNetBlock_3 in pretrained_encoder
+WARNING:absl:The transformations API will eventually be replaced by an upgraded design. The current API will not be removed until this point, but it will no longer be actively worked on.
+PASS sac_forward_update_checkpoint
+START reward_classifier_forward_update
+The ResNet-10 weights already exist at '/root/.serl/resnet10_params.pkl'.
+Loaded 5.418792M parameters from ResNet-10 pretrained on ImageNet-1K
+replaced conv_init in encoder_wrist_1
+replaced norm_init in encoder_wrist_1
+replaced ResNetBlock_0 in encoder_wrist_1
+replaced ResNetBlock_1 in encoder_wrist_1
+replaced ResNetBlock_2 in encoder_wrist_1
+replaced ResNetBlock_3 in encoder_wrist_1
+PASS reward_classifier_forward_update
+Report: docs/reports/stage1-20260910.json
