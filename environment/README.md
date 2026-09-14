@@ -75,4 +75,21 @@ sha256sum examples/experiments/resnet10_params.pkl ~/.serl/resnet10_params.pkl
 
 已安装 MuJoCo 3.3.5 及 EGL 渲染依赖，新增版本锁定在 [requirements-sim.txt](requirements-sim.txt)，原第二阶段依赖锁定保留。运行 `python -m pip install -r environment/requirements-sim.txt` 补齐这三个包；源码包含新增模型资源。
 
-验证使用 `MUJOCO_GL=egl`、`PYOPENGL_PLATFORM=egl`，实际后端为 NVIDIA H20。详细命令见 [仿真指南](../docs/stage3-simulation-guide.md)，结果及 BC 闭环性能限制见 [第三阶段报告](../docs/stage3-results-20260910.md)。
+验证使用 `MUJOCO_GL=egl`、`PYOPENGL_PLATFORM=egl`，实际后端为 NVIDIA H20。服务器长时间 rollout 若在 EGL 像素回读处 abort，安装软件渲染后端并切换环境变量：
+
+```bash
+apt-get install -y libosmesa6
+export MUJOCO_GL=osmesa
+export PYOPENGL_PLATFORM=osmesa
+```
+
+OSMesa 只负责 MuJoCo 图像渲染，JAX 训练仍使用 GPU。详细命令见 [仿真指南](../docs/stage3-simulation-guide.md)，根因和可执行的 Z guard 方案见 [D3 根因复核报告](../docs/stage3-root-cause-and-sim-plan.md)，结果及 BC 闭环性能限制见 [第三阶段报告](../docs/stage3-results-20260910.md)。
+
+使用 D3.8 checkpoint 从正式 NubelaX 配置入口评估时，显式加载同一份 state 统计并启用 Z guard：
+
+```bash
+export NUBELAX_STATE_STATS="$PWD/docs/reports/stage3/runs/diagnosis-d38-20260911T073918Z/state-stats.json"
+export NUBELAX_Z_GUARD=1
+```
+
+两个变量只作用于非 `fake_env` 的评估环境；离线训练和示范采集不会自动修改 state 或 action 标签。

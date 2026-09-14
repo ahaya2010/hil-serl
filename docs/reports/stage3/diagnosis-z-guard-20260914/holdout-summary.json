@@ -1,0 +1,39 @@
+{
+  "checkpoint": "docs/reports/stage3/runs/diagnosis-d38-20260911T073918Z/checkpoints/step-30000",
+  "renderer": "osmesa",
+  "seeds": [
+    20000,
+    20001,
+    20002,
+    20003,
+    20004,
+    20005,
+    20006,
+    20007,
+    20008,
+    20009,
+    20010,
+    20011,
+    20012,
+    20013,
+    20014,
+    20015,
+    20016,
+    20017,
+    20018,
+    20019
+  ],
+  "raw": {
+    "successes": 17,
+    "total": 20,
+    "failed_seeds": [20000, 20011, 20019],
+    "failed_depth_m": [0.028463, -0.029672, -0.023663]
+  },
+  "z_nonpositive": {
+    "successes": 20,
+    "total": 20,
+    "failed_seeds": []
+  },
+  "command": "MUJOCO_GL=osmesa PYOPENGL_PLATFORM=osmesa /opt/conda/envs/hilserl/bin/python -B <holdout evaluation with EVAL_SEEDS=20000..20019>",
+  "note": "One independent 20-seed probe; repeat runs are still required for final stability claims."
+}
