@@ -1,0 +1,395 @@
+{
+  "schema": "luoshi-dual-hil-v1",
+  "backend": "ar5",
+  "task": "insert",
+  "task_version": "ar5-preheld-insert-v1",
+  "policy_hz": 20,
+  "max_episode_seconds": 120,
+  "gripper_mode": "fixed",
+  "calibration_status": "unreviewed",
+  "calibration_id": "replace-after-installation-review",
+  "hardware_review_reference": null,
+  "output_dir": "../../runs/luoshi_hil/insert/episodes",
+  "world_T_base": {
+    "left": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "right": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0.8
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "driver": {
+    "reviewed": false,
+    "sdk_path_env": "LUOSHI_SDK_PATH",
+    "sdk_sha256": null,
+    "local_host_env": "LUOSHI_LOCAL_HOST",
+    "action_scale": [
+      0.001,
+      0.001,
+      0.001,
+      0.01,
+      0.01,
+      0.01
+    ],
+    "servo_hz": 50,
+    "command_timeout_s": 0.2,
+    "dispatch_timeout_s": 0.1,
+    "feedback_timeout_s": 0.1,
+    "max_state_skew_s": 0.04,
+    "max_joint_speed": 0.15,
+    "max_joint_acceleration": 0.5,
+    "max_joint_step": 0.03,
+    "max_reference_translation": 0.01,
+    "max_reference_rotation": 0.1,
+    "arms": {
+      "left": {
+        "host_env": "LUOSHI_LEFT_HOST",
+        "expected_model": "AR5-5_0.7L-W4C1C5",
+        "flange_T_tcp": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "world_T_base": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "workspace_low": [
+          0.2,
+          -0.2,
+          0.1
+        ],
+        "workspace_high": [
+          0.6,
+          0.2,
+          0.5
+        ]
+      },
+      "right": {
+        "host_env": "LUOSHI_RIGHT_HOST",
+        "expected_model": "AR5-5_0.7R-W4C1C5",
+        "flange_T_tcp": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "world_T_base": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0.8
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "workspace_low": [
+          0.2,
+          -0.2,
+          0.1
+        ],
+        "workspace_high": [
+          0.6,
+          0.2,
+          0.5
+        ]
+      }
+    },
+    "startup_timeout_s": 15,
+    "shutdown_timeout_s": 5,
+    "max_lateness_s": 0.01,
+    "min_tcp_separation": 0.05
+  },
+  "grippers": {
+    "left": {
+      "model": "AG-160-95-W-S",
+      "protocol_profile": "dh-ag-modbus-v2.6",
+      "protocol_verified": false,
+      "verification_reference": null,
+      "transport": {
+        "kind": "serial_rtu",
+        "port_env": "LUOSHI_LEFT_GRIPPER_PORT",
+        "slave_id": 1,
+        "baudrate": 115200,
+        "timeout_s": 0.15
+      },
+      "force_pct": 20,
+      "open_position_raw": 1000,
+      "close_position_raw": 0
+    },
+    "right": {
+      "model": "AG-160-95-W-S",
+      "protocol_profile": "dh-ag-modbus-v2.6",
+      "protocol_verified": false,
+      "verification_reference": null,
+      "transport": {
+        "kind": "serial_rtu",
+        "port_env": "LUOSHI_RIGHT_GRIPPER_PORT",
+        "slave_id": 1,
+        "baudrate": 115200,
+        "timeout_s": 0.15
+      },
+      "force_pct": 20,
+      "open_position_raw": 1000,
+      "close_position_raw": 0
+    }
+  },
+  "cameras": {
+    "left_wrist": {
+      "driver": "realsense",
+      "serial": null,
+      "model": "RealSense D405",
+      "mount": "wrist"
+    },
+    "right_wrist": {
+      "driver": "realsense",
+      "serial": null,
+      "model": "RealSense D405",
+      "mount": "wrist"
+    },
+    "scene": {
+      "driver": "zed",
+      "serial": null,
+      "model": "ZED Mini",
+      "mount": "fixed-above-dual-arm-connector"
+    }
+  },
+  "rois": {},
+  "save_raw": false,
+  "teleop": {
+    "mouse_count": 1,
+    "initial_arm": "left",
+    "hold_button_index": 1,
+    "stop_button_index": 0,
+    "deadzone": 0.08,
+    "mode": "all",
+    "mapping": {
+      "left": {
+        "axes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "signs": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": [
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3
+        ],
+        "base_R_input": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "right": {
+        "axes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "signs": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "gain": [
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3
+        ],
+        "base_R_input": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  "timing": {
+    "state_age_ms": 50,
+    "arm_skew_ms": 30,
+    "camera_age_ms": 100,
+    "camera_skew_ms": 50,
+    "gripper_age_ms": 300
+  },
+  "training": {
+    "batch_size": 64,
+    "replay_buffer_capacity": 50000,
+    "training_starts": 100,
+    "checkpoint_period": 500,
+    "encoder_type": "resnet-pretrained"
+  }
+}

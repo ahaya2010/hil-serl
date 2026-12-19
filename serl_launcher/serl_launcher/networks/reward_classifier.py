@@ -17,12 +17,13 @@ from serl_launcher.common.encoding import EncodingWrapper
 class BinaryClassifier(nn.Module):
     encoder_def: nn.Module
     hidden_dim: int = 256
+    dropout_rate: float = .1
 
     @nn.compact
     def __call__(self, x, train=False):
         x = self.encoder_def(x, train=train)
         x = nn.Dense(self.hidden_dim)(x)
-        x = nn.Dropout(0.1)(x, deterministic=not train)
+        x = nn.Dropout(self.dropout_rate)(x, deterministic=not train)
         x = nn.LayerNorm()(x)
         x = nn.relu(x)
         x = nn.Dense(1)(x)
@@ -49,6 +50,10 @@ def create_classifier(
     sample: Dict,
     image_keys: List[str],
     n_way: int = 2,
+    proprioception=None,
+    dropout_rate=.1,
+    learning_rate=1e-4,
+    decay_steps=0,
 ):
     pretrained_encoder = resnetv1_configs["resnetv1-10-frozen"](
         pre_pooling=True,
@@ -64,21 +69,26 @@ def create_classifier(
         )
         for image_key in image_keys
     }
+    from serl_launcher.utils.proprioception import proprioception_parameters
+    proprio_mean, proprio_scale = proprioception_parameters(proprioception)
     encoder_def = EncodingWrapper(
         encoder=encoders,
-        use_proprio=False,
+        use_proprio=proprioception is not None,
         enable_stacking=True,
         image_keys=image_keys,
+        proprio_mean=proprio_mean,
+        proprio_scale=proprio_scale,
     )
     if n_way == 2:
-        classifier_def = BinaryClassifier(encoder_def=encoder_def)
+        classifier_def = BinaryClassifier(encoder_def=encoder_def, dropout_rate=dropout_rate)
     else:
         classifier_def = NWayClassifier(encoder_def=encoder_def, n_way=n_way)
     params = classifier_def.init(key, sample)["params"]
     classifier = TrainState.create(
         apply_fn=classifier_def.apply,
         params=params,
-        tx=optax.adam(learning_rate=1e-4),
+        tx=optax.adam(optax.cosine_decay_schedule(learning_rate, decay_steps, alpha=.01)
+                      if decay_steps else learning_rate),
     )
 
     file_name = "resnet10_params.pkl"
@@ -114,7 +124,7 @@ def create_classifier(
     with open(file_path, "rb") as f:
         encoder_params = pkl.load(f)
             
-    param_count = sum(x.size for x in jax.tree_leaves(encoder_params))
+    param_count = sum(x.size for x in jax.tree_util.tree_leaves(encoder_params))
     print(
         f"Loaded {param_count/1e6}M parameters from ResNet-10 pretrained on ImageNet-1K"
     )

@@ -1,0 +1,1199 @@
+{
+  "phase": "P2",
+  "status": "passed",
+  "started_utc": "2026-09-20T11:33:55.116294+00:00",
+  "git_head": "2554c1a12000243f74dd4ddbb89894bee6b0ba5e",
+  "checks": {
+    "reset_reproducibility": {
+      "state_exact": true,
+      "max_rgb_lsb_difference": 0
+    },
+    "intervention_one_shot": true,
+    "l1_expert": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "success_rate": 1.0,
+      "policy_steps": 2198,
+      "physics_substeps": 109340
+    },
+    "negative_cases": true,
+    "resource_reopen_cycles": 3
+  },
+  "episodes": [
+    {
+      "steps": 108,
+      "reward": 1.0,
+      "terminated": true,
+      "truncated": false,
+      "seed": 0,
+      "episode_id": "165c388743ba49678fee950f4e2a3a37",
+      "succeed": true,
+      "termination_reason": "success",
+      "geometry": {
+        "depth_m": 0.015568233639875063,
+        "lateral_m": 8.430835668965381e-05,
+        "tilt_rad": 0.002110384752977976,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.793667443608507e-05,
+          3.2152352721901674e-05,
+          -0.015568233639875063
+        ]
+      },
+      "success_hold_s": 0.2000000000000668,
+      "peak_force": 0.0,
+      "randomization": {
+        "tip_offset": [
+          0.00027392337464290863,
+          -0.0004604265724722594,
+          0.0
+        ],
+        "orientation_offset": [
+          -0.016023046722280686,
+          -0.016876369204858445,
+          0.0
+        ]
+      },
+      "masks": 0.0,
+      "dones": true
+    },
+    {
+      "steps": 114,
+      "reward": 1.0,
+      "terminated": true,
+      "truncated": false,
+      "seed": 1,
+      "episode_id": "dc760dc5aaff403c8acf3656c333641b",
+      "succeed": true,
+      "termination_reason": "success",
+      "geometry": {
+        "depth_m": 0.015571768924574562,
+        "lateral_m": 8.340325608692458e-05,
+        "tilt_rad": 0.0020312907054969415,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.927169429683516e-05,
+          2.5924922549744176e-05,
+          -0.015571768924574562
+        ]
+      },
+      "success_hold_s": 0.2000000000000668,
+      "peak_force": 0.0,
+      "randomization": {
+        "tip_offset": [
+          2.3643249400513537e-05,
+          0.0009009273926518706,
+          0.0
+        ],
+        "orientation_offset": [
+          -0.012421172739228284,
+          0.015660820079594306,
+          0.0
+        ]
+      },
+      "masks": 0.0,
+      "dones": true
+    },
+    {
+      "steps": 107,
+      "reward": 1.0,
+      "terminated": true,
+      "truncated": false,
+      "seed": 2,
+      "episode_id": "bc0b020da4c44fc0900d2bb8cbb87b2c",
+      "succeed": true,
+      "termination_reason": "success",
+      "geometry": {
+        "depth_m": 0.015570715260365266,
+        "lateral_m": 8.036144703525462e-05,
+        "tilt_rad": 0.0017478782162981337,
+        "shaft_clear": true,
+        "tip_fixture": [
+          8.03611681072403e-05,
+          -2.117310555865861e-07,
+          -0.015570715260365266
+        ]
+      },
+      "success_hold_s": 0.2000000000000668,
+      "peak_force": 0.0,
+      "randomization": {
+        "tip_offset": [
+          -0.0004767757315013672,
+          -0.0004030177131717534,
+          0.0
+        ],
+        "orientation_offset": [
+          0.01096854753577559,
+          -0.014244820869283241,
+          0.0
+        ]
+      },
+      "masks": 0.0,
+      "dones": true
+    },
+    {
+      "steps": 111,
+      "reward": 1.0,
+      "terminated": true,
+      "truncated": false,
+      "seed": 3,
+      "episode_id": "8527fe6e7c684ba08a7e037cf9a1535d",
+      "succeed": true,
+      "termination_reason": "success",
+      "geometry": {
+        "depth_m": 0.015568811916073896,
+        "lateral_m": 7.984821458432721e-05,
+        "tilt_rad": 0.0017572997755215228,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.984558542124218e-05,
+          6.479668539990867e-07,
+          -0.015568811916073896
+        ]
+      },
+      "success_hold_s": 0.2000000000000668,
+      "peak_force": 0.0,
+      "randomization": {
+        "tip_offset": [
+          -0.0008287016657127512,
+          -0.0005263789868078006,
+          0.0
+        ],
+        "orientation_offset": [
+          0.010516462740073448,
+          0.002867996098931083,
+          0.0
+        ]
+      },
+      "masks": 0.0,
+      "dones": true
+    },
+    {
+      "steps": 106,
+      "reward": 1.0,
+      "terminated": true,
+      "truncated": false,
+      "seed": 4,
+      "episode_id": "80376af254434b80bd10346b315030aa",
+      "succeed": true,
+      "termination_reason": "success",
+      "geometry": {
+        "depth_m": 0.015567255570537026,
+        "lateral_m": 8.067259995871661e-05,
+        "tilt_rad": 0.0016782301899375934,
+        "shaft_clear": true,
+        "tip_fixture": [
+          8.062730384156286e-05,
+          -2.703009311753477e-06,
+          -0.015567255570537026
+        ]
+      },
+      "success_hold_s": 0.2000000000000668,
+      "peak_force": 0.0,
+      "randomization": {
+        "tip_offset": [
+          0.0008861122111447353,
+          2.2655105628723114e-05,
+          0.0
+        ],
+        "orientation_offset": [
+          0.016624041412996695,
+          -0.014631582977545153,
+          0.0
+        ]
+      },
+      "masks": 0.0,
+      "dones": true
+    },
+    {
+      "steps": 111,
+      "reward": 1.0,
+      "terminated": true,
+      "truncated": false,
+      "seed": 5,
+      "episode_id": "c4d1ad4736da4c938e8fa3ac80ae6407",
+      "succeed": true,
+      "termination_reason": "success",
+      "geometry": {
+        "depth_m": 0.015566035948591777,
+        "lateral_m": 8.009027596109012e-05,
+        "tilt_rad": 0.0018904548680452585,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.917623303997915e-05,
+          1.2065505589177899e-05,
+          -0.015566035948591777
+        ]
+      },
+      "success_hold_s": 0.2000000000000668,
+      "peak_force": 0.0,
+      "randomization": {
+        "tip_offset": [
+          0.0006100058474907603,
+          0.0006158815794729876,
+          0.0
+        ],
+        "orientation_offset": [
+          0.0005349629998015019,
+          -0.00747694234137963,
+          0.0
+        ]
+      },
+      "masks": 0.0,
+      "dones": true
+    },
+    {
+      "steps": 113,
+      "reward": 1.0,
+      "terminated": true,
+      "truncated": false,
+      "seed": 6,
+      "episode_id": "a5ae54adba844f7692699ad8d1e1ff6b",
+      "succeed": true,
+      "termination_reason": "success",
+      "geometry": {
+        "depth_m": 0.015568750162833211,
+        "lateral_m": 8.123778947364067e-05,
+        "tilt_rad": 0.0019444850624543908,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.937363894003097e-05,
+          1.730329101590684e-05,
+          -0.015568750162833211
+        ]
+      },
+      "success_hold_s": 0.2000000000000668,
+      "peak_force": 0.0,
+      "randomization": {
+        "tip_offset": [
+          7.632870294388633e-05,
+          -0.00031345826037332313,
+          0.0
+        ],
+        "orientation_offset": [
+          -0.004570415528589708,
+          -0.004380889324787406,
+          0.0
+        ]
+      },
+      "masks": 0.0,
+      "dones": true
+    },
+    {
+      "steps": 109,
+      "reward": 1.0,
+      "terminated": true,
+      "truncated": false,
+      "seed": 7,
+      "episode_id": "f79476caee2444d08e83c5f03cbbfb13",
+      "succeed": true,
+      "termination_reason": "success",
+      "geometry": {
+        "depth_m": 0.01556848751927668,
+        "lateral_m": 8.018783365584134e-05,
+        "tilt_rad": 0.0017801016259818322,
+        "shaft_clear": true,
+        "tip_fixture": [
+          8.015375014015807e-05,
+          2.337734990539061e-06,
+          -0.01556848751927668
+        ]
+      },
+      "success_hold_s": 0.2000000000000668,
+      "peak_force": 0.0,
+      "randomization": {
+        "tip_offset": [
+          0.000250190933209334,
+          0.000794427601939151,
+          0.0
+        ],
+        "orientation_offset": [
+          0.009623245990823679,
+          -0.009592078590942804,
+          0.0
+        ]
+      },
+      "masks": 0.0,
+      "dones": true
+    },
+    {
+      "steps": 114,
+      "reward": 1.0,
+      "terminated": true,
+      "truncated": false,
+      "seed": 8,
+      "episode_id": "b7e1c028391e44fba7e0b01384627d35",
+      "succeed": true,
+      "termination_reason": "success",
+      "geometry": {
+        "depth_m": 0.01557213451329795,
+        "lateral_m": 8.170232485263524e-05,
+        "tilt_rad": 0.001953926432330945,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.958950198096806e-05,
+          1.8460256248140744e-05,
+          -0.01557213451329795
+        ]
+      },
+      "success_hold_s": 0.2000000000000668,
+      "peak_force": 0.0,
+      "randomization": {
+        "tip_offset": [
+          -0.0003460554467888785,
+          0.0009745536866758511,
+          0.0
+        ],
+        "orientation_offset": [
+          -0.006328185533215045,
+          0.010072257966370617,
+          0.0
+        ]
+      },
+      "masks": 0.0,
+      "dones": true
+    },
+    {
+      "steps": 112,
+      "reward": 1.0,
+      "terminated": true,
+      "truncated": false,
+      "seed": 9,
+      "episode_id": "f01e03a5cf6b4bfea3d5331db2284b67",
+      "succeed": true,
+      "termination_reason": "success",
+      "geometry": {
+        "depth_m": 0.015569498942874196,
+        "lateral_m": 8.050827089023828e-05,
+        "tilt_rad": 0.0018418528013928394,
+        "shaft_clear": true,
+        "tip_fixture": [
+          8.011554341662672e-05,
+          7.942379038712966e-06,
+          -0.015569498942874196
+        ]
+      },
+      "success_hold_s": 0.2000000000000668,
+      "peak_force": 0.0,
+      "randomization": {
+        "tip_offset": [
+          0.0007404984079401693,
+          -0.0004263655818248893,
+          0.0
+        ],
+        "orientation_offset": [
+          0.0036005496714818265,
+          0.009687767066920157,
+          0.0
+        ]
+      },
+      "masks": 0.0,
+      "dones": true
+    },
+    {
+      "steps": 108,
+      "reward": 1.0,
+      "terminated": true,
+      "truncated": false,
+      "seed": 10,
+      "episode_id": "6298a140470e4b2a94590566f623491a",
+      "succeed": true,
+      "termination_reason": "success",
+      "geometry": {
+        "depth_m": 0.015572321737159212,
+        "lateral_m": 8.050161786467414e-05,
+        "tilt_rad": 0.0017389945850187322,
+        "shaft_clear": true,
+        "tip_fixture": [
+          8.049857652381759e-05,
+          -6.997545777681703e-07,
+          -0.015572321737159212
+        ]
+      },
+      "success_hold_s": 0.2000000000000668,
+      "peak_force": 0.0,
+      "randomization": {
+        "tip_offset": [
+          0.0009120034192579506,
+          -0.0005846363798417062,
+          0.0
+        ],
+        "orientation_offset": [
+          0.011464889318751201,
+          -0.012242363395645939,
+          0.0
+        ]
+      },
+      "masks": 0.0,
+      "dones": true
+    },
+    {
+      "steps": 107,
+      "reward": 1.0,
+      "terminated": true,
+      "truncated": false,
+      "seed": 11,
+      "episode_id": "9d4ed73921e44ee29b971403e9fbd76c",
+      "succeed": true,
+      "termination_reason": "success",
+      "geometry": {
+        "depth_m": 0.015570170445538111,
+        "lateral_m": 8.029112120107742e-05,
+        "tilt_rad": 0.0018423248798959252,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.987926868228306e-05,
+          8.121981193633591e-06,
+          -0.015570170445538111
+        ]
+      },
+      "success_hold_s": 0.2000000000000668,
+      "peak_force": 0.0,
+      "randomization": {
+        "tip_offset": [
+          -0.0007428595944616008,
+          -1.4442751197700325e-06,
+          0.0
+        ],
+        "orientation_offset": [
+          0.00354296105178855,
+          -0.016451857209497996,
+          0.0
+        ]
+      },
+      "masks": 0.0,
+      "dones": true
+    },
+    {
+      "steps": 110,
+      "reward": 1.0,
+      "terminated": true,
+      "truncated": false,
+      "seed": 12,
+      "episode_id": "c7c164aa7d7449b9a780a458cdb90862",
+      "succeed": true,
+      "termination_reason": "success",
+      "geometry": {
+        "depth_m": 0.015570597143206542,
+        "lateral_m": 8.274330784733129e-05,
+        "tilt_rad": 0.0020280559342157355,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.860923496814443e-05,
+          2.582717892533552e-05,
+          -0.015570597143206542
+        ]
+      },
+      "success_hold_s": 0.2000000000000668,
+      "peak_force": 0.0,
+      "randomization": {
+        "tip_offset": [
+          -0.0004983510837831078,
+          0.0008935058857188491,
+          0.0
+        ],
+        "orientation_offset": [
+          -0.010844764417222087,
+          -0.011194841655262414,
+          0.0
+        ]
+      },
+      "masks": 0.0,
+      "dones": true
+    },
+    {
+      "steps": 109,
+      "reward": 1.0,
+      "terminated": true,
+      "truncated": false,
+      "seed": 13,
+      "episode_id": "e92819677df34272aeaf5795e1c8390b",
+      "succeed": true,
+      "termination_reason": "success",
+      "geometry": {
+        "depth_m": 0.015568534946338038,
+        "lateral_m": 7.991133335581255e-05,
+        "tilt_rad": 0.0017590271111621537,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.990757905529822e-05,
+          7.746019784791118e-07,
+          -0.015568534946338038
+        ]
+      },
+      "success_hold_s": 0.2000000000000668,
+      "peak_force": 0.0,
+      "randomization": {
+        "tip_offset": [
+          0.0007295951740331731,
+          0.0007106050298641179,
+          0.0
+        ],
+        "orientation_offset": [
+          0.010856764719060198,
+          -0.008327092871790131,
+          0.0
+        ]
+      },
+      "masks": 0.0,
+      "dones": true
+    },
+    {
+      "steps": 111,
+      "reward": 1.0,
+      "terminated": true,
+      "truncated": false,
+      "seed": 14,
+      "episode_id": "4c10bd0ec7a6493ca70cde87eb83c2b0",
+      "succeed": true,
+      "termination_reason": "success",
+      "geometry": {
+        "depth_m": 0.015566692527355402,
+        "lateral_m": 7.992798605858877e-05,
+        "tilt_rad": 0.0018014590860618478,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.982452905534524e-05,
+          4.0654048352290495e-06,
+          -0.015566692527355402
+        ]
+      },
+      "success_hold_s": 0.2000000000000668,
+      "peak_force": 0.0,
+      "randomization": {
+        "tip_offset": [
+          0.000661966637778223,
+          -0.0002781066663314868,
+          0.0
+        ],
+        "orientation_offset": [
+          0.007076936811227553,
+          0.012570517050749564,
+          0.0
+        ]
+      },
+      "masks": 0.0,
+      "dones": true
+    },
+    {
+      "steps": 108,
+      "reward": 1.0,
+      "terminated": true,
+      "truncated": false,
+      "seed": 15,
+      "episode_id": "f41f01a577b9430bb70153c90fa2fe10",
+      "succeed": true,
+      "termination_reason": "success",
+      "geometry": {
+        "depth_m": 0.015566209683477168,
+        "lateral_m": 8.136448378661654e-05,
+        "tilt_rad": 0.00196142819028563,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.918116795547696e-05,
+          1.8722229115923507e-05,
+          -0.015566209683477168
+        ]
+      },
+      "success_hold_s": 0.2000000000000668,
+      "peak_force": 0.0,
+      "randomization": {
+        "tip_offset": [
+          0.00038548673593030475,
+          0.000631634222672115,
+          0.0
+        ],
+        "orientation_offset": [
+          -0.00543122874073532,
+          -0.015888144927172314,
+          0.0
+        ]
+      },
+      "masks": 0.0,
+      "dones": true
+    },
+    {
+      "steps": 112,
+      "reward": 1.0,
+      "terminated": true,
+      "truncated": false,
+      "seed": 16,
+      "episode_id": "fe39416651f74c5592cc07190ad7e4f6",
+      "succeed": true,
+      "termination_reason": "success",
+      "geometry": {
+        "depth_m": 0.015564863421920733,
+        "lateral_m": 8.413204840245292e-05,
+        "tilt_rad": 0.0020842927356989043,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.823698301299121e-05,
+          3.093826202968751e-05,
+          -0.015564863421920733
+        ]
+      },
+      "success_hold_s": 0.2000000000000668,
+      "peak_force": 0.0,
+      "randomization": {
+        "tip_offset": [
+          0.00013383367775873008,
+          -0.00013851170901962883,
+          0.0
+        ],
+        "orientation_offset": [
+          -0.01416949653144314,
+          -0.005303024092003726,
+          0.0
+        ]
+      },
+      "masks": 0.0,
+      "dones": true
+    },
+    {
+      "steps": 111,
+      "reward": 1.0,
+      "terminated": true,
+      "truncated": false,
+      "seed": 17,
+      "episode_id": "dbaf4e0371f4432ca751b0bbce28e2e6",
+      "succeed": true,
+      "termination_reason": "success",
+      "geometry": {
+        "depth_m": 0.015566141378494082,
+        "lateral_m": 7.99657764111329e-05,
+        "tilt_rad": 0.0018637094410382676,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.939384777974379e-05,
+          9.546849310750194e-06,
+          -0.015566141378494082
+        ]
+      },
+      "success_hold_s": 0.2000000000000668,
+      "peak_force": 0.0,
+      "randomization": {
+        "tip_offset": [
+          0.0006901495855958031,
+          -0.000678053817661786,
+          0.0
+        ],
+        "orientation_offset": [
+          0.0020156649532102923,
+          -0.004604878734762915,
+          0.0
+        ]
+      },
+      "masks": 0.0,
+      "dones": true
+    },
+    {
+      "steps": 109,
+      "reward": 1.0,
+      "terminated": true,
+      "truncated": false,
+      "seed": 18,
+      "episode_id": "2f8e965bb6d24e99a1b112e400d2ba1a",
+      "succeed": true,
+      "termination_reason": "success",
+      "geometry": {
+        "depth_m": 0.015572137941353086,
+        "lateral_m": 8.204202263160546e-05,
+        "tilt_rad": 0.0019926158005282497,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.896287132029355e-05,
+          2.22656333918356e-05,
+          -0.015572137941353086
+        ]
+      },
+      "success_hold_s": 0.2000000000000668,
+      "peak_force": 0.0,
+      "randomization": {
+        "tip_offset": [
+          -0.00020138846156485442,
+          0.0004348293585764323,
+          0.0
+        ],
+        "orientation_offset": [
+          -0.007650709138670574,
+          -0.014565648134924404,
+          0.0
+        ]
+      },
+      "masks": 0.0,
+      "dones": true
+    },
+    {
+      "steps": 108,
+      "reward": 1.0,
+      "terminated": true,
+      "truncated": false,
+      "seed": 19,
+      "episode_id": "c7a4dd40356b4681bebde6cf8d11de73",
+      "succeed": true,
+      "termination_reason": "success",
+      "geometry": {
+        "depth_m": 0.015566374471772015,
+        "lateral_m": 8.181530404159866e-05,
+        "tilt_rad": 0.001994574546998453,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.884705621254148e-05,
+          2.1837712838929677e-05,
+          -0.015566374471772015
+        ]
+      },
+      "success_hold_s": 0.2000000000000668,
+      "peak_force": 0.0,
+      "randomization": {
+        "tip_offset": [
+          -0.0001592424085414783,
+          0.0008517386896334073,
+          0.0
+        ],
+        "orientation_offset": [
+          -0.0078934264974992,
+          -0.015357200813613834,
+          0.0
+        ]
+      },
+      "masks": 0.0,
+      "dones": true
+    }
+  ],
+  "negative_cases": [
+    {
+      "steps": 200,
+      "reward": 0.0,
+      "terminated": false,
+      "truncated": true,
+      "seed": 100,
+      "episode_id": "857e72bbdccb465d86445985bef87c96",
+      "succeed": false,
+      "termination_reason": "time_limit",
+      "geometry": {
+        "depth_m": -0.01999999971278833,
+        "lateral_m": 3.36523050097901e-10,
+        "tilt_rad": 4.712160915387242e-08,
+        "shaft_clear": true,
+        "tip_fixture": [
+          -3.3646126032409585e-10,
+          -6.448530709812449e-12,
+          0.01999999971278833
+        ]
+      },
+      "success_hold_s": 0.0,
+      "peak_force": 0.0,
+      "randomization": {
+        "tip_offset": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_offset": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "masks": 1.0,
+      "dones": true,
+      "case": "above",
+      "fault_injected": false
+    },
+    {
+      "steps": 200,
+      "reward": 0.0,
+      "terminated": false,
+      "truncated": true,
+      "seed": 100,
+      "episode_id": "194982f2b8564ec0ba1b89bf2dff355d",
+      "succeed": false,
+      "termination_reason": "time_limit",
+      "geometry": {
+        "depth_m": 0.009983397174532668,
+        "lateral_m": 7.00933556550892e-05,
+        "tilt_rad": 0.001324071406724477,
+        "shaft_clear": true,
+        "tip_fixture": [
+          6.788134607092659e-05,
+          1.747001323954631e-05,
+          -0.009983397174532668
+        ]
+      },
+      "success_hold_s": 0.0,
+      "peak_force": 0.0,
+      "randomization": {
+        "tip_offset": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_offset": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "masks": 1.0,
+      "dones": true,
+      "case": "shallow",
+      "fault_injected": false
+    },
+    {
+      "steps": 200,
+      "reward": 0.0,
+      "terminated": false,
+      "truncated": true,
+      "seed": 100,
+      "episode_id": "929444f6f5c34168abd28c76e2a9ce33",
+      "succeed": false,
+      "termination_reason": "time_limit",
+      "geometry": {
+        "depth_m": -2.2927033575190214e-06,
+        "lateral_m": 0.014043096516541077,
+        "tilt_rad": 0.0005728453189239334,
+        "shaft_clear": true,
+        "tip_fixture": [
+          0.014043095176724295,
+          6.13435823489934e-06,
+          2.2927033575190214e-06
+        ]
+      },
+      "success_hold_s": 0.0,
+      "peak_force": 7.2783089544220525,
+      "randomization": {
+        "tip_offset": [
+          0.014,
+          0.0,
+          0.0
+        ],
+        "orientation_offset": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "masks": 1.0,
+      "dones": true,
+      "case": "outside",
+      "fault_injected": false
+    },
+    {
+      "steps": 107,
+      "reward": 0.0,
+      "terminated": true,
+      "truncated": false,
+      "seed": 100,
+      "episode_id": "1a7331db6ce7442f8b352a43af28b4ad",
+      "succeed": false,
+      "termination_reason": "invalid_geometry",
+      "geometry": {
+        "depth_m": 0.00010091173587783303,
+        "lateral_m": 0.014026184064937835,
+        "tilt_rad": 0.0016781216972739908,
+        "shaft_clear": false,
+        "tip_fixture": [
+          0.014026183313229003,
+          4.592081476794556e-06,
+          -0.00010091173587783303
+        ]
+      },
+      "success_hold_s": 0.0,
+      "peak_force": 0.0,
+      "randomization": {
+        "tip_offset": [
+          0.014,
+          0.0,
+          0.0
+        ],
+        "orientation_offset": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "masks": 0.0,
+      "dones": true,
+      "case": "through_wall",
+      "fault_injected": true
+    },
+    {
+      "steps": 17,
+      "reward": 0.0,
+      "terminated": true,
+      "truncated": false,
+      "seed": 100,
+      "episode_id": "55deb81e024744cda9c47c0ca4fbb083",
+      "succeed": false,
+      "termination_reason": "force_limit",
+      "geometry": {
+        "depth_m": 1.2697757586083158e-05,
+        "lateral_m": 0.013993461490394099,
+        "tilt_rad": 0.0018670503211388307,
+        "shaft_clear": false,
+        "tip_fixture": [
+          0.01399346148670579,
+          3.2128554128482305e-07,
+          -1.2697757586083158e-05
+        ]
+      },
+      "success_hold_s": 0.0,
+      "peak_force": 54.12244126000056,
+      "randomization": {
+        "tip_offset": [
+          0.014,
+          0.0,
+          0.0
+        ],
+        "orientation_offset": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "masks": 0.0,
+      "dones": true,
+      "case": "over_force",
+      "fault_injected": false
+    },
+    {
+      "steps": 131,
+      "reward": 0.0,
+      "terminated": true,
+      "truncated": false,
+      "seed": 100,
+      "episode_id": "ed9738068de540c2817899ddf604391d",
+      "succeed": false,
+      "termination_reason": "stagnation",
+      "geometry": {
+        "depth_m": -4.164711341955035e-06,
+        "lateral_m": 0.014039407061347495,
+        "tilt_rad": 0.0012200643650482998,
+        "shaft_clear": true,
+        "tip_fixture": [
+          0.014039405960550026,
+          5.559594078615378e-06,
+          4.164711341955035e-06
+        ]
+      },
+      "success_hold_s": 0.0,
+      "peak_force": 7.2783089544220525,
+      "randomization": {
+        "tip_offset": [
+          0.014,
+          0.0,
+          0.0
+        ],
+        "orientation_offset": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "masks": 0.0,
+      "dones": true,
+      "case": "stagnation",
+      "fault_injected": false
+    }
+  ],
+  "expert": "Privileged geometric controller; not a learned policy or demonstration dataset",
+  "config": {
+    "version": "fr3-cylinder-l1-v1",
+    "scope": "P2 frozen simulation debug task; hardware remains unconfirmed",
+    "timestep": 0.001,
+    "substeps": 50,
+    "hole_center": [
+      0.5,
+      0.0,
+      0.2
+    ],
+    "hole_radius": 0.0055,
+    "hole_depth": 0.03,
+    "wall_segments": 24,
+    "peg_radius": 0.005,
+    "peg_length": 0.02,
+    "fixture_mass": 0.2,
+    "peg_mass": 0.012,
+    "gripper_width": 0.01,
+    "initial_tip_clearance": 0.02,
+    "action_scale": [
+      0.002,
+      0.002,
+      0.002,
+      0.02,
+      0.02,
+      0.02
+    ],
+    "workspace_low": [
+      -0.1,
+      -0.1,
+      0.001
+    ],
+    "workspace_high": [
+      0.1,
+      0.1,
+      0.2
+    ],
+    "stiffness": [
+      2000,
+      2000,
+      2000,
+      100,
+      100,
+      100
+    ],
+    "damping": [
+      90,
+      90,
+      90,
+      15,
+      15,
+      15
+    ],
+    "nullspace_stiffness": 5,
+    "nullspace_damping": 2,
+    "reference_translation_limit": 0.005,
+    "reference_rotation_limit": 0.05,
+    "torque_limits": [
+      87,
+      87,
+      87,
+      87,
+      12,
+      12,
+      12
+    ],
+    "torque_rate_limits": [
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000
+    ],
+    "force_limit": 10.0,
+    "joint_frictionloss": 0.05,
+    "friction": [
+      0.4,
+      0.005,
+      0.0001
+    ],
+    "camera_keys": {
+      "wrist_1": "tool-mounted close view",
+      "wrist_2": "fixed oblique global view"
+    },
+    "workspace_frame": "fixture; pose specified by hole_center and fixture_quaternion_xyzw",
+    "contact_solref": [
+      0.01,
+      1
+    ],
+    "contact_solimp": [
+      0.9,
+      0.95,
+      0.001
+    ],
+    "schema": "fr3-preheld-v1",
+    "calibration_id": "sim-fr3-camera-v1",
+    "fixture_quaternion_xyzw": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "max_episode_steps": 200,
+    "cameras": {
+      "wrist_1": {
+        "parent": "tool",
+        "position": [
+          0.045,
+          -0.065,
+          0.01
+        ],
+        "target": [
+          0,
+          0,
+          0.075
+        ],
+        "fovy_deg": 55,
+        "resolution": [
+          128,
+          128
+        ],
+        "crop": null,
+        "color": "RGB",
+        "fps": 20
+      },
+      "wrist_2": {
+        "parent": "world",
+        "position": [
+          1.0,
+          -0.85,
+          0.8
+        ],
+        "target": [
+          0.3,
+          0,
+          0.3
+        ],
+        "fovy_deg": 48,
+        "resolution": [
+          128,
+          128
+        ],
+        "crop": null,
+        "color": "RGB",
+        "fps": 20
+      }
+    },
+    "task": {
+      "success_depth_m": 0.015,
+      "success_lateral_m": 0.0002,
+      "success_tilt_rad": 0.017453292519943295,
+      "hold_s": 0.2,
+      "stall_force_N": 2.0,
+      "stall_window_s": 1.0,
+      "stall_progress_m": 0.0002,
+      "penetration_tolerance_m": 0.0001,
+      "reset_xy_m": 0.001,
+      "reset_tilt_rad": 0.017453292519943295,
+      "difficulty": "L1"
+    }
+  },
+  "mujoco_version": "3.3.7",
+  "config_sha256": "fa1197d7577b23dbd84c0877ea60227246083ebd1b75fb35eb5cacc7828681ea",
+  "seconds": 73.26432922499953,
+  "finished_utc": "2026-09-20T11:35:08.381947+00:00",
+  "artifact_sha256": {
+    "rollouts.npz": "10fef4f1b61e4ec472a04efdb07da89441ed619be63bdec705ea58d79fa125de",
+    "scene.xml": "8d5a268f684c7ba2972a1707cd52cac7d46842870f1770a730127cf96eb6a9b3",
+    "l1-seed0.mp4": "39f1efa1b409da9218565d92176e8b9f24a49f03cc9a9c89a39ef467f547c081",
+    "camera_calibration.json": "e135820e94e1d3429dad678438decfe9388f696370607391f8417e822c55ed90",
+    "wrist_1-end.png": "974371b5be41828f8e0be2d25be3bfdbf3ea707c4b40b553d8cc0b506e9577a4",
+    "config.json": "fa1197d7577b23dbd84c0877ea60227246083ebd1b75fb35eb5cacc7828681ea",
+    "wrist_1-reset.png": "0ba7d7103cb56766c5c4e0729f39317161c6b43165dce8736a9865f9b159701a",
+    "wrist_2-end.png": "7964718ae50a7c1957237563d9aa9a62ed94f9168134ab9cdd8624337e139e9a",
+    "wrist_2-reset.png": "3a2a2d64fc1c4a3dc350b0beed40eff687fea37a7238b98a22616bd34e80ca96"
+  }
+}

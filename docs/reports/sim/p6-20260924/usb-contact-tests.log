@@ -1,0 +1,7 @@
+test_cylinder_default_is_preserved (test_usb_scene.USBSceneTests) ... ok
+test_offset_plug_is_physically_blocked (test_usb_scene.USBSceneTests) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 2.684s
+
+OK

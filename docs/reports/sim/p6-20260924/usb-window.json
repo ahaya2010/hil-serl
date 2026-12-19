@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "controller": "scripted geometric waypoints, no learned policy",
+  "task": "simplified USB-A mechanical insertion and withdrawal",
+  "cycles": [
+    {
+      "cycle": 1,
+      "inserted": true,
+      "withdrawn": true,
+      "insertion_depth_m": 0.008987143973365697,
+      "withdrawal_clearance_m": 0.03497871370394828
+    }
+  ],
+  "peak_force_N": 0.0,
+  "frames": 641,
+  "resources_closed": true
+}

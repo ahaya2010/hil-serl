@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SSD 空间释放进度</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f6f8,#171b21);--panel:light-dark(#fff,#242a33);--text:light-dark(#172332,#eef3fa);--muted:light-dark(#5a6675,#b5c0ce);--track:light-dark(#e3eaf2,#384455);--accent:light-dark(#176bc2,#69b2ff);--line:light-dark(#dce3eb,#414b59)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,sans-serif}main{max-width:860px;margin:40px auto;padding:0 22px}h1{font-size:28px;margin:0 0 8px}p{margin:8px 0;color:var(--muted)}section{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px;margin:20px 0}.heading{display:flex;justify-content:space-between;align-items:center;gap:15px}.percent{font-size:36px;font-weight:700;font-variant-numeric:tabular-nums}progress{appearance:none;width:100%;height:20px;border:0;border-radius:20px;overflow:hidden;background:var(--track)}progress::-webkit-progress-bar{background:var(--track)}progress::-webkit-progress-value{background:var(--accent);transition:width .3s}progress::-moz-progress-bar{background:var(--accent)}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:24px}.value{font-size:24px;font-weight:650;font-variant-numeric:tabular-nums}.label{color:var(--muted);font-size:14px}.mono{overflow-wrap:anywhere;font-family:ui-monospace,monospace}#warning{color:light-dark(#a93613,#ffab88)}footer{color:var(--muted);font-size:14px}@media(max-width:600px){main{margin-top:20px}.metrics{grid-template-columns:1fr 1fr}.percent{font-size:28px}section{padding:18px}}@media(prefers-reduced-motion:reduce){progress::-webkit-progress-value{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<h1>SSD 空间释放进度</h1>
+<p>逐文件复核备份 → 释放对应 SSD 副本 → 保留原路径链接</p>
+<section>
+<div class="heading"><strong id="phase" aria-live="polite">正在读取实际进度…</strong><span id="percent" class="percent">—</span></div>
+<progress id="bar" max="100" value="0" aria-label="已复核数据量进度"></progress>
+<p id="bytes">等待数据</p>
+<div class="metrics">
+<div><div class="value" id="runs">—</div><div class="label">已释放回合 / 总回合</div></div>
+<div><div class="value" id="released">—</div><div class="label">累计释放 SSD</div></div>
+<div><div class="value" id="free">—</div><div class="label">SSD 当前可用</div></div>
+</div>
+</section>
+<section>
+<div class="label">当前回合</div><div class="mono" id="current">—</div>
+<p id="partial">—</p>
+<div class="label">最近完成</div><div class="mono" id="last">—</div>
+<p id="warning" role="status"></p>
+</section>
+<footer>每 2 秒读取真实进度；当前回合校验完成后才释放其 SSD 空间。<br>replay、checkpoint 和未备份新数据不动。关闭此页面不会停止任务。<br><span id="updated">—</span></footer>
+</main>
+<script>
+const el=id=>document.getElementById(id);
+async function refresh(){
+ try{
+  const response=await fetch('/status',{cache:'no-store'});
+  if(!response.ok)throw new Error('读取失败');
+  const s=await response.json();
+  el('phase').textContent=s.phase;
+  el('percent').textContent=s.percent.toFixed(1)+'%';
+  el('bar').value=s.percent;
+  el('bytes').textContent=`已复核 ${s.verified_gib.toFixed(2)} / ${s.total_gib.toFixed(2)} GiB（按数据量计算）`;
+  el('runs').textContent=`${s.completed} / ${s.total}`;
+  el('released').textContent=s.released_gib.toFixed(2)+' GiB';
+  el('free').textContent=s.ssd_free_gib.toFixed(2)+' GiB';
+  el('current').textContent=s.current||'所有回合已处理';
+  el('partial').textContent=s.current?`当前回合已核对 ${s.partial_files.toLocaleString()} 个文件，${s.partial_gib.toFixed(2)} GiB`:'等待或查看最终验收结果';
+  el('last').textContent=s.last_run||'尚无';
+  el('warning').textContent=s.error||(!s.done?'处理期间请暂不采集；达到 100% 后还需最终验收。':'最终验收通过，任务已完成。');
+  el('updated').textContent='数据读取时间：'+new Date(s.updated_at).toLocaleString('zh-CN',{timeZone:'Asia/Singapore'});
+ }catch(error){el('warning').textContent='无法更新进度；页面上的数值可能已过时，请检查进度服务。';}
+ finally{setTimeout(refresh,2000);}
+}
+refresh();
+</script>
+</body>
+</html>

@@ -48,7 +48,6 @@ def main():
                    NUBELAX_MOCK_INTERVENTION_EVERY="10")
     run_env.pop("DISPLAY", None)
     run_env.pop("PYNPUT_BACKEND", None)
-    run_env.pop("JAX_PLATFORMS", None)
     children, logs = [], []
     http = requests.Session()
     http.trust_env = False
@@ -130,13 +129,27 @@ def main():
         assert learner_summary["updates"] == 10
         assert learner_summary["last_update_ids"]["actor_env"] == args.steps - 1
         assert learner_summary["last_update_ids"]["actor_env_intvn"] == args.steps // 10 - 1
+        from serl_launcher.utils.tensorflow_utils import configure_tensorflow_cpu
+        configure_tensorflow_cpu()
         from flax.training import checkpoints
         import jax
-        restored = checkpoints.restore_checkpoint(str(checkpoint), target=None)
+        from serl_launcher.utils.launcher import make_sac_pixel_agent
+        sys.path.insert(0, str(ROOT / "examples"))
+        from experiments.nubelax_mock.config import TrainConfig
+        config = TrainConfig()
+        template = make_sac_pixel_agent(
+            seed=42, sample_obs=env.observation_space.sample(),
+            sample_action=env.action_space.sample(), image_keys=config.image_keys,
+            encoder_type=config.encoder_type, discount=config.discount,
+        )
+        # Orbax needs an explicit target for PositionalSharding checkpoints.
+        restored = checkpoints.restore_checkpoint(str(checkpoint), target=template.state)
         assert restored is not None, "Saved checkpoint cannot be restored"
-        assert int(restored["step"]) == 20, "Expected two optimizer updates per learner round"
+        assert int(restored.step) == 20, "Expected two optimizer updates per learner round"
         assert all(np.isfinite(np.asarray(leaf)).all()
-                   for leaf in jax.tree_util.tree_leaves(restored["params"]))
+                   for leaf in jax.tree_util.tree_leaves(restored.params))
+        assert all(np.isfinite(np.asarray(leaf)).all()
+                   for leaf in jax.tree_util.tree_leaves(restored.opt_states))
         saved_transitions = 0
         time_limits = 0
         for path in (checkpoint / "buffer").glob("*.pkl"):
@@ -165,6 +178,15 @@ def main():
             assert any(all(np.array_equal(batch[part][key][index], t[part][key])
                            for part in ("observations", "next_observations")
                            for key in ("wrist_1", "wrist_2")) for t in candidates), "Correction frame mismatch"
+        resumed, resume_info = template.replace(state=restored).update(
+            replay.sample(2, pack_obs_and_next_obs=False))
+        jax.block_until_ready(resumed)
+        assert int(resumed.state.step) == int(restored.step) + 1
+        assert all(np.isfinite(np.asarray(leaf)).all()
+                   for leaf in jax.tree_util.tree_leaves(resume_info))
+        assert any(not np.array_equal(np.asarray(a), np.asarray(b))
+                   for a, b in zip(jax.tree_util.tree_leaves(restored.params),
+                                   jax.tree_util.tree_leaves(resumed.state.params)))
         audit_steps = 0
         for path in (artifacts / "episodes").glob("*.jsonl"):
             audit_steps += sum(json.loads(row)["event"] == "step" for row in path.read_text().splitlines())
@@ -172,7 +194,8 @@ def main():
         report.update(status="passed", actor=actor_summary, learner=learner_summary,
                       saved_transitions=saved_transitions, time_limit_boundaries=time_limits,
                       correction_transitions=len(corrections), correction_frame_samples=200,
-                      restored_optimizer_step=int(restored["step"]),
+                      restored_optimizer_step=int(restored.step),
+                      resumed_optimizer_step=int(resumed.state.step),
                       audit_steps=audit_steps)
         print("PASS actor/learner, policy sync, intervention routing, boundaries and audit logs", flush=True)
     except Exception as exc:

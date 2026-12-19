@@ -1,0 +1,50 @@
+{
+  "synthetic": true,
+  "hardware_opened": false,
+  "scope": "dual-arm software plumbing, not physical success",
+  "collection_export_passed": true,
+  "collection_episodes": 4,
+  "training_requested": true,
+  "bc_updates": 2,
+  "sac_updates": 3,
+  "online_transitions": 24,
+  "correction_transitions": 9,
+  "actor_learner_passed": true,
+  "applied_policy_updates": 1,
+  "buffer_audit": {
+    "status": "passed",
+    "commits": 3,
+    "last_step": 23,
+    "online_transitions": 24,
+    "correction_transitions": 9,
+    "ignored_uncommitted_files": []
+  },
+  "checkpoint_evaluation_passed": true,
+  "resume_passed": true,
+  "resumed_online_transitions": 32,
+  "resumed_correction_transitions": 12,
+  "resumed_transport_cursors": {
+    "actor_env": 31,
+    "actor_env_intvn": 11
+  },
+  "resumed_buffer_audit": {
+    "status": "passed",
+    "commits": 4,
+    "last_step": 31,
+    "online_transitions": 32,
+    "correction_transitions": 12,
+    "ignored_uncommitted_files": []
+  },
+  "raw_journal_audit": {
+    "status": "passed",
+    "episodes": 3,
+    "transitions": 24,
+    "compared": "provenance, executed actions, observations, next observations, rewards, masks, dones"
+  },
+  "resumed_raw_journal_audit": {
+    "status": "passed",
+    "episodes": 4,
+    "transitions": 32,
+    "compared": "provenance, executed actions, observations, next observations, rewards, masks, dones"
+  }
+}

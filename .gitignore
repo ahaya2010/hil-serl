@@ -1,0 +1,20 @@
+runs/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.env
+configs/local/
+/checkpoints/
+/classifier_data/
+/demo_data/
+/videos/
+/wandb/
+# Pinned FR3 mesh cache; scripts/fetch_sim_assets.py verifies source.json.
+/serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/
+/serl_robot_infra/luoshi_sim/assets/cache/
+
+# Workstation settings and generated simulation/document build products.
+/.vscode/
+*.mjb

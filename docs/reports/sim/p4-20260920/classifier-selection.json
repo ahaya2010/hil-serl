@@ -1,0 +1,8 @@
+{
+  "checkpoint": "/home/operator/Workspace/vla/hil-serl/runs/p4/classifier-final-001/checkpoints/step_00000900",
+  "state_sha256": "2c65802c213573335f4967901da50828f965e96cb4ea5a4a37d4d1e3d21592a3",
+  "threshold": 0.9501644968986511,
+  "threshold_rule": "no threshold meets validation gates; maximum validation F1 diagnostic only",
+  "checkpoint_selection": "minimum validation balanced BCE",
+  "validation_gate": false
+}

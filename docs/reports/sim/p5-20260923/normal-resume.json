@@ -1,0 +1,77 @@
+{
+  "status": "passed",
+  "config": {
+    "run_dir": "/home/operator/Workspace/vla/hil-serl/runs/p5/normal-resume-001",
+    "demo_path": "/home/operator/Workspace/vla/hil-serl/runs/p3/data-001/bc_train.pkl",
+    "demo_sha256": "90eead93ab9b08293a6bad3f64dec2a90f258a842f7c7798953d34c25209fce7",
+    "schema": "fr3-preheld-v1",
+    "task_config_sha256": "fa1197d7577b23dbd84c0877ea60227246083ebd1b75fb35eb5cacc7828681ea",
+    "reward_mode": "oracle",
+    "intervention": "scripted",
+    "seed": 0,
+    "reset_seed_base": 1901000000,
+    "actor_steps": 10200,
+    "learner_iterations": 1020,
+    "start_actor_steps": 10000,
+    "start_updates": 1000,
+    "training_starts": 1000,
+    "buffer_period": 100,
+    "batch_size": 16,
+    "capacity": 20000,
+    "cta_ratio": 2,
+    "publish_period": 50,
+    "trainer_port": 50473,
+    "broadcast_port": 57907,
+    "timeout": 300,
+    "actor_period_s": 0.0,
+    "min_wall_seconds": 0.0,
+    "resume_commit": "/home/operator/Workspace/vla/hil-serl/runs/p5/normal-resume-001/parent_commit.json"
+  },
+  "parent_run": "/home/operator/Workspace/vla/hil-serl/runs/p5/acceptance-001",
+  "actor": {
+    "status": "passed",
+    "steps": 200,
+    "total_steps": 10200,
+    "corrections": 4961,
+    "received_networks": 3,
+    "last_version": 1010,
+    "seconds": 41.19043957203394,
+    "active_compute_seconds": 7.181961738213431,
+    "motion_wall_seconds": 39.993549946986604,
+    "completed_or_checkpoint_episodes": 3,
+    "restore": {
+      "complete_state_sha256": "da87ff558c0dad4880e2b9ee51b302ca1f410bbe7649cf5c39135493e8129f4b",
+      "state_step": 2000,
+      "checkpoint": "/home/operator/Workspace/vla/hil-serl/runs/p5/acceptance-001/checkpoints/step_00002000",
+      "optimizer_restored": true
+    }
+  },
+  "learner": {
+    "status": "passed",
+    "updates": 20,
+    "total_updates": 1020,
+    "state_step": 2040,
+    "online_slots": 10339,
+    "demo_slots": 14609,
+    "acknowledged_transitions": 10200,
+    "acknowledged_corrections": 4961,
+    "seconds": 55.83938008104451,
+    "active_compute_seconds": 24.178995591995772,
+    "update_coverage_seconds": 8.562659978866577,
+    "first_update_parameter_delta": 0.0012330047320574522,
+    "final_parameter_delta": 0.012818751856684685,
+    "restored_full_state": {
+      "complete_state_sha256": "da87ff558c0dad4880e2b9ee51b302ca1f410bbe7649cf5c39135493e8129f4b",
+      "state_step": 2000,
+      "checkpoint": "/home/operator/Workspace/vla/hil-serl/runs/p5/acceptance-001/checkpoints/step_00002000",
+      "optimizer_restored": true
+    },
+    "checkpoint_roundtrip_equal": true
+  },
+  "seconds": 71.0745881870389,
+  "exit_codes": {
+    "learner": 0,
+    "actor": 0
+  },
+  "commit_sha256": "e3c6d1055ff3db72716965b2071857c5c12afc1b4577638f15a9521745f9fa2b"
+}

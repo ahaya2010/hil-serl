@@ -1,0 +1,12 @@
+test_bootstrap_groups_whole_episodes (test_offline_training.OfflineTests) ... ok
+test_classifier_label_belongs_to_current_observation (test_offline_training.OfflineTests) ... ok
+test_complete_snapshot_rejects_corruption_and_overwrite (test_offline_training.OfflineTests) ... ok
+test_data_overlap_rejected (test_offline_training.OfflineTests) ... ok
+test_empty_predictions_are_not_perfect_precision (test_offline_training.OfflineTests) ... ok
+test_threshold_uses_tied_scores_as_one_group (test_offline_training.OfflineTests) ... ok
+test_zero_actions_are_preserved_and_invalid_markers_are_excluded (test_offline_training.OfflineTests) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.980s
+
+OK

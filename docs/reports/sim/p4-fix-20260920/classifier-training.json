@@ -1,0 +1,136 @@
+{
+  "status": "passed",
+  "devices": [
+    "NVIDIA RTX PRO 5000 Blackwell"
+  ],
+  "start_update": 0,
+  "final_update": 10000,
+  "updates_this_run": 10000,
+  "train_data": {
+    "split": "train",
+    "episodes": 310,
+    "state_history": 5,
+    "history_period_s": 0.05,
+    "history_interpolation": "exact",
+    "history_source": "controller_1khz",
+    "additional_measured_negative_frames": 480,
+    "positive_episodes": 240,
+    "frames": 9396,
+    "positive_frames": 240,
+    "negative_frames": 9156,
+    "negative_sampling": "10 uniform plus last 21 frames per episode"
+  },
+  "validation_data": {
+    "split": "validation",
+    "episodes": 100,
+    "state_history": 5,
+    "history_period_s": 0.05,
+    "history_interpolation": "exact",
+    "history_source": "controller_1khz",
+    "additional_measured_negative_frames": 0,
+    "positive_episodes": 70,
+    "frames": 12641,
+    "positive_frames": 70,
+    "negative_frames": 12571,
+    "negative_sampling": "all frames"
+  },
+  "validation": {
+    "tp": 70,
+    "fp": 0,
+    "fn": 0,
+    "tn": 12571,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "confusion_matrix": [
+      [
+        12571,
+        0
+      ],
+      [
+        0,
+        70
+      ]
+    ],
+    "matrix_axes": "rows true 0/1, columns predicted 0/1",
+    "threshold": 0.5266555156558752,
+    "frames": 12641,
+    "episodes": 100,
+    "episode_cluster_bootstrap_95ci": {
+      "resamples": 1000,
+      "precision": [
+        1.0,
+        1.0
+      ],
+      "recall": [
+        1.0,
+        1.0
+      ],
+      "zero_predicted_positive_resamples": 0
+    },
+    "false_positives": [],
+    "quality_gate": true,
+    "by_provider": {
+      "frozen_bc": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2255,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "confusion_matrix": [
+          [
+            2255,
+            0
+          ],
+          [
+            0,
+            20
+          ]
+        ],
+        "matrix_axes": "rows true 0/1, columns predicted 0/1",
+        "episodes": 20,
+        "quality_gate": true
+      },
+      "scripted": {
+        "tp": 50,
+        "fp": 0,
+        "fn": 0,
+        "tn": 10316,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "confusion_matrix": [
+          [
+            10316,
+            0
+          ],
+          [
+            0,
+            50
+          ]
+        ],
+        "matrix_axes": "rows true 0/1, columns predicted 0/1",
+        "episodes": 80,
+        "quality_gate": true
+      }
+    }
+  },
+  "selection": {
+    "checkpoint": "/home/operator/Workspace/vla/hil-serl/runs/p4-fix/classifier-boundary-dev-001/checkpoints/step_00008000",
+    "state_sha256": "b026615bc799ca5cee3d407f6671103466e27727f3729af16b048394b6979fda",
+    "threshold": 0.5266555156558752,
+    "threshold_rule": "maximum recall subject to validation precision>=0.98 and recall>=0.90 (also per provider when grouped); fraction 0.5 inside equivalent validation interval",
+    "checkpoint_selection": "validation quality gate first, then minimum balanced BCE",
+    "validation_gate": true
+  },
+  "final_checkpoint": "/home/operator/Workspace/vla/hil-serl/runs/p4-fix/classifier-boundary-dev-001/checkpoints/step_00010000",
+  "checkpoint_complete_tree_equal": true,
+  "restored_prediction_exact": true,
+  "restored_next_update_exact": true,
+  "next_update_parameter_max_delta": 1.6298145055770874e-06,
+  "verification_clone_updates": 2,
+  "learned_reward_ready": false,
+  "seconds": 67.5312026659958
+}

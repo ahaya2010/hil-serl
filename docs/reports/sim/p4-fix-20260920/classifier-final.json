@@ -1,0 +1,301 @@
+{
+  "status": "passed",
+  "selection": {
+    "checkpoint": "/home/operator/Workspace/vla/hil-serl/runs/p4-fix/classifier-qualified-001/checkpoints/step_00008000",
+    "state_sha256": "b026615bc799ca5cee3d407f6671103466e27727f3729af16b048394b6979fda",
+    "threshold": 0.7599447267130017,
+    "threshold_rule": "maximize validation precision, then recall; require per-provider recall>=0.95 and precision>=0.98; fraction 0.75 inside equivalent validation interval",
+    "checkpoint_selection": "frozen development checkpoint; no fitting on fresh dataset",
+    "validation_gate": true
+  },
+  "validation": {
+    "tp": 70,
+    "fp": 0,
+    "fn": 0,
+    "tn": 12571,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "confusion_matrix": [
+      [
+        12571,
+        0
+      ],
+      [
+        0,
+        70
+      ]
+    ],
+    "matrix_axes": "rows true 0/1, columns predicted 0/1",
+    "threshold": 0.7599447267130017,
+    "frames": 12641,
+    "episodes": 100,
+    "episode_cluster_bootstrap_95ci": {
+      "resamples": 1000,
+      "precision": [
+        1.0,
+        1.0
+      ],
+      "recall": [
+        1.0,
+        1.0
+      ],
+      "zero_predicted_positive_resamples": 0
+    },
+    "false_positives": [],
+    "quality_gate": true,
+    "by_provider": {
+      "frozen_bc": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2255,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "confusion_matrix": [
+          [
+            2255,
+            0
+          ],
+          [
+            0,
+            20
+          ]
+        ],
+        "matrix_axes": "rows true 0/1, columns predicted 0/1",
+        "episodes": 20,
+        "quality_gate": true
+      },
+      "scripted": {
+        "tp": 50,
+        "fp": 0,
+        "fn": 0,
+        "tn": 10316,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "confusion_matrix": [
+          [
+            10316,
+            0
+          ],
+          [
+            0,
+            50
+          ]
+        ],
+        "matrix_axes": "rows true 0/1, columns predicted 0/1",
+        "episodes": 80,
+        "quality_gate": true
+      }
+    }
+  },
+  "test": {
+    "tp": 49,
+    "fp": 0,
+    "fn": 0,
+    "tn": 10214,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "confusion_matrix": [
+      [
+        10214,
+        0
+      ],
+      [
+        0,
+        49
+      ]
+    ],
+    "matrix_axes": "rows true 0/1, columns predicted 0/1",
+    "threshold": 0.7599447267130017,
+    "frames": 10263,
+    "episodes": 79,
+    "episode_cluster_bootstrap_95ci": {
+      "resamples": 1000,
+      "precision": [
+        1.0,
+        1.0
+      ],
+      "recall": [
+        1.0,
+        1.0
+      ],
+      "zero_predicted_positive_resamples": 0
+    },
+    "false_positives": [],
+    "quality_gate": true,
+    "by_provider": {
+      "scripted": {
+        "tp": 49,
+        "fp": 0,
+        "fn": 0,
+        "tn": 10214,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "confusion_matrix": [
+          [
+            10214,
+            0
+          ],
+          [
+            0,
+            49
+          ]
+        ],
+        "matrix_axes": "rows true 0/1, columns predicted 0/1",
+        "episodes": 79,
+        "quality_gate": true
+      }
+    }
+  },
+  "test_data": {
+    "split": "test",
+    "episodes": 79,
+    "state_history": 5,
+    "history_period_s": 0.05,
+    "history_interpolation": "exact",
+    "history_source": "controller_1khz",
+    "additional_measured_negative_frames": 0,
+    "positive_episodes": 49,
+    "frames": 10263,
+    "positive_frames": 49,
+    "negative_frames": 10214,
+    "negative_sampling": "all frames"
+  },
+  "integration": {
+    "tp": 197,
+    "fp": 1,
+    "fn": 3,
+    "tn": 22360,
+    "precision": 0.9949494949494949,
+    "recall": 0.985,
+    "f1": 0.9899497487437187,
+    "confusion_matrix": [
+      [
+        22360,
+        1
+      ],
+      [
+        3,
+        197
+      ]
+    ],
+    "matrix_axes": "rows true 0/1, columns predicted 0/1",
+    "episodes": 200,
+    "frames": 22561,
+    "success_rate": 1.0,
+    "sources": [
+      {
+        "path": "/home/operator/Workspace/vla/hil-serl/runs/p4-fix/integration-controller-final-0/report.json",
+        "sha256": "82359ca05944eb465382ff39f234dff689f1273690db6b6ab825c7c329cac9fc"
+      },
+      {
+        "path": "/home/operator/Workspace/vla/hil-serl/runs/p4-fix/integration-controller-final-1/report.json",
+        "sha256": "6592be7a95a7d64db198d146694201351b045dfee840e7b83d6628eb2ff6bbfc"
+      },
+      {
+        "path": "/home/operator/Workspace/vla/hil-serl/runs/p4-fix/integration-controller-final-2/report.json",
+        "sha256": "e6c6a270447b4319cfd9aa0b13c652f4e5af3fa25c58e419dc0b0f19b920a2c6"
+      },
+      {
+        "path": "/home/operator/Workspace/vla/hil-serl/runs/p4-fix/integration-controller-final-3/report.json",
+        "sha256": "aeaa7702cc1afd632a030f3cfb959c0ddf09d576d278000373aafc298cbcc38b"
+      }
+    ],
+    "disagreements": [
+      {
+        "seed": 1805000014,
+        "step": 107,
+        "succeed": false,
+        "probability": 0.9979984164237976,
+        "hold_s": 0.19900000000006646,
+        "geometry": {
+          "depth_m": 0.015537270109430283,
+          "lateral_m": 8.652957997024499e-05,
+          "tilt_rad": 0.001930415623308473,
+          "shaft_clear": true,
+          "tip_fixture": [
+            8.588491213834689e-05,
+            1.0542773677522386e-05,
+            -0.015537270109430283
+          ]
+        }
+      },
+      {
+        "seed": 1805000025,
+        "step": 111,
+        "succeed": true,
+        "probability": 0.6974433064460754,
+        "hold_s": 0.2000000000000668,
+        "geometry": {
+          "depth_m": 0.015610523071113127,
+          "lateral_m": 8.578623562308319e-05,
+          "tilt_rad": 0.0019824873459524874,
+          "shaft_clear": true,
+          "tip_fixture": [
+            8.473952054025312e-05,
+            1.336008536601348e-05,
+            -0.015610523071113127
+          ]
+        }
+      },
+      {
+        "seed": 1805000091,
+        "step": 113,
+        "succeed": true,
+        "probability": 0.697295606136322,
+        "hold_s": 0.2000000000000668,
+        "geometry": {
+          "depth_m": 0.015619608618394759,
+          "lateral_m": 8.608827402361958e-05,
+          "tilt_rad": 0.002017071123916454,
+          "shaft_clear": true,
+          "tip_fixture": [
+            8.415220671811514e-05,
+            1.8154807320305892e-05,
+            -0.015619608618394759
+          ]
+        }
+      },
+      {
+        "seed": 1805000152,
+        "step": 113,
+        "succeed": true,
+        "probability": 0.1912800520658493,
+        "hold_s": 0.2000000000000668,
+        "geometry": {
+          "depth_m": 0.015606224497894554,
+          "lateral_m": 8.535994356314306e-05,
+          "tilt_rad": 0.0019575718942037384,
+          "shaft_clear": true,
+          "tip_fixture": [
+            8.465699426193176e-05,
+            1.0932213300069735e-05,
+            -0.015606224497894554
+          ]
+        }
+      }
+    ],
+    "episode_cluster_bootstrap_95ci": {
+      "precision": [
+        0.9848465620673743,
+        1.0
+      ],
+      "recall": [
+        0.965,
+        1.0
+      ]
+    },
+    "quality_gate": true
+  },
+  "candidate_report_sha256": "114e57776e0209ad4365e88e8b4c39334fb3ba7cf1bfc59d0e86510870ab70da",
+  "test_manifest": "/home/operator/Workspace/vla/hil-serl/runs/p4-fix/fresh-controller-test-001/classifier_manifest.json",
+  "test_manifest_sha256": "085274606dce37cbca0692eca7a62171d5963a0234c9e57b890e1fab47fcbddb",
+  "input_version": "rgb-proprio-controller-history-v4",
+  "selection_frozen_before_fresh_tests": true,
+  "learned_reward_ready": true
+}

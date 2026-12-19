@@ -1,0 +1,443 @@
+{
+  "status": "passed",
+  "checkpoint": "/home/operator/Workspace/vla/hil-serl/runs/p4/bc-smoke-001/checkpoints/step_00000800",
+  "checkpoint_sha256": "6cda723fda3882d7da7ecfa5314b0c1ffd34d8875fc4e025e1e0f8c3c23a720c",
+  "optimizer_update": 800,
+  "seeds": [
+    2000000000,
+    2000000001,
+    2000000002,
+    2000000003,
+    2000000004,
+    2000000005,
+    2000000006,
+    2000000007,
+    2000000008,
+    2000000009,
+    2000000010,
+    2000000011,
+    2000000012,
+    2000000013,
+    2000000014,
+    2000000015,
+    2000000016,
+    2000000017,
+    2000000018,
+    2000000019
+  ],
+  "seed_manifest_sha256": "06fdc61b1ee1fa64a40753a2054d95df2f1f307a7b5ea491cfb8b763a58eb486",
+  "selection_rule": "checkpoint selected only by offline validation MSE",
+  "reward_mode": "oracle",
+  "action_mode": "deterministic distribution mode, clipped by environment",
+  "episodes": [
+    {
+      "seed": 2000000000,
+      "steps": 56,
+      "succeed": false,
+      "reason": "force_limit",
+      "geometry": {
+        "depth_m": -3.308209266000839e-06,
+        "lateral_m": 0.0007015643724071188,
+        "tilt_rad": 0.00303727872290918,
+        "shaft_clear": true,
+        "tip_fixture": [
+          -0.00022048861413998257,
+          0.0006660160205773014,
+          3.308209266000839e-06
+        ]
+      },
+      "peak_force_N": 14.091418395373722,
+      "terminated": true,
+      "truncated": false
+    },
+    {
+      "seed": 2000000001,
+      "steps": 55,
+      "succeed": false,
+      "reason": "force_limit",
+      "geometry": {
+        "depth_m": -5.7393875506236286e-05,
+        "lateral_m": 0.001366774065063563,
+        "tilt_rad": 0.012212376495992557,
+        "shaft_clear": true,
+        "tip_fixture": [
+          0.0010157154425631274,
+          -0.0009145455071614351,
+          5.7393875506236286e-05
+        ]
+      },
+      "peak_force_N": 14.855137492931476,
+      "terminated": true,
+      "truncated": false
+    },
+    {
+      "seed": 2000000002,
+      "steps": 55,
+      "succeed": false,
+      "reason": "force_limit",
+      "geometry": {
+        "depth_m": -4.9603108021878395e-06,
+        "lateral_m": 0.0007800886314889454,
+        "tilt_rad": 0.0018822095198523486,
+        "shaft_clear": true,
+        "tip_fixture": [
+          0.0003065282689111981,
+          -0.000717341406400467,
+          4.9603108021878395e-06
+        ]
+      },
+      "peak_force_N": 14.876539404538375,
+      "terminated": true,
+      "truncated": false
+    },
+    {
+      "seed": 2000000003,
+      "steps": 200,
+      "succeed": false,
+      "reason": "time_limit",
+      "geometry": {
+        "depth_m": 0.01895509704827692,
+        "lateral_m": 0.0005049789937235708,
+        "tilt_rad": 0.023433629218776064,
+        "shaft_clear": true,
+        "tip_fixture": [
+          0.0004699128593335599,
+          0.000184893722811317,
+          -0.01895509704827692
+        ]
+      },
+      "peak_force_N": 1.8166346313718125,
+      "terminated": false,
+      "truncated": true
+    },
+    {
+      "seed": 2000000004,
+      "steps": 56,
+      "succeed": false,
+      "reason": "force_limit",
+      "geometry": {
+        "depth_m": -5.8647048414926795e-05,
+        "lateral_m": 0.001023408651766666,
+        "tilt_rad": 0.013201448230766764,
+        "shaft_clear": true,
+        "tip_fixture": [
+          0.00011567481330719749,
+          0.0010168503361248449,
+          5.8647048414926795e-05
+        ]
+      },
+      "peak_force_N": 14.004733751652513,
+      "terminated": true,
+      "truncated": false
+    },
+    {
+      "seed": 2000000005,
+      "steps": 55,
+      "succeed": false,
+      "reason": "force_limit",
+      "geometry": {
+        "depth_m": -2.5914893934456118e-05,
+        "lateral_m": 0.0006478580800678885,
+        "tilt_rad": 0.005404857460296854,
+        "shaft_clear": true,
+        "tip_fixture": [
+          0.0003025260658117528,
+          -0.0005728857402778617,
+          2.5914893934456118e-05
+        ]
+      },
+      "peak_force_N": 14.794239476978621,
+      "terminated": true,
+      "truncated": false
+    },
+    {
+      "seed": 2000000006,
+      "steps": 55,
+      "succeed": false,
+      "reason": "force_limit",
+      "geometry": {
+        "depth_m": -6.817075311738377e-05,
+        "lateral_m": 0.0011760289848861093,
+        "tilt_rad": 0.01427213667934741,
+        "shaft_clear": true,
+        "tip_fixture": [
+          -0.000878313489241244,
+          0.0007820547218124341,
+          6.817075311738377e-05
+        ]
+      },
+      "peak_force_N": 14.50505591761407,
+      "terminated": true,
+      "truncated": false
+    },
+    {
+      "seed": 2000000007,
+      "steps": 200,
+      "succeed": false,
+      "reason": "time_limit",
+      "geometry": {
+        "depth_m": 0.0189551894761838,
+        "lateral_m": 0.0005029673951362901,
+        "tilt_rad": 0.028328764644179907,
+        "shaft_clear": true,
+        "tip_fixture": [
+          0.00047881948056827236,
+          0.00015397436669301439,
+          -0.0189551894761838
+        ]
+      },
+      "peak_force_N": 2.293824366169148,
+      "terminated": false,
+      "truncated": true
+    },
+    {
+      "seed": 2000000008,
+      "steps": 55,
+      "succeed": false,
+      "reason": "force_limit",
+      "geometry": {
+        "depth_m": -1.28551087243238e-05,
+        "lateral_m": 0.0008607891060750235,
+        "tilt_rad": 0.0036742226922576336,
+        "shaft_clear": true,
+        "tip_fixture": [
+          -0.0005849121810601249,
+          -0.0006315343423638382,
+          1.28551087243238e-05
+        ]
+      },
+      "peak_force_N": 15.54040814482267,
+      "terminated": true,
+      "truncated": false
+    },
+    {
+      "seed": 2000000009,
+      "steps": 55,
+      "succeed": false,
+      "reason": "force_limit",
+      "geometry": {
+        "depth_m": -1.4748865777597375e-05,
+        "lateral_m": 0.0013011600408670458,
+        "tilt_rad": 0.00398580387939948,
+        "shaft_clear": true,
+        "tip_fixture": [
+          0.0010819252024824623,
+          -0.0007228107001023262,
+          1.4748865777597375e-05
+        ]
+      },
+      "peak_force_N": 14.76010613177216,
+      "terminated": true,
+      "truncated": false
+    },
+    {
+      "seed": 2000000010,
+      "steps": 56,
+      "succeed": false,
+      "reason": "force_limit",
+      "geometry": {
+        "depth_m": 4.99002631805176e-06,
+        "lateral_m": 0.0007795802468437748,
+        "tilt_rad": 0.0012644507917358712,
+        "shaft_clear": false,
+        "tip_fixture": [
+          0.0007791330824459547,
+          -2.6400778535224286e-05,
+          -4.99002631805176e-06
+        ]
+      },
+      "peak_force_N": 14.683812784092966,
+      "terminated": true,
+      "truncated": false
+    },
+    {
+      "seed": 2000000011,
+      "steps": 55,
+      "succeed": false,
+      "reason": "force_limit",
+      "geometry": {
+        "depth_m": -2.6101134650968055e-05,
+        "lateral_m": 0.0008061557722238008,
+        "tilt_rad": 0.0057432054487465975,
+        "shaft_clear": true,
+        "tip_fixture": [
+          0.0006918681946643278,
+          0.0004137699001881074,
+          2.6101134650968055e-05
+        ]
+      },
+      "peak_force_N": 14.785056235320505,
+      "terminated": true,
+      "truncated": false
+    },
+    {
+      "seed": 2000000012,
+      "steps": 55,
+      "succeed": false,
+      "reason": "force_limit",
+      "geometry": {
+        "depth_m": 6.77141541209729e-05,
+        "lateral_m": 0.0005530338348894879,
+        "tilt_rad": 0.01515034287016414,
+        "shaft_clear": true,
+        "tip_fixture": [
+          0.0005328949979227112,
+          0.00014788287162997266,
+          -6.77141541209729e-05
+        ]
+      },
+      "peak_force_N": 13.40548151764898,
+      "terminated": true,
+      "truncated": false
+    },
+    {
+      "seed": 2000000013,
+      "steps": 55,
+      "succeed": false,
+      "reason": "force_limit",
+      "geometry": {
+        "depth_m": 4.1238773783452976e-06,
+        "lateral_m": 0.0009643747290710698,
+        "tilt_rad": 0.00659520905712699,
+        "shaft_clear": false,
+        "tip_fixture": [
+          0.0008979666184648382,
+          0.0003516739543863363,
+          -4.1238773783452976e-06
+        ]
+      },
+      "peak_force_N": 12.509340760752286,
+      "terminated": true,
+      "truncated": false
+    },
+    {
+      "seed": 2000000014,
+      "steps": 55,
+      "succeed": false,
+      "reason": "force_limit",
+      "geometry": {
+        "depth_m": 2.4210894792490306e-05,
+        "lateral_m": 0.0009047669404054176,
+        "tilt_rad": 0.013258724781358667,
+        "shaft_clear": false,
+        "tip_fixture": [
+          0.0008452431386888655,
+          0.00032274952044887025,
+          -2.4210894792490306e-05
+        ]
+      },
+      "peak_force_N": 13.59029846176818,
+      "terminated": true,
+      "truncated": false
+    },
+    {
+      "seed": 2000000015,
+      "steps": 131,
+      "succeed": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.018874858412672238,
+        "lateral_m": 0.00012542543001155596,
+        "tilt_rad": 0.006379309936378095,
+        "shaft_clear": true,
+        "tip_fixture": [
+          -0.00012456817497792723,
+          1.46392717118109e-05,
+          -0.018874858412672238
+        ]
+      },
+      "peak_force_N": 2.2398933989406316,
+      "terminated": true,
+      "truncated": false
+    },
+    {
+      "seed": 2000000016,
+      "steps": 56,
+      "succeed": false,
+      "reason": "force_limit",
+      "geometry": {
+        "depth_m": -1.1601803706025315e-05,
+        "lateral_m": 0.0007152212107441336,
+        "tilt_rad": 0.005191048869058403,
+        "shaft_clear": true,
+        "tip_fixture": [
+          0.00011511739756742512,
+          0.0007058961432644378,
+          1.1601803706025315e-05
+        ]
+      },
+      "peak_force_N": 14.368177573442,
+      "terminated": true,
+      "truncated": false
+    },
+    {
+      "seed": 2000000017,
+      "steps": 56,
+      "succeed": false,
+      "reason": "force_limit",
+      "geometry": {
+        "depth_m": 6.0933867797551694e-05,
+        "lateral_m": 0.0005075165392083841,
+        "tilt_rad": 0.012594078821369837,
+        "shaft_clear": true,
+        "tip_fixture": [
+          0.00047537395497864983,
+          -0.00017774318692431441,
+          -6.0933867797551694e-05
+        ]
+      },
+      "peak_force_N": 13.889716024016394,
+      "terminated": true,
+      "truncated": false
+    },
+    {
+      "seed": 2000000018,
+      "steps": 55,
+      "succeed": false,
+      "reason": "force_limit",
+      "geometry": {
+        "depth_m": 1.300227496893111e-05,
+        "lateral_m": 0.0008512924686252558,
+        "tilt_rad": 0.018195465264954466,
+        "shaft_clear": false,
+        "tip_fixture": [
+          0.0007577702887739627,
+          -0.00038792145672739896,
+          -1.300227496893111e-05
+        ]
+      },
+      "peak_force_N": 12.847495454060311,
+      "terminated": true,
+      "truncated": false
+    },
+    {
+      "seed": 2000000019,
+      "steps": 200,
+      "succeed": false,
+      "reason": "time_limit",
+      "geometry": {
+        "depth_m": 0.018955066760926065,
+        "lateral_m": 0.0005034460946357496,
+        "tilt_rad": 0.023995624235876794,
+        "shaft_clear": true,
+        "tip_fixture": [
+          0.00047426247263745433,
+          0.000168917368117657,
+          -0.018955066760926065
+        ]
+      },
+      "peak_force_N": 2.5691332155700253,
+      "terminated": false,
+      "truncated": true
+    }
+  ],
+  "clipped_commands": 0,
+  "total_commands": 1616,
+  "success_rate": 0.05,
+  "termination_counts": {
+    "force_limit": 16,
+    "time_limit": 3,
+    "success": 1
+  },
+  "seconds": 61.011832630989375
+}

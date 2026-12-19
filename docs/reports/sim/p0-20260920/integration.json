@@ -1,0 +1,50 @@
+{
+  "started_utc": "2026-09-20T09:38:41.765967+00:00",
+  "artifacts": "/home/operator/Workspace/vla/hil-serl/runs/p0/artifacts/hilserl-stage2-040jpaq2",
+  "scope": "mock protocol and real SAC software; no contact physics",
+  "synthetic_demo_transitions": 380,
+  "status": "passed",
+  "actor": {
+    "steps": 1000,
+    "received_networks": 5,
+    "online_last_id": 999,
+    "intervention_last_id": 99
+  },
+  "learner": {
+    "updates": 10,
+    "online_slots": 1025,
+    "demo_slots": 600,
+    "last_update_ids": {
+      "actor_env": 999,
+      "actor_env_intvn": 99
+    },
+    "metrics": {
+      "actor": {
+        "actor_loss": -1.0340921878814697,
+        "entropy": 3.6645822525024414,
+        "temperature": 0.009964683093130589
+      },
+      "actor_lr": 0.0003000000142492354,
+      "critic": {
+        "critic_loss": 0.16285400092601776,
+        "predicted_qs": 0.9939759969711304,
+        "rewards": 0.0,
+        "target_qs": 1.376580834388733
+      },
+      "critic_lr": 0.0003000000142492354,
+      "temperature": {
+        "temperature_loss": 0.031374212354421616
+      },
+      "temperature_lr": 0.0003000000142492354
+    },
+    "checkpoint_step": 9
+  },
+  "saved_transitions": 1000,
+  "time_limit_boundaries": 25,
+  "correction_transitions": 100,
+  "correction_frame_samples": 200,
+  "restored_optimizer_step": 20,
+  "resumed_optimizer_step": 21,
+  "audit_steps": 1000,
+  "finished_utc": "2026-09-20T09:40:45.312977+00:00"
+}

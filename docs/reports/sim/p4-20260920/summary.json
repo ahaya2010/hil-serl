@@ -1,0 +1,11 @@
+{
+  "phase": "P4",
+  "execution": "complete",
+  "engineering_checks": "passed",
+  "bc_selected_rollout_success_rate": 0.0,
+  "classifier_precision": 0.46236559139784944,
+  "classifier_recall": 0.9555555555555556,
+  "learned_reward_ready": false,
+  "next_reward_mode": "oracle",
+  "p5_started": false
+}

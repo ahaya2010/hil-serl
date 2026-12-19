@@ -1,0 +1,199 @@
+{
+  "status": "passed",
+  "devices": [
+    "NVIDIA RTX PRO 5000 Blackwell"
+  ],
+  "start_update": 0,
+  "final_update": 150,
+  "updates_this_run": 150,
+  "train_data": {
+    "split": "train",
+    "episodes": 280,
+    "frames": 8046,
+    "positive_frames": 210,
+    "negative_frames": 7836,
+    "negative_sampling": "10 uniform plus last 21 frames per episode"
+  },
+  "validation_data": {
+    "split": "validation",
+    "episodes": 63,
+    "frames": 7899,
+    "positive_frames": 45,
+    "negative_frames": 7854,
+    "negative_sampling": "all frames"
+  },
+  "validation": {
+    "tp": 37,
+    "fp": 38,
+    "fn": 8,
+    "tn": 7816,
+    "precision": 0.49333333333333335,
+    "recall": 0.8222222222222222,
+    "f1": 0.6166666666666666,
+    "confusion_matrix": [
+      [
+        7816,
+        38
+      ],
+      [
+        8,
+        37
+      ]
+    ],
+    "matrix_axes": "rows true 0/1, columns predicted 0/1",
+    "threshold": 0.9577623009681702,
+    "frames": 7899,
+    "episodes": 63,
+    "episode_cluster_bootstrap_95ci": {
+      "resamples": 1000,
+      "precision": [
+        0.43661971830985913,
+        0.5616652397260274
+      ],
+      "recall": [
+        0.6976744186046512,
+        0.9285714285714286
+      ],
+      "zero_predicted_positive_resamples": 0
+    },
+    "false_positives": [
+      {
+        "episode_id": "1b13d27a8b9044da97acb795513dde04",
+        "observation_index": 106,
+        "score": 0.9700943827629089,
+        "file": "/home/operator/Workspace/vla/hil-serl/runs/p4/classifier-data-001/episodes/1b13d27a8b9044da97acb795513dde04.npz"
+      },
+      {
+        "episode_id": "cee9963f9aa9434b9af2882e1ee4fcfe",
+        "observation_index": 109,
+        "score": 0.9681134223937988,
+        "file": "/home/operator/Workspace/vla/hil-serl/runs/p4/classifier-data-001/episodes/cee9963f9aa9434b9af2882e1ee4fcfe.npz"
+      },
+      {
+        "episode_id": "bc56ea7e0c57478c8863d626eb85623d",
+        "observation_index": 112,
+        "score": 0.9670637845993042,
+        "file": "/home/operator/Workspace/vla/hil-serl/runs/p4/classifier-data-001/episodes/bc56ea7e0c57478c8863d626eb85623d.npz"
+      },
+      {
+        "episode_id": "f01fd5db7af64ca7865abdecd31e68e0",
+        "observation_index": 113,
+        "score": 0.966816782951355,
+        "file": "/home/operator/Workspace/vla/hil-serl/runs/p4/classifier-data-001/episodes/f01fd5db7af64ca7865abdecd31e68e0.npz"
+      },
+      {
+        "episode_id": "1dd6615368144ad5b3ec6a4f24f857e7",
+        "observation_index": 109,
+        "score": 0.9662095308303833,
+        "file": "/home/operator/Workspace/vla/hil-serl/runs/p4/classifier-data-001/episodes/1dd6615368144ad5b3ec6a4f24f857e7.npz"
+      },
+      {
+        "episode_id": "5b500a90cde24c87aa1c5cf5c42f0900",
+        "observation_index": 113,
+        "score": 0.9657530188560486,
+        "file": "/home/operator/Workspace/vla/hil-serl/runs/p4/classifier-data-001/episodes/5b500a90cde24c87aa1c5cf5c42f0900.npz"
+      },
+      {
+        "episode_id": "054572999faa424581109760f65a0494",
+        "observation_index": 112,
+        "score": 0.9652839303016663,
+        "file": "/home/operator/Workspace/vla/hil-serl/runs/p4/classifier-data-001/episodes/054572999faa424581109760f65a0494.npz"
+      },
+      {
+        "episode_id": "9d2a4d84645c43be83faac65744b0b94",
+        "observation_index": 108,
+        "score": 0.9652448296546936,
+        "file": "/home/operator/Workspace/vla/hil-serl/runs/p4/classifier-data-001/episodes/9d2a4d84645c43be83faac65744b0b94.npz"
+      },
+      {
+        "episode_id": "b5f8c1aa3f3340628c0a82f56a860b47",
+        "observation_index": 111,
+        "score": 0.9651792049407959,
+        "file": "/home/operator/Workspace/vla/hil-serl/runs/p4/classifier-data-001/episodes/b5f8c1aa3f3340628c0a82f56a860b47.npz"
+      },
+      {
+        "episode_id": "63915a4e6a4e4619abf4720bc69ca70c",
+        "observation_index": 111,
+        "score": 0.9647241830825806,
+        "file": "/home/operator/Workspace/vla/hil-serl/runs/p4/classifier-data-001/episodes/63915a4e6a4e4619abf4720bc69ca70c.npz"
+      },
+      {
+        "episode_id": "73d41086e2eb412982d1c7a64b7773e4",
+        "observation_index": 113,
+        "score": 0.964519202709198,
+        "file": "/home/operator/Workspace/vla/hil-serl/runs/p4/classifier-data-001/episodes/73d41086e2eb412982d1c7a64b7773e4.npz"
+      },
+      {
+        "episode_id": "1b13d27a8b9044da97acb795513dde04",
+        "observation_index": 107,
+        "score": 0.9643392562866211,
+        "file": "/home/operator/Workspace/vla/hil-serl/runs/p4/classifier-data-001/episodes/1b13d27a8b9044da97acb795513dde04.npz"
+      },
+      {
+        "episode_id": "73e0dca72f1c410f8a46ac6ffab160dc",
+        "observation_index": 109,
+        "score": 0.9642982482910156,
+        "file": "/home/operator/Workspace/vla/hil-serl/runs/p4/classifier-data-001/episodes/73e0dca72f1c410f8a46ac6ffab160dc.npz"
+      },
+      {
+        "episode_id": "5172bf3ab7e64b8097ce1b51ed98f9af",
+        "observation_index": 105,
+        "score": 0.9642663598060608,
+        "file": "/home/operator/Workspace/vla/hil-serl/runs/p4/classifier-data-001/episodes/5172bf3ab7e64b8097ce1b51ed98f9af.npz"
+      },
+      {
+        "episode_id": "73d41086e2eb412982d1c7a64b7773e4",
+        "observation_index": 112,
+        "score": 0.964146614074707,
+        "file": "/home/operator/Workspace/vla/hil-serl/runs/p4/classifier-data-001/episodes/73d41086e2eb412982d1c7a64b7773e4.npz"
+      },
+      {
+        "episode_id": "0608c7a8d598452f9de9dee73a8475e7",
+        "observation_index": 108,
+        "score": 0.9640147686004639,
+        "file": "/home/operator/Workspace/vla/hil-serl/runs/p4/classifier-data-001/episodes/0608c7a8d598452f9de9dee73a8475e7.npz"
+      },
+      {
+        "episode_id": "72d266fc9e854cbfa98ec78e5917785a",
+        "observation_index": 110,
+        "score": 0.9635501503944397,
+        "file": "/home/operator/Workspace/vla/hil-serl/runs/p4/classifier-data-001/episodes/72d266fc9e854cbfa98ec78e5917785a.npz"
+      },
+      {
+        "episode_id": "8bd32375f05f43edbcbca75a174b71fe",
+        "observation_index": 108,
+        "score": 0.9633579254150391,
+        "file": "/home/operator/Workspace/vla/hil-serl/runs/p4/classifier-data-001/episodes/8bd32375f05f43edbcbca75a174b71fe.npz"
+      },
+      {
+        "episode_id": "f3993888ecfa462fb35efcbad9c288f8",
+        "observation_index": 109,
+        "score": 0.9633423686027527,
+        "file": "/home/operator/Workspace/vla/hil-serl/runs/p4/classifier-data-001/episodes/f3993888ecfa462fb35efcbad9c288f8.npz"
+      },
+      {
+        "episode_id": "7b36998ae04b4dc8b331ceb48639b628",
+        "observation_index": 110,
+        "score": 0.9631638526916504,
+        "file": "/home/operator/Workspace/vla/hil-serl/runs/p4/classifier-data-001/episodes/7b36998ae04b4dc8b331ceb48639b628.npz"
+      }
+    ],
+    "quality_gate": false
+  },
+  "selection": {
+    "checkpoint": "/home/operator/Workspace/vla/hil-serl/runs/p4/classifier-smoke-001/checkpoints/step_00000150",
+    "state_sha256": "0dc3c016e480b5aa20a3a4ed503c9dea1d2d4ba4b0b5eca70b8a505b9894dacd",
+    "threshold": 0.9577623009681702,
+    "threshold_rule": "no threshold meets validation gates; maximum validation F1 diagnostic only",
+    "checkpoint_selection": "minimum validation balanced BCE",
+    "validation_gate": false
+  },
+  "final_checkpoint": "/home/operator/Workspace/vla/hil-serl/runs/p4/classifier-smoke-001/checkpoints/step_00000150",
+  "checkpoint_complete_tree_equal": true,
+  "restored_prediction_exact": true,
+  "restored_next_update_exact": true,
+  "next_update_parameter_max_delta": 0.00015704147517681122,
+  "verification_clone_updates": 2,
+  "learned_reward_ready": false,
+  "seconds": 15.585585844994057
+}

@@ -1,0 +1,272 @@
+{
+  "manifest_version": 1,
+  "deployment_ready": false,
+  "status_definitions": {
+    "confirmed": "User-confirmed scope only; not hardware acceptance",
+    "pending_measurement": "Must be measured or confirmed on site",
+    "simulation_candidate": "Debug simulation only; not a deployment value"
+  },
+  "robot": {
+    "family": {
+      "status": "confirmed",
+      "value": "FR3"
+    },
+    "arms": {
+      "status": "confirmed",
+      "value": 1
+    },
+    "arm_revision": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "control_revision": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "system_image": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "fci_available": {
+      "status": "pending_measurement",
+      "value": null
+    }
+  },
+  "task": {
+    "mode": {
+      "status": "confirmed",
+      "value": "preheld_insertion"
+    },
+    "policy_action_dimensions": {
+      "status": "confirmed",
+      "value": 6
+    },
+    "learn_gripper": {
+      "status": "confirmed",
+      "value": false
+    },
+    "geometry": {
+      "status": "simulation_candidate",
+      "value": "cylindrical_peg"
+    },
+    "peg_radius": {
+      "status": "simulation_candidate",
+      "value": 0.005,
+      "unit": "m"
+    },
+    "peg_length": {
+      "status": "simulation_candidate",
+      "value": 0.02,
+      "unit": "m"
+    },
+    "hole_radius": {
+      "status": "simulation_candidate",
+      "value": 0.0055,
+      "unit": "m"
+    },
+    "target_depth": {
+      "status": "simulation_candidate",
+      "value": 0.015,
+      "unit": "m"
+    },
+    "cad_revision": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "fixture_pose": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "direction_key": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "locking": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "observable_success_signal": {
+      "status": "pending_measurement",
+      "value": null
+    }
+  },
+  "tool": {
+    "gripper_model": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "fixture_model": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "grip_width_m": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "tcp_to_tip_translation_m": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "tcp_to_tip_quaternion_xyzw": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "mass_kg": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "center_of_mass_m": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "grasp_offset": {
+      "status": "pending_measurement",
+      "value": null
+    }
+  },
+  "cameras": {
+    "count": {
+      "status": "simulation_candidate",
+      "value": 2
+    },
+    "layout": {
+      "status": "simulation_candidate",
+      "value": [
+        "wrist",
+        "external"
+      ]
+    },
+    "models": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "intrinsics": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "extrinsics": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "field_of_view": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "crop": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "resolution": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "fps": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "timestamp_source": {
+      "status": "pending_measurement",
+      "value": null
+    }
+  },
+  "control_stack": {
+    "selection": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "selection_rule": "Existing compatible ROS 1 control host: audit and parameterize FR3 description/arm_id/joints/launch; otherwise audit official franka_ros2 compatibility. Freeze exactly one route after System Image is known.",
+    "control_host_os": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "realtime_kernel": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "libfranka_version": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "driver_repository": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "driver_commit": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "controller_repository": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "controller_commit": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "arm_id": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "joint_names": {
+      "status": "pending_measurement",
+      "value": null
+    }
+  },
+  "control": {
+    "impedance_implementation": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "reference_update": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "reference_limits": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "gains": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "period_s": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "wrench_source": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "wrench_frame": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "wrench_reference_point": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "stop_mechanism": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "communication_timeout_s": {
+      "status": "pending_measurement",
+      "value": null
+    },
+    "fault_recovery": {
+      "status": "pending_measurement",
+      "value": null
+    }
+  },
+  "deployment_config": {
+    "ignored_directory": "configs/local/",
+    "robot_endpoint_env": "FR3_SERVER_URL",
+    "camera_identifiers_env": "FR3_CAMERA_IDS"
+  },
+  "sources": [
+    "https://frankarobotics.github.io/docs/compatibility.html",
+    "https://franka.de/fr3-compatibility-matrix",
+    "https://github.com/frankarobotics/franka_ros2"
+  ],
+  "hardware_acceptance": "Pending P8; no robot connection or controller enabled by P0."
+}

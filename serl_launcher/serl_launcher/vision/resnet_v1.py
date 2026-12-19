@@ -205,6 +205,7 @@ class ResNetEncoder(nn.Module):
     use_film: bool = False
     bottleneck_dim: Optional[int] = None
     pre_pooling: bool = True
+    freeze_backbone: bool = True
     image_size: tuple = (128, 128)
 
     @nn.compact
@@ -285,8 +286,7 @@ class ResNetEncoder(nn.Module):
                     x_mult = jnp.expand_dims(jnp.expand_dims(cond_out, 1), 1)
                     x = x * x_mult
         if self.pre_pooling:
-            return jax.lax.stop_gradient(x)
-            # return x
+            return jax.lax.stop_gradient(x) if self.freeze_backbone else x
 
         if self.pooling_method == "spatial_learned_embeddings":
             height, width, channel = x.shape[-3:]

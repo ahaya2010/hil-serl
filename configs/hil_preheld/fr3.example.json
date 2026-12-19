@@ -1,0 +1,35 @@
+{
+  "schema": "preheld-hil-v1",
+  "backend": "fr3",
+  "task": "insert",
+  "task_version": "connector-insert-v1",
+  "policy_hz": 20,
+  "max_episode_seconds": 120,
+  "calibration_status": "unreviewed",
+  "calibration_id": "replace-after-payload-tcp-and-fixture-check",
+  "cameras": {
+    "wrist_1": {"driver": "realsense", "serial": null},
+    "wrist_2": {"driver": "realsense", "serial": null},
+    "side_policy": {"driver": "zed", "serial": null}
+  },
+  "rois": {},
+  "EE_T_TCP": null,
+  "wrench_bias_K": null,
+  "hold_button_index": 1,
+  "stop_button_index": 0,
+  "save_raw": false,
+  "limits_path": "fr3_hil_insertion_limits.json",
+  "native_dir": "../../runs/fr3_usb_insert",
+  "output_dir": "../../runs/hil_preheld/insert/episodes",
+  "gripper": {
+    "open_width_m": null,
+    "grasp_width_m": null,
+    "speed_m_s": null,
+    "force_n": null,
+    "epsilon_inner_m": null,
+    "epsilon_outer_m": null
+  },
+  "timing_limits": {"camera_age_ms": 80, "state_age_ms": 25, "camera_skew_ms": 40, "state_gap_ms": 30},
+  "training": {"batch_size": 64, "replay_buffer_capacity": 50000, "training_starts": 100,
+               "checkpoint_period": 500, "encoder_type": "resnet-pretrained"}
+}

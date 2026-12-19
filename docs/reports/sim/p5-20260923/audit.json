@@ -1,0 +1,70 @@
+{
+  "status": "passed",
+  "total_transitions": 10000,
+  "new_transitions": 10000,
+  "corrections": 4861,
+  "autonomous_transitions": 5139,
+  "physical_substeps": 496835,
+  "zero_substep_rejections": 0,
+  "maximum_force_N": 72.68017120770483,
+  "terminated": 119,
+  "physics_time_limits": 7,
+  "termination_reasons": {
+    "success": 40,
+    "force_limit": 74,
+    "running": 10,
+    "time_limit": 7,
+    "invalid_geometry": 5
+  },
+  "episode_results": {
+    "scripted": {
+      "ended_episodes": 46,
+      "successes": 40,
+      "checkpoint_truncations": 6
+    },
+    "autonomous": {
+      "ended_episodes": 90,
+      "successes": 0,
+      "checkpoint_truncations": 4
+    }
+  },
+  "seed_count": 136,
+  "replay_frame_matches": {
+    "online": 64,
+    "demo": 64
+  },
+  "received_networks": 49,
+  "applied_policy_versions": [
+    0,
+    111,
+    150,
+    200,
+    222,
+    250,
+    300,
+    333,
+    350,
+    400,
+    444,
+    450,
+    500,
+    550,
+    555,
+    600,
+    650,
+    666,
+    700,
+    750,
+    777,
+    800,
+    850,
+    888,
+    900,
+    950
+  ],
+  "outer_updates": 1000,
+  "optimizer_step": 2000,
+  "update_coverage_seconds": 327.41789507865906,
+  "replay_hashes_checked": true,
+  "checkpoint_sha256": "da87ff558c0dad4880e2b9ee51b302ca1f410bbe7649cf5c39135493e8129f4b"
+}

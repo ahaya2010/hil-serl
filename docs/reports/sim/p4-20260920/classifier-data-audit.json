@@ -1,0 +1,131 @@
+{
+  "status": "passed",
+  "counts": {
+    "success": 300,
+    "side_stuck": 17,
+    "orientation": 17,
+    "shallow": 17,
+    "outside": 17,
+    "timeout": 16,
+    "over_force": 16
+  },
+  "splits": {
+    "train": {
+      "orientation": 12,
+      "outside": 12,
+      "over_force": 11,
+      "shallow": 12,
+      "side_stuck": 12,
+      "success": 210,
+      "timeout": 11
+    },
+    "validation": {
+      "orientation": 3,
+      "outside": 3,
+      "over_force": 3,
+      "shallow": 3,
+      "side_stuck": 3,
+      "success": 45,
+      "timeout": 3
+    },
+    "test": {
+      "orientation": 2,
+      "outside": 2,
+      "over_force": 2,
+      "shallow": 2,
+      "side_stuck": 2,
+      "success": 45,
+      "timeout": 2
+    }
+  },
+  "transitions": 49279,
+  "zero_commands_retained": 3200,
+  "positive_observations": {
+    "train": 210,
+    "validation": 45,
+    "test": 45
+  },
+  "exports": {
+    "train": {
+      "episodes": 210,
+      "transitions": 23362
+    },
+    "validation": {
+      "episodes": 45,
+      "transitions": 4992
+    },
+    "test": {
+      "episodes": 45,
+      "transitions": 5026
+    }
+  },
+  "existing_replay": {
+    "sampled_transitions_checked": 32,
+    "episodes_inserted": 2
+  },
+  "physics_replays": [
+    {
+      "status": "passed",
+      "episode_id": "ee89db29d48449068547ee8962213b8c",
+      "steps": 109,
+      "reason": "success",
+      "max_state_error": 0.0,
+      "max_rgb_lsb_error": 1,
+      "case": "success"
+    },
+    {
+      "status": "passed",
+      "episode_id": "bf9704097bce47f59f4759013482ea6b",
+      "steps": 131,
+      "reason": "stagnation",
+      "max_state_error": 0.0,
+      "max_rgb_lsb_error": 1,
+      "case": "side_stuck"
+    },
+    {
+      "status": "passed",
+      "episode_id": "ad097f24f3364988a9cfb3d1e3ab9133",
+      "steps": 200,
+      "reason": "time_limit",
+      "max_state_error": 0.0,
+      "max_rgb_lsb_error": 0,
+      "case": "orientation"
+    },
+    {
+      "status": "passed",
+      "episode_id": "a6531b9f2d0f4bcf925d0c5e43b98e90",
+      "steps": 200,
+      "reason": "time_limit",
+      "max_state_error": 0.0,
+      "max_rgb_lsb_error": 1,
+      "case": "shallow"
+    },
+    {
+      "status": "passed",
+      "episode_id": "d6f044f85273465594ab3306b38598fd",
+      "steps": 200,
+      "reason": "time_limit",
+      "max_state_error": 0.0,
+      "max_rgb_lsb_error": 1,
+      "case": "outside"
+    },
+    {
+      "status": "passed",
+      "episode_id": "4b02d829d39f439f89b0e54b78d5e01e",
+      "steps": 200,
+      "reason": "time_limit",
+      "max_state_error": 0.0,
+      "max_rgb_lsb_error": 0,
+      "case": "timeout"
+    },
+    {
+      "status": "passed",
+      "episode_id": "9b119c80ceef49c08f67f32a55a5142a",
+      "steps": 17,
+      "reason": "force_limit",
+      "max_state_error": 0.0,
+      "max_rgb_lsb_error": 1,
+      "case": "over_force"
+    }
+  ]
+}

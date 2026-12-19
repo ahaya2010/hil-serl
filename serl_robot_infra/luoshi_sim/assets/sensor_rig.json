@@ -1,0 +1,95 @@
+{
+  "schema": "luoshi-d405-zedmini-rig-v1",
+  "calibration_status": "candidate-offsets-authorized-by-user-20261025-not-measured",
+  "left_wrist": {
+    "model": "RealSense D405",
+    "parent": "left_ag_cad",
+    "optical_position_parent_m": [
+      0.08,
+      -0.07,
+      0.11
+    ],
+    "look_at_parent_m": [
+      0.0,
+      0.0,
+      0.24
+    ],
+    "fovy_deg": 58.0,
+    "render_size": [
+      256,
+      192
+    ],
+    "native_capture_size": [
+      640,
+      480
+    ],
+    "ideal_depth_range_m": [
+      0.07,
+      0.5
+    ]
+  },
+  "right_wrist": {
+    "model": "RealSense D405",
+    "parent": "right_ag_cad",
+    "optical_position_parent_m": [
+      0.08,
+      -0.07,
+      0.11
+    ],
+    "look_at_parent_m": [
+      0.0,
+      0.0,
+      0.24
+    ],
+    "fovy_deg": 58.0,
+    "render_size": [
+      256,
+      192
+    ],
+    "native_capture_size": [
+      640,
+      480
+    ],
+    "ideal_depth_range_m": [
+      0.07,
+      0.5
+    ]
+  },
+  "scene": {
+    "model": "ZED Mini",
+    "parent": "world-fixed-above-shoulder",
+    "optical_position_world_m": [
+      0,
+      0.1,
+      1.5
+    ],
+    "look_at_table_world_m": [
+      0.0,
+      0.45,
+      0.75
+    ],
+    "look_at_dual_world_m": [
+      0.0,
+      0.35,
+      1.15
+    ],
+    "fovy_deg": 57.0,
+    "render_size": [
+      320,
+      180
+    ],
+    "native_capture_size": [
+      1280,
+      720
+    ],
+    "stream": "left RGB only, matching live capture; no depth or stereo input to policy"
+  },
+  "notes": [
+    "Mount topology is user specified; offset, pitch, optical origin and FOV are candidates pending calibration.",
+    "Render at native aspect ratio then resize entire RGB to 128x128, matching the live no-ROI preprocessing.",
+    "Nominal vertical FOV is not a measured calibration at the selected capture profile; replace with SDK intrinsics.",
+    "overview and closeup cameras are recording/debug only; never policy inputs.",
+    "RGB rasterization does not simulate D405 depth noise, stereo occlusion or calibrated lens distortion.",
+    "Provisional custom mounting brackets are simple collision geometry; actual bracket CAD and extrinsics pending."
+  ]
+}

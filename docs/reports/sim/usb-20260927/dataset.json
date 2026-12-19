@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "task_version": "fr3-usb-a-preheld-v1",
+  "config_sha256": "10bd3bcae5c25192ae5e535ea39caa68135134f4f8b252aa71b30f13e4d03636",
+  "schema": "fr3-preheld-v1",
+  "seconds": 494.7458149320446,
+  "episodes": 160,
+  "transitions": 14496,
+  "splits": {
+    "train": {
+      "episodes": 128,
+      "transitions": 11600,
+      "sha256": "8ea62039ba4a8dafef7105ea3ff75a3ff3af67740c7973e8c09405f60c420166"
+    },
+    "validation": {
+      "episodes": 16,
+      "transitions": 1443,
+      "sha256": "b494cdc44220d0e27dc0c77543f61f139fbe4372b55b7d7d158215bdf089ad51"
+    },
+    "test": {
+      "episodes": 16,
+      "transitions": 1453,
+      "sha256": "226e1089bbe2c0dd71ac2497c07224cd137b0a7b4f1fdbc5699c5a065be3e09a"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+test_clipped_command_and_copied_observation (test_sim_env.PhysicsTests) ... ok
+test_closed_environment_rejects_work (test_sim_env.PhysicsTests) ... ok
+test_failed_reset_requires_new_reset (test_sim_env.PhysicsTests) ... ok
+test_force_fault_latches (test_sim_env.PhysicsTests) ... ok
+test_invalid_action_does_not_advance (test_sim_env.PhysicsTests) ... ok
+test_open_bore_and_wall_collision_masks (test_sim_env.PhysicsTests) ... ok
+test_reset_determinism (test_sim_env.PhysicsTests) ... ok
+test_torque_and_reference_limits (test_sim_env.PhysicsTests) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 5.733s
+
+OK

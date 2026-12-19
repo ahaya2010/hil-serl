@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "corrected_transitions_matched": {
+    "online": 72,
+    "demo": 72
+  },
+  "checked_fields": [
+    "actions",
+    "rewards",
+    "masks",
+    "state",
+    "next_state",
+    "both_camera_frame_pairs"
+  ]
+}

@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 
 import time
+from serl_launcher.utils.tensorflow_utils import configure_tensorflow_cpu
+
+configure_tensorflow_cpu()
+
 import jax
 import jax.numpy as jnp
 from natsort import natsorted
@@ -362,7 +366,7 @@ def main(_):
     # replicate agent across devices
     # need the jnp.array to avoid a bug where device_put doesn't recognize primitives
     agent: BCAgent = jax.device_put(
-        jax.tree_map(jnp.array, agent), sharding.replicate()
+        jax.tree_util.tree_map(jnp.array, agent), sharding.replicate()
     )
 
     if FLAGS.learner:

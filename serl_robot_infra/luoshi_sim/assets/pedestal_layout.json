@@ -1,0 +1,21 @@
+{
+  "schema": "luoshi-mount-layout-v1",
+  "name": "central-pedestal-photo-candidate",
+  "calibration_status": "user-height-spacing-unverified-mount-rotation",
+  "reference_image": "IMG_3178.jpeg supplied 2026-10-24",
+  "world_axes": "+x right in front view, +y forward to task, +z up; arm labels are provisional",
+  "mounts": {
+    "left": {"position_m": [-0.04, 0.0, 1.30], "rpy_deg": [0.0, -90.0, 0.0]},
+    "right": {"position_m": [0.04, 0.0, 1.30], "rpy_deg": [0.0, 90.0, 0.0]}
+  },
+  "stand": {"column_radius_m": 0.065, "column_top_offset_m": 0.075, "foot_radius_m": 0.34, "shoulder_half_size_m": [0.04, 0.065, 0.055]},
+  "table": {"position_m": [0.0, 0.66, 0.74], "half_size_m": [0.75, 0.31, 0.04]},
+  "task_center_m": [0.0, 0.35, 1.15],
+  "notes": [
+    "Only central pedestal and outward horizontal mounting topology are inferred from the photo.",
+    "User supplied mounting height 1.3 m and origin separation 0.08 m on 2026-10-24; these are not a surveyed SE(3) calibration.",
+    "Other lengths, base-frame roll/clocking, front direction and arm serial/side assignment require measurements.",
+    "The worktable is a proposed task fixture, not measured or reconstructed from the photo.",
+    "AG-165-90 grippers remain approximate fixed tools; the photo does not calibrate their TCP."
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "demo_seed_count": 270,
+  "classifier_seed_count": 2120,
+  "overlap": 0,
+  "includes": "gate, all planned collection attempts, reserved final evaluation seeds"
+}

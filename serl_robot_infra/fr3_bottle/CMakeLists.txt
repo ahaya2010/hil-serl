@@ -1,0 +1,62 @@
+cmake_minimum_required(VERSION 3.16)
+project(fr3_bottle_preflight LANGUAGES CXX)
+
+find_package(Franka CONFIG REQUIRED)
+add_executable(fr3_read_state read_state.cpp)
+target_compile_features(fr3_read_state PRIVATE cxx_std_17)
+target_compile_options(fr3_read_state PRIVATE -Wall -Wextra -Wpedantic)
+target_link_libraries(fr3_read_state PRIVATE Franka::Franka)
+
+add_executable(fr3_read_model read_model.cpp)
+target_compile_features(fr3_read_model PRIVATE cxx_std_17)
+target_compile_options(fr3_read_model PRIVATE -Wall -Wextra -Wpedantic)
+target_link_libraries(fr3_read_model PRIVATE Franka::Franka)
+
+add_executable(fr3_record_state record_state.cpp)
+target_compile_features(fr3_record_state PRIVATE cxx_std_17)
+target_compile_options(fr3_record_state PRIVATE -Wall -Wextra -Wpedantic)
+target_link_libraries(fr3_record_state PRIVATE Franka::Franka)
+
+find_package(Eigen3 CONFIG REQUIRED)
+add_executable(fr3_move_segment move_segment.cpp)
+target_compile_features(fr3_move_segment PRIVATE cxx_std_17)
+target_compile_options(fr3_move_segment PRIVATE -Wall -Wextra -Wpedantic)
+target_link_libraries(fr3_move_segment PRIVATE Franka::Franka Eigen3::Eigen)
+
+# A source-built RSUSB SDK can be used without changing the installed Python SDK
+# or the Viewer build. Supply both paths explicitly in deployment configuration.
+set(FR3_REALSENSE_INCLUDE_DIR "" CACHE PATH "Directory containing librealsense2/rs.hpp")
+set(FR3_REALSENSE_LIBRARY "" CACHE FILEPATH "librealsense2 shared library to use")
+if(FR3_REALSENSE_INCLUDE_DIR AND FR3_REALSENSE_LIBRARY)
+    add_library(fr3_realsense SHARED IMPORTED)
+    set_target_properties(fr3_realsense PROPERTIES
+        IMPORTED_LOCATION "${FR3_REALSENSE_LIBRARY}"
+        INTERFACE_INCLUDE_DIRECTORIES "${FR3_REALSENSE_INCLUDE_DIR}")
+    set(FR3_CAMERA_TARGET fr3_realsense)
+else()
+    find_package(realsense2 CONFIG QUIET)
+    if(realsense2_FOUND)
+        set(FR3_CAMERA_TARGET realsense2::realsense2)
+    endif()
+endif()
+
+option(FR3_BUILD_ZED "Build optional global ZED observer using the installed SDK" OFF)
+if(FR3_BUILD_ZED)
+    set(LINK_SHARED_ZED ON)
+    find_package(ZED REQUIRED)
+    find_package(CUDA ${ZED_CUDA_VERSION} REQUIRED)
+    add_executable(zed_capture zed_capture.cpp)
+    target_compile_features(zed_capture PRIVATE cxx_std_17)
+    target_compile_options(zed_capture PRIVATE -Wall -Wextra -Wpedantic)
+    target_include_directories(zed_capture SYSTEM PRIVATE ${ZED_INCLUDE_DIRS} ${CUDA_INCLUDE_DIRS})
+    target_link_libraries(zed_capture PRIVATE ${ZED_LIBRARIES} ${CUDA_CUDA_LIBRARY} ${CUDA_CUDART_LIBRARY})
+endif()
+
+if(FR3_CAMERA_TARGET)
+    add_executable(d405_capture d405_capture.cpp)
+    target_compile_features(d405_capture PRIVATE cxx_std_17)
+    target_compile_options(d405_capture PRIVATE -Wall -Wextra -Wpedantic)
+    target_link_libraries(d405_capture PRIVATE ${FR3_CAMERA_TARGET})
+else()
+    message(STATUS "RealSense SDK not supplied; building the robot reader only")
+endif()

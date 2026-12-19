@@ -1,0 +1,6 @@
+{
+  "status": "passed",
+  "unqualified_classifier_rejected": true,
+  "message": "Classifier has not passed validation/test precision and recall gates; use explicit oracle mode",
+  "fallback_used": false
+}

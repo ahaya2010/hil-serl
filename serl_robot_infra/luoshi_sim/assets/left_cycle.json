@@ -1,0 +1,58 @@
+{
+  "schema": "luoshi-left-usb-cycle-v1",
+  "socket_mouth_world_m": [
+    -0.2,
+    0.6,
+    0.832
+  ],
+  "socket_rotation_rpy_deg": [
+    90.0,
+    -90.0,
+    0.0
+  ],
+  "home_offset_world_m": [
+    0.0,
+    -0.15,
+    0.07
+  ],
+  "translation_radius_m": 0.1,
+  "rotation_radius_rad": 0.15,
+  "return_position_tolerance_m": 0.003,
+  "return_rotation_tolerance_rad": 0.025,
+  "mount_hole_center_flange_m": [
+    -0.09,
+    0.0,
+    0.123
+  ],
+  "bracket_base_radius_m": 0.05,
+  "bracket_hole_circle_radius_m": 0.03,
+  "bracket_arm_length_m": 0.13,
+  "camera_body_m": [
+    0.042,
+    0.042,
+    0.023
+  ],
+  "camera_rear_m3_pitch_m": 0.02,
+  "camera_side_m2_pitch_m": 0.018,
+  "camera_optical_target_flange_m": [
+    0.0,
+    0.0,
+    0.255
+  ],
+  "d405_fy_480": 391.5515441894531,
+  "zed_fy_720": 718.685302734375,
+  "zed_eye_world_m": [
+    0.45,
+    0.05,
+    1.5
+  ],
+  "provenance": {
+    "task": "2026-10-28 live D405 and ZED Mini snapshots: preheld male plug, upright desktop dock, side insertion",
+    "mount": "User drawing: R50 base, R30 bolt circle, 130 mm bracket, mounting-hole center 123 mm above circular base plane",
+    "camera": "RealSense D400 datasheet August 2025 page 145: 42x42x23 mm, rear 2xM3 pitch 20 mm; side 2xM2 pitch 18 mm",
+    "url": "https://realsenseai.com/wp-content/uploads/2025/08/Intel-RealSense-D400-Series-Datasheet-August-2025.pdf",
+    "uncalibrated": "Dock dimensions, port world pose, camera clocking/extrinsics, bracket thickness and optical-to-hole transform are candidates; not a surveyed digital twin. Live teleop -90deg X input mapping is not a measured world-to-base transform.",
+    "port_height": "D405 2026-10-28 snapshot, manually selected blue USB-A port and RANSAC tabletop: estimated height 0.1121 m; single-frame estimate, not world extrinsic calibration"
+  },
+  "dock_height_m": 0.15
+}

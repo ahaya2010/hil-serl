@@ -300,12 +300,22 @@ class SACAgent(flax.struct.PyTreeNode):
         assert networks_to_update.issubset(
             loss_fns.keys()
         ), f"Invalid gradient steps: {networks_to_update}"
-        for key in loss_fns.keys() - networks_to_update:
-            loss_fns[key] = lambda params, rng: (0.0, {})
-
-        new_state, info = self.state.apply_loss_fns(
-            loss_fns, pmap_axis=pmap_axis, has_aux=True
-        )
+        if self.config.get('strict_optimizer_selection', False):
+            # New shared-encoder runs: inactive optimizers must not advance Adam
+            # counters or apply residual momentum during a critic-only step.
+            active = self.state.replace(
+                txs={k: self.state.txs[k] for k in networks_to_update},
+                opt_states={k: self.state.opt_states[k] for k in networks_to_update})
+            new_state, info = active.apply_loss_fns(
+                {k: loss_fns[k] for k in networks_to_update},
+                pmap_axis=pmap_axis, has_aux=True)
+            new_state = new_state.replace(txs=self.state.txs,
+                opt_states={**self.state.opt_states, **new_state.opt_states})
+        else:
+            for key in loss_fns.keys() - networks_to_update:
+                loss_fns[key] = lambda params, rng: (0.0, {})
+            new_state, info = self.state.apply_loss_fns(
+                loss_fns, pmap_axis=pmap_axis, has_aux=True)
 
         # Update target network (if requested)
         if "critic" in networks_to_update:
@@ -463,7 +473,11 @@ class SACAgent(flax.struct.PyTreeNode):
         policy_network_kwargs["activate_final"] = True
         critic_network_kwargs["activate_final"] = True
 
-        if encoder_type == "resnet":
+        if encoder_type == "small-cnn":
+            from serl_launcher.vision.small_cnn import SmallSpatialEncoder
+            encoders = {image_key: SmallSpatialEncoder(name=f"encoder_{image_key}")
+                        for image_key in image_keys}
+        elif encoder_type == "resnet":
             from serl_launcher.vision.resnet_v1 import resnetv1_configs
 
             encoders = {

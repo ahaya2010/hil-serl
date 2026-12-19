@@ -1,0 +1,197 @@
+{
+  "status": "passed",
+  "task": "fr3-usb-a-preheld-v1",
+  "config_sha256": "10bd3bcae5c25192ae5e535ea39caa68135134f4f8b252aa71b30f13e4d03636",
+  "checkpoint": "/home/operator/Workspace/vla/hil-serl/runs/usb-dev-20260927/bc-spatial-001/checkpoints/step_00027000",
+  "checkpoint_sha256": "f11ac4cc12ad2e6a93fce541a79628542ab53b8a99af8bce7ea01573659672fc",
+  "control": "BC inference from default RGB images and measured robot state",
+  "withdrawal": null,
+  "blackout_images": false,
+  "episodes": [
+    {
+      "seed": 230000000,
+      "randomization": {
+        "tip_offset": [
+          0.002785153064691355,
+          -0.002548169355665246,
+          0.0
+        ],
+        "orientation_offset": [
+          0.014793343506846964,
+          0.006772509586162708,
+          0.0
+        ],
+        "socket_offset": [
+          -0.0025048905048035914,
+          0.0011148506503518832,
+          0.0
+        ]
+      },
+      "succeed": true,
+      "steps": 90,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.008948049261224035,
+        "lateral_m": 0.0001425707418314284,
+        "tilt_rad": 0.0015876000891526932,
+        "yaw_rad": 0.0003056703886359639,
+        "shaft_clear": true,
+        "tip_fixture": [
+          5.67344119496388e-05,
+          0.0001307961120488392,
+          -0.008948049261224035
+        ]
+      },
+      "peak_force_N": 0.0
+    },
+    {
+      "seed": 230000001,
+      "randomization": {
+        "tip_offset": [
+          -0.0015216212274291202,
+          -0.002245150709016884,
+          0.0
+        ],
+        "orientation_offset": [
+          -0.008349752529397217,
+          0.002430989347371088,
+          0.0
+        ],
+        "socket_offset": [
+          0.0023878637704441204,
+          0.0008661734493667153,
+          0.0
+        ]
+      },
+      "succeed": true,
+      "steps": 93,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.008941549609585576,
+        "lateral_m": 0.00012936979504318794,
+        "tilt_rad": 0.00179274526653628,
+        "yaw_rad": 0.0005242153963280492,
+        "shaft_clear": true,
+        "tip_fixture": [
+          5.494025405825149e-05,
+          0.0001171243456909418,
+          -0.008941549609585576
+        ]
+      },
+      "peak_force_N": 0.0
+    },
+    {
+      "seed": 230000002,
+      "randomization": {
+        "tip_offset": [
+          0.0007469139557201164,
+          0.0043833000413915305,
+          0.0
+        ],
+        "orientation_offset": [
+          -0.01273441842984949,
+          0.00275633707822728,
+          0.0
+        ],
+        "socket_offset": [
+          0.0006858974552167631,
+          -0.002500603195069226,
+          0.0
+        ]
+      },
+      "succeed": true,
+      "steps": 94,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.008926560102340657,
+        "lateral_m": 0.00022663101843691533,
+        "tilt_rad": 0.0017269423047253092,
+        "yaw_rad": 0.0005147616803981932,
+        "shaft_clear": true,
+        "tip_fixture": [
+          0.0001784603307370391,
+          0.00013969083316732014,
+          -0.008926560102340657
+        ]
+      },
+      "peak_force_N": 0.0
+    },
+    {
+      "seed": 230000003,
+      "randomization": {
+        "tip_offset": [
+          0.002211335663813355,
+          0.0017526849373714134,
+          0.0
+        ],
+        "orientation_offset": [
+          -0.005383531128228923,
+          -0.004168987141850482,
+          0.0
+        ],
+        "socket_offset": [
+          -0.0020086655637489015,
+          -0.0025193697580833986,
+          0.0
+        ]
+      },
+      "succeed": true,
+      "steps": 92,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.009099309596438395,
+        "lateral_m": 3.9886773481392885e-05,
+        "tilt_rad": 0.0018162631896410054,
+        "yaw_rad": 0.0005446640895382213,
+        "shaft_clear": true,
+        "tip_fixture": [
+          1.3455422168785941e-05,
+          -3.754871919274598e-05,
+          -0.009099309596438395
+        ]
+      },
+      "peak_force_N": 0.0
+    },
+    {
+      "seed": 230000004,
+      "randomization": {
+        "tip_offset": [
+          0.0018067689572035747,
+          -0.0011720940862760794,
+          0.0
+        ],
+        "orientation_offset": [
+          0.017127630768477762,
+          -0.002504564813727352,
+          0.0
+        ],
+        "socket_offset": [
+          -0.002072816591884564,
+          0.002858142412223625,
+          0.0
+        ]
+      },
+      "succeed": true,
+      "steps": 90,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.008976728153988964,
+        "lateral_m": 0.0002140633607027099,
+        "tilt_rad": 0.0013738946882450697,
+        "yaw_rad": 0.000161235191238582,
+        "shaft_clear": true,
+        "tip_fixture": [
+          5.2355297295216354e-05,
+          0.00020756214789905214,
+          -0.008976728153988964
+        ]
+      },
+      "peak_force_N": 0.0
+    }
+  ],
+  "oracle_usage": "physical reward, termination and report only; no expert fallback",
+  "successes": 5,
+  "requested_episodes": 5,
+  "success_rate": 1.0,
+  "seconds": 19.608909589936957
+}

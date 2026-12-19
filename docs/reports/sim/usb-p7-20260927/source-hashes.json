@@ -1,0 +1,17 @@
+{
+  "scope": "Source fingerprints at archive time",
+  "files": {
+    "scripts/evaluate_usb_p7.py": "022ef617363e05a905559086b9a3956214c090919157edff8624103645dfdd1d",
+    "scripts/run_usb_p7.py": "e89e3d9a3ab93526f6ff422a8f6304ab621f33e03a16c9133eb20463851b342b",
+    "scripts/audit_usb_p7.py": "339ec6d67eaf0a0e79cede840dd435d621d65f449f32183094cdbc9d48611f98",
+    "scripts/plot_usb_p7.py": "c92b2685e2973c7f68e6008b5bfd1252087a8311b250af7c40650d3d0658dc21",
+    "scripts/prepare_usb_online_data.py": "5ed6d914191d38ebee04aeac14e1cef92d7b7c59d401c7ba81f2f824ef12134c",
+    "examples/experiments/usb_dual_online/config.py": "984501cf5771f96e3b6e2ddb005b0f720bc1c6f06f0e40ce46b752c02fa38286",
+    "serl_robot_infra/nubelax_sim/env.py": "fae628db2de01ad7ebbab7d7e2d27ad25d273e8610a21d7e06a5d42345dced1a",
+    "serl_robot_infra/nubelax_sim/dual_usb.py": "6b828857ec22d15fbdb7406eaf09cf336863afd8de90da3cc9aaf8daa02c47d2",
+    "serl_robot_infra/nubelax_sim/usb_online.py": "c435d9f144d1c4a55092c4f4bd575422e529bcb18cd44e1f89e823fab6c5ad71",
+    "serl_robot_infra/nubelax_sim/task.py": "7973f220c40f80dadc3839a950a3976ba5ab41327c89cdc506836ab54d407826",
+    "serl_robot_infra/nubelax_sim/usb_task.py": "4042c9202dd870271f93364e0b1a7163593c4111d44faf7e21616701623e360d",
+    "configs/sim_usb_dual.json": "a7f1536a8a553aa6e63c46a0d190f700a8ed83778d2a794db447fd26a5b59c8c"
+  }
+}

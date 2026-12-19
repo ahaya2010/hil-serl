@@ -1,0 +1,19 @@
+{
+  "bc_checkpoint": "runs/luoshi_hil/insertion-v5/experiments/bc-nll512-history1-20261124-144929/training/checkpoints/step_00001000",
+  "critic_checkpoint": "runs/luoshi_hil/insertion-v5/experiments/critic-shared-nll512-20261124-150705/checkpoints/step_00020000",
+  "reward_acceptance": "runs/luoshi_hil/insertion-v5/experiments/sac-currentframe-20261119/operator-reward-acceptance.json",
+  "demo_prefixes": "runs/luoshi_hil/insertion-v5/experiments/sac-currentframe-20261119/visual-prefixes/prefixes.json",
+  "output": "runs/luoshi_hil/insertion-v5/experiments/sac-online-critic20k-bc1000-lr1e6-h18-20261125",
+  "actor_lr": 0.000001,
+  "critic_lr": 0.000001,
+  "temperature_lr": 0.0003,
+  "target_entropy": -18.0,
+  "temperature_init": 0.01,
+  "updates": 10000,
+  "batch_size": 256,
+  "cta_ratio": 2,
+  "discount": 0.98,
+  "publish_period": 50,
+  "online_block_steps": 50,
+  "online_block_episodes": 10
+}

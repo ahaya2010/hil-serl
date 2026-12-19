@@ -1,0 +1,17 @@
+2026-09-23 18:33:58.362318: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1790159638.370639 3440617 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1790159638.373221 3440617 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1790159638.379714 3440617 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1790159638.379730 3440617 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1790159638.379732 3440617 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1790159638.379733 3440617 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+test_committed_replay_hash_is_required (test_sim_online.OnlineTests) ... ok
+test_resume_earns_only_new_updates (test_sim_online.OnlineTests) ... ok
+test_resume_rejects_changed_training_semantics_and_cursors (test_sim_online.OnlineTests) ... ok
+test_warmup_uses_real_transition_count (test_sim_online.OnlineTests) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK

@@ -1,0 +1,15 @@
+{
+  "schema": "preheld-hil-v1",
+  "backend": "synthetic",
+  "task": "insert",
+  "task_version": "synthetic-plumbing-only-v1",
+  "policy_hz": 20,
+  "max_episode_seconds": 2,
+  "cameras": {"wrist_1": {}, "wrist_2": {}, "side_policy": {}},
+  "hold_button_index": 1,
+  "stop_button_index": 0,
+  "save_raw": false,
+  "output_dir": "../../runs/hil_preheld/synthetic/episodes",
+  "training": {"batch_size": 4, "replay_buffer_capacity": 200, "training_starts": 4,
+               "checkpoint_period": 5, "encoder_type": "resnet-pretrained"}
+}

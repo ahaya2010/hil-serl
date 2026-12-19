@@ -1,0 +1,89 @@
+{
+  "repository": "https://github.com/RokaeRobot/rokae_ros2",
+  "commit": "d6a508c38513d4c39b2f10f14275d0e26df7fb43",
+  "license": "Apache-2.0",
+  "variant": "AR5-5_07L/R-W4C4A2",
+  "hardware_variant_unverified": "AR5-5_0.7L/R-W4C1C5",
+  "files": {
+    "LICENSE": {
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    "README.md": {
+      "bytes": 2351,
+      "sha256": "1363b4b5255539621d7bf35558d9286424603f35f7fd84ae4e0885a4f7eccb2a"
+    },
+    "rokae_description/meshes/AR5-5_07L-W4C4A2/visual/AR5-5_07L-W4C4A2_base.stl": {
+      "bytes": 536084,
+      "sha256": "8353ab853fb0855cdcf4b9718057a64a04d3d184320403d2881d9f979f25634a"
+    },
+    "rokae_description/meshes/AR5-5_07L-W4C4A2/visual/AR5-5_07L-W4C4A2_link1.stl": {
+      "bytes": 1041284,
+      "sha256": "4f9558775d32684ae66199a4217426922485b04365a89e5c3c11988f444be945"
+    },
+    "rokae_description/meshes/AR5-5_07L-W4C4A2/visual/AR5-5_07L-W4C4A2_link2.stl": {
+      "bytes": 2130484,
+      "sha256": "7ad609b658a84b964d487640d6fddde836d8d7cddec5682344fa1ff5ee6128bf"
+    },
+    "rokae_description/meshes/AR5-5_07L-W4C4A2/visual/AR5-5_07L-W4C4A2_link3.stl": {
+      "bytes": 917984,
+      "sha256": "691610ba9b02d74496da7702821e6cf4ae5d2975f935f17df899ed84c904fd33"
+    },
+    "rokae_description/meshes/AR5-5_07L-W4C4A2/visual/AR5-5_07L-W4C4A2_link4.stl": {
+      "bytes": 1440584,
+      "sha256": "105717aaa4f7e59cb349c3b1bc491305955820b80360de133ffc938423e30981"
+    },
+    "rokae_description/meshes/AR5-5_07L-W4C4A2/visual/AR5-5_07L-W4C4A2_link5.stl": {
+      "bytes": 2650784,
+      "sha256": "08356726ace5be1dc8e97e55380212745dac1ea027edc948f36dc6423b7298c0"
+    },
+    "rokae_description/meshes/AR5-5_07L-W4C4A2/visual/AR5-5_07L-W4C4A2_link6.stl": {
+      "bytes": 509784,
+      "sha256": "fe14c2aa45f77ad9cff50c5d163cddf4865e704971e7092d468040640e8088b9"
+    },
+    "rokae_description/meshes/AR5-5_07L-W4C4A2/visual/AR5-5_07L-W4C4A2_link7.stl": {
+      "bytes": 1976984,
+      "sha256": "0ebde0ca7c8ab54490036e91a211583547807985691c28bd1c84fac98f9ae78c"
+    },
+    "rokae_description/meshes/AR5-5_07R-W4C4A2/visual/AR5-5_07R-W4C4A2_base.stl": {
+      "bytes": 536084,
+      "sha256": "fccb5e85cbed32430d4cca938a72e89ee7af4ab672791b2871dbc641bf014205"
+    },
+    "rokae_description/meshes/AR5-5_07R-W4C4A2/visual/AR5-5_07R-W4C4A2_link1.stl": {
+      "bytes": 1041284,
+      "sha256": "053c88c9b1c47ab3388aaa15941d72c9e55d1cefcd4373bde5e00bb142757d5e"
+    },
+    "rokae_description/meshes/AR5-5_07R-W4C4A2/visual/AR5-5_07R-W4C4A2_link2.stl": {
+      "bytes": 2130484,
+      "sha256": "05e16b4cca0f3d646e3ec846980e5c186c12fff9ec7165950fdda5ee3e4bc5d2"
+    },
+    "rokae_description/meshes/AR5-5_07R-W4C4A2/visual/AR5-5_07R-W4C4A2_link3.stl": {
+      "bytes": 918784,
+      "sha256": "c31992b84ba11b99673dff636ed7946db3ea641ae713fa8b258993a1e3bed47f"
+    },
+    "rokae_description/meshes/AR5-5_07R-W4C4A2/visual/AR5-5_07R-W4C4A2_link4.stl": {
+      "bytes": 1439484,
+      "sha256": "4c479cc181e368685c1f0eaa3e11e1d67b980128d69f2f9730b01efff8614ab0"
+    },
+    "rokae_description/meshes/AR5-5_07R-W4C4A2/visual/AR5-5_07R-W4C4A2_link5.stl": {
+      "bytes": 2652684,
+      "sha256": "2c0427c56fdec7b27c90c98cb0f5b02a7dc7e29ed929704f93d1f7ac5f2dd633"
+    },
+    "rokae_description/meshes/AR5-5_07R-W4C4A2/visual/AR5-5_07R-W4C4A2_link6.stl": {
+      "bytes": 511484,
+      "sha256": "2ce67a0978edac8e21dee70d9b1d32295ea9462bd5b2e948378474dda224d50d"
+    },
+    "rokae_description/meshes/AR5-5_07R-W4C4A2/visual/AR5-5_07R-W4C4A2_link7.stl": {
+      "bytes": 1984384,
+      "sha256": "5d97ed78145fd542ab663aaa21bac701bb9441b20b1f461f97e5e1915825ded2"
+    },
+    "rokae_description/urdf/AR5-5_07L-W4C4A2.urdf.xacro": {
+      "bytes": 12244,
+      "sha256": "06e634d76343018a156b694d3ff14feb5fe0295d6fdccbf1674b9d346d3e08ad"
+    },
+    "rokae_description/urdf/AR5-5_07R-W4C4A2.urdf.xacro": {
+      "bytes": 12802,
+      "sha256": "d6abb972226fa133c52d93e10a4f3ad0e1c383df647e8348d764947f43c4fe70"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "fr3-tabletop-pick-v1",
+  "approach": "local_image_servo",
+  "local_servo": {"reference_capture": null, "jacobian_validation": null, "orientation_fixed": true},
+  "target": {"description": "mineral water bottle", "contains_water": null, "orientation": null},
+  "cameras": {"wrist_1": "d405", "side_policy": "zed_left", "side_classifier": "zed_left"},
+  "image_rois_xyxy": {},
+  "receipt_pairing": {"max_skew_ms": 75, "minimum_pair_fraction": 0.8, "geometry_qualified": false},
+  "calibration": {"id": null, "base_T_zed_left": null, "EE_T_d405": null, "EE_T_TCP": null},
+  "workspace": {"minimum_m": null, "maximum_m": null},
+  "gripper": {"open_width_m": null, "force_n": null, "speed_m_s": null},
+  "success_candidates": {"lift_m": 0.03, "hold_s": 2.0},
+  "onsite": {"zed_fixed": false, "payload_status": "unverified", "stop_behavior_verified": false},
+  "motion_available": false
+}

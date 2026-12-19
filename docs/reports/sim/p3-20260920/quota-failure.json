@@ -1,0 +1,18 @@
+{
+  "status": "failed",
+  "failure": "Quota not met within max-attempts, or infrastructure errors recorded",
+  "counts": {
+    "success": 1
+  },
+  "quotas": {
+    "success": 1,
+    "side_stuck": 5,
+    "orientation": 5,
+    "shallow": 5,
+    "outside": 5,
+    "timeout": 5,
+    "over_force": 5
+  },
+  "attempts": 1,
+  "observed_process_exit_code": 1
+}

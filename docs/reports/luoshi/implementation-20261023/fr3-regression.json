@@ -1,0 +1,12 @@
+{
+  "synthetic": true,
+  "hardware_opened": false,
+  "collection_export_passed": true,
+  "training_requested": true,
+  "bc_updates": 2,
+  "sac_updates": 3,
+  "online_transitions": 24,
+  "correction_transitions": 9,
+  "actor_learner_passed": true,
+  "applied_policy_updates": 1
+}

@@ -59,7 +59,8 @@ class BCAgent(flax.struct.PyTreeNode):
                 batch_actions = batch["actions"]
             log_probs = dist.log_prob(batch_actions)
             mse = ((pi_actions - batch_actions) ** 2).sum(-1)
-            actor_loss = -(log_probs).mean()
+            actor_loss = (mse.mean() if self.config.get('loss', 'nll') == 'mse'
+                          else -(log_probs).mean())
 
             return actor_loss, {
                 "actor_loss": actor_loss,
@@ -146,8 +147,17 @@ class BCAgent(flax.struct.PyTreeNode):
         # Optimizer
         learning_rate: float = 3e-4,
         augmentation_function: Optional[callable] = None,
+        proprioception: Optional[dict] = None,
+        loss: str = 'nll',
+        framewise_history: bool = False,
     ):
-        if encoder_type == "resnet":
+        if loss not in ('nll', 'mse'):
+            raise ValueError('BC loss must be nll or mse')
+        if encoder_type == "small-cnn":
+            from serl_launcher.vision.small_cnn import SmallSpatialEncoder
+            encoders = {image_key: SmallSpatialEncoder(name=f'encoder_{image_key}')
+                        for image_key in image_keys}
+        elif encoder_type == "resnet":
             from serl_launcher.vision.resnet_v1 import resnetv1_configs
 
             encoders = {
@@ -182,11 +192,16 @@ class BCAgent(flax.struct.PyTreeNode):
         else:
             raise NotImplementedError(f"Unknown encoder type: {encoder_type}")
 
+        from serl_launcher.utils.proprioception import proprioception_parameters
+        proprio_mean, proprio_scale = proprioception_parameters(proprioception)
         encoder_def = EncodingWrapper(
             encoder=encoders,
             use_proprio=use_proprio,
             enable_stacking=True,
             image_keys=image_keys,
+            proprio_mean=proprio_mean,
+            proprio_scale=proprio_scale,
+            framewise_history=framewise_history,
         )
 
         network_kwargs["activate_final"] = True
@@ -218,6 +233,7 @@ class BCAgent(flax.struct.PyTreeNode):
             image_keys=image_keys,
             augmentation_function=augmentation_function,
             tanh_squash_distribution=policy_kwargs["tanh_squash_distribution"],
+            loss=loss,
         )
 
         agent = cls(state, config)

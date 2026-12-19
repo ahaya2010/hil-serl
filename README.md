@@ -12,6 +12,10 @@
 
 HIL-SERL provides a set of libraries, env wrappers, and examples to train RL policies using a combination of demonstrations and human corrections to perform robotic manipulation tasks with near-perfect success rates. The following sections describe how to use HIL-SERL. We will illustrate the usage with examples.
 
+本工作区的 FR3 预夹持插入/拔出流程见 [现场操作手册](docs/1019-preheld-hil-runbook.md)：包含三视角遥操作采集、人工成功标签、数据检查、在线接管/交还、训练与独立评估。启动入口为 `scripts/hil_preheld.py`；硬件准备状态与离线软件验收分开记录。
+
+珞石 AR-5 双臂入口为 `scripts/luoshi_hil.py`，见 [操作手册](docs/luoshi-ar5-runbook.md) 和 [AG-165-90 夹爪说明](docs/luoshi-ag16590.md)：支持预夹持任务的双臂遥操、采集、接管、两类 buffer、训练恢复和独立评估。无设备验收与实机验收分开记录；现场标定、夹爪精确型号协议及接线仍须核对。[迁移计划](docs/luoshi-ar5-migration-plan-20261023.md) 保留仿真模型和预训练等后续工作。
+
 🎬: [HIL-SERL video](https://www.youtube.com/watch?v=GuD_-zhJgbs)
 
 **Table of Contents**

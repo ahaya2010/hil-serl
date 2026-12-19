@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "synthetic": true,
+  "hardware_opened": false,
+  "scope": "20 Hz synthetic environment, journal, takeover and paired replay; no network/training/raw cameras",
+  "requested_active_seconds": 1800.0,
+  "contract_sha256": "525bc77eeb6a67a2440350d2958d1adeeedb12ae8bf4ffe97a8c7102cdc9533f",
+  "wall_seconds": 1873.8526943110046,
+  "active_seconds": 1804.7962308799972,
+  "transitions": 36000,
+  "correction_transitions": 15480,
+  "episodes": 180,
+  "takeovers": 3600,
+  "writer_queue_high_water": 1,
+  "peak_rss_mib": 270.95703125,
+  "interval_ms": {
+    "min": 50.017552,
+    "p50": 50.081102,
+    "p95": 50.2229678,
+    "p99": 51.13627169000001,
+    "max": 60.171542
+  },
+  "dispatch_ms": {
+    "p50": 0.07404,
+    "p95": 0.35537564999999993,
+    "p99": 0.9661892000000023,
+    "max": 6.823618
+  },
+  "buffer_audit": {
+    "status": "passed",
+    "commits": 180,
+    "last_step": 35999,
+    "online_transitions": 36000,
+    "correction_transitions": 15480,
+    "ignored_uncommitted_files": []
+  }
+}

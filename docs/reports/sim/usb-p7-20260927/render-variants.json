@@ -1,0 +1,196 @@
+{
+  "scope": "Post-hoc pixel-level diagnostic; evaluation models, trajectories and scores unchanged",
+  "affected_seeds": 12,
+  "all_variants_recaptured": false,
+  "records": [
+    {
+      "seed": 600000009,
+      "attempts": 6,
+      "expected_hashes": [
+        "041cc41d8abb8ecf6d583b437362bcb22bfbbf9c91aa883a705c4a71502d10e3",
+        "09272ba91146ea3c07380cf88e82f808dff036af4f8bc8851b8dc5de6704769c"
+      ],
+      "matched_hashes": [
+        "041cc41d8abb8ecf6d583b437362bcb22bfbbf9c91aa883a705c4a71502d10e3",
+        "09272ba91146ea3c07380cf88e82f808dff036af4f8bc8851b8dc5de6704769c"
+      ],
+      "all_original_variants_recaptured": true,
+      "qpos_exact": true,
+      "changed_pixels": 2,
+      "max_channel_difference": 1
+    },
+    {
+      "seed": 600000017,
+      "attempts": 60,
+      "expected_hashes": [
+        "4f731291498280a0a6fada754f48b3c36abba71f5343316c5a84b791e993e1a9",
+        "860c136a03d11f332297ca3d84829d35733d865e3edaf84413561e72e4bccc60"
+      ],
+      "matched_hashes": [
+        "860c136a03d11f332297ca3d84829d35733d865e3edaf84413561e72e4bccc60"
+      ],
+      "all_original_variants_recaptured": false,
+      "qpos_exact": true,
+      "changed_pixels": null,
+      "max_channel_difference": null
+    },
+    {
+      "seed": 600000019,
+      "attempts": 2,
+      "expected_hashes": [
+        "49ea5c131be3c1b48e32fea21cc8bf4a133b13d91049895ba243aba91994730d",
+        "c38f1d7da0f0f2e23f2719abbf71a70603848d79424ee8a6cc819180e2c415a7"
+      ],
+      "matched_hashes": [
+        "49ea5c131be3c1b48e32fea21cc8bf4a133b13d91049895ba243aba91994730d",
+        "c38f1d7da0f0f2e23f2719abbf71a70603848d79424ee8a6cc819180e2c415a7"
+      ],
+      "all_original_variants_recaptured": true,
+      "qpos_exact": true,
+      "changed_pixels": 2,
+      "max_channel_difference": 1
+    },
+    {
+      "seed": 600000037,
+      "attempts": 5,
+      "expected_hashes": [
+        "2116a1cc883159791644de79822e21a98ad1f0af49c99d6207f859ae2bde14e9",
+        "d249c25d2099d253933d14dd284c3b3f758a6d0263a915004198ebf07aac44b0"
+      ],
+      "matched_hashes": [
+        "2116a1cc883159791644de79822e21a98ad1f0af49c99d6207f859ae2bde14e9",
+        "d249c25d2099d253933d14dd284c3b3f758a6d0263a915004198ebf07aac44b0"
+      ],
+      "all_original_variants_recaptured": true,
+      "qpos_exact": true,
+      "changed_pixels": 1,
+      "max_channel_difference": 1
+    },
+    {
+      "seed": 600000051,
+      "attempts": 2,
+      "expected_hashes": [
+        "2fbd262a095c9da05fba80cbc258ca5c6b4f67b1af2a69d6dccd1765beef9df4",
+        "4ac2e0daac80cb3c5de78810d78b8bcb900343416cfd6bea3c209da0ce96e9f4"
+      ],
+      "matched_hashes": [
+        "2fbd262a095c9da05fba80cbc258ca5c6b4f67b1af2a69d6dccd1765beef9df4",
+        "4ac2e0daac80cb3c5de78810d78b8bcb900343416cfd6bea3c209da0ce96e9f4"
+      ],
+      "all_original_variants_recaptured": true,
+      "qpos_exact": true,
+      "changed_pixels": 1,
+      "max_channel_difference": 1
+    },
+    {
+      "seed": 600000057,
+      "attempts": 15,
+      "expected_hashes": [
+        "0dde2fd73e06f140d24729036def54844eeeb955604a1da69532362a1ef5f5e9",
+        "4e31d84dd345c1d1159da9827957ce6d2ce0d23b0609c42468922ee3224adc63"
+      ],
+      "matched_hashes": [
+        "0dde2fd73e06f140d24729036def54844eeeb955604a1da69532362a1ef5f5e9",
+        "4e31d84dd345c1d1159da9827957ce6d2ce0d23b0609c42468922ee3224adc63"
+      ],
+      "all_original_variants_recaptured": true,
+      "qpos_exact": true,
+      "changed_pixels": 1,
+      "max_channel_difference": 1
+    },
+    {
+      "seed": 600000061,
+      "attempts": 3,
+      "expected_hashes": [
+        "728e93219c8bfbded9d9e21ca51a07b0038e50e56ea548c62a5e9d59f007443b",
+        "7ebd2aeb0e79f37afbc1173a1d3c540343af7a3f16122cfbe2bcd22f17f92fb1"
+      ],
+      "matched_hashes": [
+        "728e93219c8bfbded9d9e21ca51a07b0038e50e56ea548c62a5e9d59f007443b",
+        "7ebd2aeb0e79f37afbc1173a1d3c540343af7a3f16122cfbe2bcd22f17f92fb1"
+      ],
+      "all_original_variants_recaptured": true,
+      "qpos_exact": true,
+      "changed_pixels": 1,
+      "max_channel_difference": 1
+    },
+    {
+      "seed": 600000067,
+      "attempts": 60,
+      "expected_hashes": [
+        "38f0d95858b2a11b85bff37dd2c14298144e5082588a373673fde3a52e4658ba",
+        "af9e712a13ecda8c41c7ebff8cc9d6edc28607cd743d11eb798aeec69df173f0"
+      ],
+      "matched_hashes": [
+        "38f0d95858b2a11b85bff37dd2c14298144e5082588a373673fde3a52e4658ba"
+      ],
+      "all_original_variants_recaptured": false,
+      "qpos_exact": true,
+      "changed_pixels": null,
+      "max_channel_difference": null
+    },
+    {
+      "seed": 600000073,
+      "attempts": 60,
+      "expected_hashes": [
+        "6a7047e77ccea11250506331d536f5263eb3a99bebd53fe958fe325209a497ac",
+        "b523b6be4f36bf5c4add843849381556dee59f0f13b196254a520acadf89f382"
+      ],
+      "matched_hashes": [
+        "6a7047e77ccea11250506331d536f5263eb3a99bebd53fe958fe325209a497ac"
+      ],
+      "all_original_variants_recaptured": false,
+      "qpos_exact": true,
+      "changed_pixels": null,
+      "max_channel_difference": null
+    },
+    {
+      "seed": 600000091,
+      "attempts": 2,
+      "expected_hashes": [
+        "344377c9d38130c80559100d812b5e554c866b2459c233fc2a5679e4484696e0",
+        "a2275b230267d0a343983b87327cc4092e01a7461033d9df580512659760c002"
+      ],
+      "matched_hashes": [
+        "344377c9d38130c80559100d812b5e554c866b2459c233fc2a5679e4484696e0",
+        "a2275b230267d0a343983b87327cc4092e01a7461033d9df580512659760c002"
+      ],
+      "all_original_variants_recaptured": true,
+      "qpos_exact": true,
+      "changed_pixels": 2,
+      "max_channel_difference": 1
+    },
+    {
+      "seed": 600000093,
+      "attempts": 2,
+      "expected_hashes": [
+        "ba898bcf284203f521be73adcfec8c50a1554f886f26584f76edaec59f8851e4",
+        "e1bbadec7fa03eebd5751841c5ca78b467813222a0bd65ea82a2b996a2d5640f"
+      ],
+      "matched_hashes": [
+        "ba898bcf284203f521be73adcfec8c50a1554f886f26584f76edaec59f8851e4",
+        "e1bbadec7fa03eebd5751841c5ca78b467813222a0bd65ea82a2b996a2d5640f"
+      ],
+      "all_original_variants_recaptured": true,
+      "qpos_exact": true,
+      "changed_pixels": 2,
+      "max_channel_difference": 1
+    },
+    {
+      "seed": 600000099,
+      "attempts": 2,
+      "expected_hashes": [
+        "7429c4449d1e116175c118cab33dc529cdcfb902dd602e5b8064d3af1fd596a6",
+        "d213bfeb38afeb8bcd18bc1671e37439ff4f9caa8080f01003d69f44f1d20f4f"
+      ],
+      "matched_hashes": [
+        "7429c4449d1e116175c118cab33dc529cdcfb902dd602e5b8064d3af1fd596a6",
+        "d213bfeb38afeb8bcd18bc1671e37439ff4f9caa8080f01003d69f44f1d20f4f"
+      ],
+      "all_original_variants_recaptured": true,
+      "qpos_exact": true,
+      "changed_pixels": 1,
+      "max_channel_difference": 1
+    }
+  ]
+}

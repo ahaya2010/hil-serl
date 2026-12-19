@@ -124,6 +124,9 @@ class Policy(nn.Module):
     std_max: Optional[float] = 10.0
     tanh_squash_distribution: bool = False
     fixed_std: Optional[jnp.ndarray] = None
+    # A BC mean already lives in action coordinates. Preserve its bounded mode
+    # when transferring to a tanh Gaussian, instead of applying tanh twice.
+    mean_in_action_space: bool = False
 
     @nn.compact
     def __call__(
@@ -164,6 +167,8 @@ class Policy(nn.Module):
         stds = jnp.clip(stds, self.std_min, self.std_max) * jnp.sqrt(temperature)
 
         if self.tanh_squash_distribution and not non_squash_distribution:
+            if self.mean_in_action_space:
+                means = jnp.arctanh(jnp.clip(means, -1 + 1e-6, 1 - 1e-6))
             distribution = TanhMultivariateNormalDiag(
                 loc=means,
                 scale_diag=stds,
@@ -194,21 +199,13 @@ class TanhMultivariateNormalDiag(distrax.Transformed):
 
         if not (low is None or high is None):
 
-            def rescale_from_tanh(x):
-                x = (x + 1) / 2  # (-1, 1) => (0, 1)
-                return x * (high - low) + low
-
-            def forward_log_det_jacobian(x):
-                high_ = jnp.broadcast_to(high, x.shape)
-                low_ = jnp.broadcast_to(low, x.shape)
-                return jnp.sum(jnp.log(0.5 * (high_ - low_)), -1)
-
             layers.append(
-                distrax.Lambda(
-                    rescale_from_tanh,
-                    forward_log_det_jacobian=forward_log_det_jacobian,
-                    event_ndims_in=1,
-                    event_ndims_out=1,
+                distrax.Block(
+                    distrax.ScalarAffine(
+                        shift=(high + low) / 2,
+                        scale=(high - low) / 2,
+                    ),
+                    1,
                 )
             )
 

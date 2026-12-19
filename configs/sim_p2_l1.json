@@ -1,0 +1,163 @@
+{
+  "version": "fr3-cylinder-l1-v1",
+  "scope": "P2 frozen simulation debug task; hardware remains unconfirmed",
+  "timestep": 0.001,
+  "substeps": 50,
+  "hole_center": [
+    0.5,
+    0.0,
+    0.2
+  ],
+  "hole_radius": 0.0055,
+  "hole_depth": 0.03,
+  "wall_segments": 24,
+  "peg_radius": 0.005,
+  "peg_length": 0.02,
+  "fixture_mass": 0.2,
+  "peg_mass": 0.012,
+  "gripper_width": 0.01,
+  "initial_tip_clearance": 0.02,
+  "action_scale": [
+    0.002,
+    0.002,
+    0.002,
+    0.02,
+    0.02,
+    0.02
+  ],
+  "workspace_low": [
+    -0.1,
+    -0.1,
+    0.001
+  ],
+  "workspace_high": [
+    0.1,
+    0.1,
+    0.2
+  ],
+  "stiffness": [
+    2000,
+    2000,
+    2000,
+    100,
+    100,
+    100
+  ],
+  "damping": [
+    90,
+    90,
+    90,
+    15,
+    15,
+    15
+  ],
+  "nullspace_stiffness": 5,
+  "nullspace_damping": 2,
+  "reference_translation_limit": 0.005,
+  "reference_rotation_limit": 0.05,
+  "torque_limits": [
+    87,
+    87,
+    87,
+    87,
+    12,
+    12,
+    12
+  ],
+  "torque_rate_limits": [
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000
+  ],
+  "force_limit": 10.0,
+  "joint_frictionloss": 0.05,
+  "friction": [
+    0.4,
+    0.005,
+    0.0001
+  ],
+  "camera_keys": {
+    "wrist_1": "tool-mounted close view",
+    "wrist_2": "fixed oblique global view"
+  },
+  "workspace_frame": "fixture; pose specified by hole_center and fixture_quaternion_xyzw",
+  "contact_solref": [
+    0.01,
+    1
+  ],
+  "contact_solimp": [
+    0.9,
+    0.95,
+    0.001
+  ],
+  "schema": "fr3-preheld-v1",
+  "calibration_id": "sim-fr3-camera-v1",
+  "fixture_quaternion_xyzw": [
+    0,
+    0,
+    0,
+    1
+  ],
+  "max_episode_steps": 200,
+  "cameras": {
+    "wrist_1": {
+      "parent": "tool",
+      "position": [
+        0.045,
+        -0.065,
+        0.01
+      ],
+      "target": [
+        0,
+        0,
+        0.075
+      ],
+      "fovy_deg": 55,
+      "resolution": [
+        128,
+        128
+      ],
+      "crop": null,
+      "color": "RGB",
+      "fps": 20
+    },
+    "wrist_2": {
+      "parent": "world",
+      "position": [
+        1.0,
+        -0.85,
+        0.8
+      ],
+      "target": [
+        0.3,
+        0,
+        0.3
+      ],
+      "fovy_deg": 48,
+      "resolution": [
+        128,
+        128
+      ],
+      "crop": null,
+      "color": "RGB",
+      "fps": 20
+    }
+  },
+  "task": {
+    "success_depth_m": 0.015,
+    "success_lateral_m": 0.0002,
+    "success_tilt_rad": 0.017453292519943295,
+    "hold_s": 0.2,
+    "stall_force_N": 2.0,
+    "stall_window_s": 1.0,
+    "stall_progress_m": 0.0002,
+    "penetration_tolerance_m": 0.0001,
+    "reset_xy_m": 0.001,
+    "reset_tilt_rad": 0.017453292519943295,
+    "difficulty": "L1"
+  }
+}

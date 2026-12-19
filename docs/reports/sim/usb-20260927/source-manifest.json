@@ -1,0 +1,21 @@
+{
+  "git_head": "2554c1a12000243f74dd4ddbb89894bee6b0ba5e",
+  "scope": "Hashes of USB task sources and affected integration files in the existing workspace",
+  "files": {
+    "configs/sim_usb_insertion.json": "10bd3bcae5c25192ae5e535ea39caa68135134f4f8b252aa71b30f13e4d03636",
+    "examples/experiments/usb_sim/config.py": "95b71d1ae2ca48ae22964fcfd72693513e1bd9f2d5033af8733328baa54aadb0",
+    "examples/experiments/mappings.py": "44d3ee55bb1ae5ef083367f6d1c6e0c659bb592cc1f9ba4d0d97e675f63010f8",
+    "examples/train_bc.py": "4d87292f70715fbabc5015e625b5ffbbbbbc6346da22c01d2f6e3eb6c79f2bb7",
+    "scripts/collect_usb_demos.py": "0de2c6d8a0acb3d38f36c6fc4e09eaa2c0dea8a4d32142549a6c5f9e2a7d7b78",
+    "scripts/run_usb_policy.py": "cf5d348a9be1a4d83b53c6c4d81f5dc47f11b2723f76f6e5b135b34105cf6057",
+    "serl_launcher/serl_launcher/agents/continuous/bc.py": "61e552842c862d0b6d941ccad8515ff1dfa171cdaa397bc3268347b3a2bb63fd",
+    "serl_launcher/serl_launcher/utils/launcher.py": "5732a4214f248300998464a55326464898ffbdde47ba59f3a772c47bf42c0ac8",
+    "serl_launcher/serl_launcher/vision/small_cnn.py": "fa2696d728debec0ab6e11ef02a5013447f677107efdbcf862cb69d38062aa9e",
+    "serl_robot_infra/nubelax_sim/usb_task.py": "4042c9202dd870271f93364e0b1a7163593c4111d44faf7e21616701623e360d",
+    "serl_robot_infra/nubelax_sim/usb_viewer.py": "5670f54c9ce65d3082a50e59228acb95c41f6f8171a0277e955197831a3ba04a",
+    "serl_robot_infra/nubelax_sim/task.py": "7973f220c40f80dadc3839a950a3976ba5ab41327c89cdc506836ab54d407826",
+    "serl_robot_infra/nubelax_sim/intervention.py": "9b71d78e4747741e6e81242b981312c7ed410aaf1cce5b02fc42017f5cc98867",
+    "serl_robot_infra/nubelax_sim/scene.py": "f448a808ee4d6e6c0ef61583c76af100e53f5a23b3d28602ae468e60c5ebdbfe",
+    "tests/test_usb_task.py": "895be969c492697127d9e39db770e5c83a352b75704b3114cfcb46b72cce22ac"
+  }
+}

@@ -1,0 +1,611 @@
+{
+  "timestamp_utc": "2026-09-20T09:41:37.332472+00:00",
+  "root": "/home/operator/Workspace/vla/hil-serl",
+  "hostname": "ldxh-Dell-Pro-Max-Tower-T2-FCT2250",
+  "uid": 1001,
+  "mount_namespace": "mnt:[4026531832]",
+  "status": "passed",
+  "probes": [
+    {
+      "command": [
+        "bash",
+        "--noprofile",
+        "--norc",
+        "-c",
+        "pwd"
+      ],
+      "returncode": 0,
+      "stdout": "/tmp",
+      "stderr": "",
+      "seconds": 0.0022
+    },
+    {
+      "command": [
+        "bash",
+        "-lc",
+        "pwd"
+      ],
+      "returncode": 0,
+      "stdout": "/home/operator/Workspace/vla/hil-serl",
+      "stderr": "",
+      "seconds": 0.0071
+    },
+    {
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "2554c1a12000243f74dd4ddbb89894bee6b0ba5e",
+      "stderr": "",
+      "seconds": 0.0021
+    },
+    {
+      "command": [
+        "git",
+        "status",
+        "--short",
+        "--untracked-files=normal"
+      ],
+      "returncode": 0,
+      "stdout": "M docs/stage3-preflight-20260910.md\n M examples/train_bc.py\n M examples/train_hgdagger.py\n M examples/train_reward_classifier.py\n M examples/train_rlpd.py\n M scripts/reproduce_stage2.sh\n M scripts/verify_stage1.py\n M scripts/verify_stage2.py\n M serl_launcher/serl_launcher/common/common.py\n M serl_launcher/serl_launcher/data/dataset.py\n M serl_launcher/serl_launcher/networks/actor_critic_nets.py\n M serl_launcher/serl_launcher/networks/reward_classifier.py\n M serl_launcher/serl_launcher/utils/train_utils.py\n M serl_launcher/serl_launcher/vision/data_augmentations.py\n M serl_launcher/serl_launcher/wrappers/chunking.py\n M serl_launcher/serl_launcher/wrappers/remap.py\n?? .gitignore\n?? configs/\n?? docs/local-simulation-plan-20260920.md\n?? docs/reports/sim/\n?? environment/README-local.md\n?? environment/conda-local-linux-64.explicit.txt\n?? environment/constraints-local-candidate.txt\n?? environment/requirements-local.in\n?? environment/requirements-local.lock.txt\n?? scripts/reproduce_local_p0.sh\n?? serl_launcher/serl_launcher/utils/tensorflow_utils.py",
+      "stderr": "",
+      "seconds": 0.0027
+    },
+    {
+      "command": [
+        "findmnt",
+        "-T",
+        "/home/operator/Workspace/vla/hil-serl",
+        "-o",
+        "TARGET,SOURCE,FSTYPE,OPTIONS"
+      ],
+      "returncode": 0,
+      "stdout": "TARGET SOURCE    FSTYPE OPTIONS\n/      /dev/sda3 ext4   rw,relatime",
+      "stderr": "",
+      "seconds": 0.0027
+    },
+    {
+      "command": [
+        "df",
+        "-h",
+        "/home/operator/Workspace/vla/hil-serl",
+        "/tmp"
+      ],
+      "returncode": 0,
+      "stdout": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/sda3       1.2T   89G  1.1T   8% /\n/dev/sda3       1.2T   89G  1.1T   8% /",
+      "stderr": "",
+      "seconds": 0.0024
+    },
+    {
+      "command": [
+        "dmesg",
+        "--level=err,warn"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "dmesg: read kernel buffer failed: Operation not permitted",
+      "seconds": 0.763
+    }
+  ],
+  "filesystem": [
+    {
+      "path": "environment",
+      "entries": [
+        "README-local.md",
+        "README.md",
+        "conda-local-linux-64.explicit.txt",
+        "constraints-local-candidate.txt",
+        "constraints-server.txt",
+        "requirements-local.in",
+        "requirements-local.lock.txt",
+        "requirements-server.lock.txt"
+      ],
+      "mode": "drwxrwxr-x",
+      "uid": 1001,
+      "read_write_fsync": true,
+      "seconds": 0.029
+    },
+    {
+      "path": "docs/reports",
+      "entries": [
+        "sim",
+        "stage1-20260910.json",
+        "stage1-20260910.log",
+        "stage2",
+        "stage2-baseline-regression-20260910.json",
+        "stage2-baseline-regression-20260910.log",
+        "stage2-integration-20260910.json",
+        "stage2-unit-20260910.log"
+      ],
+      "mode": "drwxrwxr-x",
+      "uid": 1001,
+      "read_write_fsync": true,
+      "seconds": 0.0312
+    },
+    {
+      "path": "docs/reports/stage2",
+      "entries": [
+        ".gitignore",
+        "README.md",
+        "clean-20260910T040502Z",
+        "original-files.sha256",
+        "original-readability.log",
+        "recheck-20260910T031217Z-7Iba"
+      ],
+      "mode": "drwxrwxr-x",
+      "uid": 1001,
+      "read_write_fsync": true,
+      "seconds": 0.0311
+    }
+  ],
+  "source_sha256": {
+    "environment/conda-local-linux-64.explicit.txt": "c95443c64a18025076ca4f9f3cee32d3ccb9ae9d9d82d4550da601522027308c",
+    "environment/constraints-local-candidate.txt": "3fa78848ab6086f31af5f2da4a7a8d09675d6a9db835cbfe088ad9bfcb3701f5",
+    "environment/constraints-server.txt": "ba6a56abd2f9b9c1205704fad1b79a6af75494e8948a427f534bf30138189c9a",
+    "environment/requirements-local.lock.txt": "9b482153df9aac2fce2c39e06f1b1ef9ca38dfea94d36faacf6e04021697c4ce",
+    "environment/requirements-server.lock.txt": "4888fd6233691d5a809fd4aa4a110e67678d67e93315b280da2daee98a402470",
+    "examples/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "examples/experiments/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "examples/experiments/config.py": "124d6a16424e17964ebef46eaf74ace1cf186367584e6b09ec06d929c1b8c2d0",
+    "examples/experiments/egg_flip/config.py": "f4b2a1e12977e24280cf9e84a51e614ba1970289beb63743e9b429bd82f5e6cc",
+    "examples/experiments/egg_flip/wrapper.py": "151158f7f3a11f12aec60e3e9180b2b9cea3fd74c0cdbde78e9179c37e1afe81",
+    "examples/experiments/mappings.py": "e8ef3ecc05b2e8aeb9718f05603996f036b4dc95aedb3fb629b3c467b4ec5d00",
+    "examples/experiments/nubelax_mock/__init__.py": "220b49341b58e5c07415f2e3780d761c46b10bee102b88f3cc04351a4d29f730",
+    "examples/experiments/nubelax_mock/config.py": "17da255e97b79fa541a105382a410b1ec294b1a2aa48b3c397c23bad01a9564a",
+    "examples/experiments/object_handover/config.py": "7e77ece980c6a6af7eec586c4a7f7714d40c944bcf7067864f4bc460d5a40d03",
+    "examples/experiments/object_handover/wrapper.py": "709483522c72e0f1ec4dffe167afaf37fb0b80b435caff568373a1c8a5d0a2d2",
+    "examples/experiments/ram_insertion/config.py": "f9759a28925246e6f66bc8a6654c3cf3394f852754e4ace80aa1dc60eb0bf642",
+    "examples/experiments/ram_insertion/wrapper.py": "4612c4f530b1dc3d2daf9b618e46ece5c39601e6b065fc6cb98cbcf3358d67a9",
+    "examples/experiments/usb_pickup_insertion/config.py": "6bea112b43ec2f81e356df5336975ad503ebe76d729959b200572d27a7aed109",
+    "examples/experiments/usb_pickup_insertion/wrapper.py": "727450cd897b55777165093422bc156834a6a7ab2d508f9ae121ad061c0e53a0",
+    "examples/record_demos.py": "3ff25b1f87e1e5b789b5b437396de9ff63540e9fa73d2983fa856706bc497448",
+    "examples/record_success_fail.py": "5537773f1362f66b6aff88e10ce535bac52e22f20aaeae98011add307f395b04",
+    "examples/train_bc.py": "8ee6b7de512ff434e366633d35266cf863eaca2684f346b5154dc05d0ce8a3d0",
+    "examples/train_hgdagger.py": "a22e4d58334ffd14709fc8f8701e1bc50fc7beee81744a7716b7e3a5901d16de",
+    "examples/train_reward_classifier.py": "5b596bd5b06b46cc82e30ecdb22e519b53c7e733d3e7c38726c1c5a7a2adf1d7",
+    "examples/train_rlpd.py": "d083786b771d4ec8f91f0406cecd45a427bf3de453914d528ed19519ba760b59",
+    "scripts/audit_stage2.py": "05a7bd081116b507797ef36c2fc8665428ea7a3f08630e07856880b122a37cf7",
+    "scripts/reproduce_local_p0.sh": "a85210a861b4c238962c04a3e01f988f13acb2602fecfd9398b47bc5ec5d93e3",
+    "scripts/reproduce_stage2.sh": "181c98488baf103b8bcb10ed0fa6f36a64c76d20cae0041f58422b5492a3a760",
+    "scripts/verify_stage1.py": "754d7b793ab7ec64408cb2d13d234c08066b50ca56fbc06145bf9beecf2dd82d",
+    "scripts/verify_stage2.py": "1b35a696b4481cd2d73d6b3b0e058afcd90f89b40ba8a24177144713d1c40dd7",
+    "serl_launcher/serl_launcher/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "serl_launcher/serl_launcher/agents/__init__.py": "98d26e8444481af5001e0a8559974f7e650b555e8e8dc6490d431ab1b308120a",
+    "serl_launcher/serl_launcher/agents/continuous/bc.py": "331ce44c126552a418f56ca66fecbec6bd84ac4d20ddf8b5ca8370c8c2dd03db",
+    "serl_launcher/serl_launcher/agents/continuous/sac.py": "11ef6e9f312d0d39272e93f40a1ae28b6ae5e52bc332424327f0a47617e967f8",
+    "serl_launcher/serl_launcher/agents/continuous/sac_hybrid_dual.py": "0c307d5c60424f2ffac072e6d0ccfffd8f6ed03b6f9bdc64c4cbe0a546d868a9",
+    "serl_launcher/serl_launcher/agents/continuous/sac_hybrid_single.py": "543464c282a130d1ed3bbfbd065103c919ffd94d00a44703e79478e1416c3f36",
+    "serl_launcher/serl_launcher/common/common.py": "44278e3bd6b777610e7b47904d3fc08708ad1a018ed7bc0f9b2640626868f473",
+    "serl_launcher/serl_launcher/common/encoding.py": "8363374917ef584f1c78687ad92e4e2e65f6f625fc42e0819ffb20f50c6c6c1b",
+    "serl_launcher/serl_launcher/common/evaluation.py": "cfb295ca3df0b18e0e7aab63c9fa79d3da649640e14fc87bf01b3b9a1dd91d57",
+    "serl_launcher/serl_launcher/common/optimizers.py": "231b0753a66a6e61d93dde671a724068c594c6b7977bd16b24ac711b99e5c692",
+    "serl_launcher/serl_launcher/common/typing.py": "6da000bef2db4ea764cd4eca6b68da8df6eeb958f205fb080a748ce8d0aadcf4",
+    "serl_launcher/serl_launcher/common/wandb.py": "0ddfcf263eac386eabcb4bb0d6b943f66000c19d60c62ad774b06e9032885ec1",
+    "serl_launcher/serl_launcher/data/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "serl_launcher/serl_launcher/data/data_store.py": "67233694d3ea241fd05c33ae38bc3170da94d48275f4ef66ddb90fce421744d1",
+    "serl_launcher/serl_launcher/data/dataset.py": "ca3950c2754672778582a81030df9de9b3b87581e7be9b25ffe2313bc0c85172",
+    "serl_launcher/serl_launcher/data/memory_efficient_replay_buffer.py": "abf398353e6f43dedb9f3e7566494e7404edd25c62a5fee60b2fdeb5389f5814",
+    "serl_launcher/serl_launcher/data/replay_buffer.py": "5ab0cdfef677e913e96fde825c0ea21906026d0abd59d33e140579a411f33d05",
+    "serl_launcher/serl_launcher/networks/actor_critic_nets.py": "d7e709c81f0060c6843aeea130a1d8394afcc8247fb4679512f5fee2f9b65c3d",
+    "serl_launcher/serl_launcher/networks/classifier.py": "fd9af0a1a17eefc5852b70f5e86dd5d41ca2d172607fd790cc3773a3c2692d31",
+    "serl_launcher/serl_launcher/networks/lagrange.py": "71cf2cae25a44867cdbf15e2bfe39dd79be59d1ccd8034b2a8363296700ebe35",
+    "serl_launcher/serl_launcher/networks/mlp.py": "8d48b0a191908d15a3bd977acce7f2012b683f2b73948a350d18b436dd7ea8d8",
+    "serl_launcher/serl_launcher/networks/reward_classifier.py": "3b72e93bfff9372b6d88d7916eb9e5e9f62a1f6d3bb89a0d940db0a7f2d78df8",
+    "serl_launcher/serl_launcher/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "serl_launcher/serl_launcher/utils/jax_utils.py": "3af120fb4b04c179659cf5c7bcc1565ac914498a7caf162e32cf5baf458c31d4",
+    "serl_launcher/serl_launcher/utils/launcher.py": "d342d1b0ea01409e703913d78de11fbe77bf646b222203d70118b2ded2075211",
+    "serl_launcher/serl_launcher/utils/logging_utils.py": "04e74ddae4b356669c85a12904ff7ed4b692e5f0450e3587f6c54ef844aa800b",
+    "serl_launcher/serl_launcher/utils/stage_runtime.py": "c6fef3ca8ae89fbd39e3826c51f41a3e6d9ad6197aff08d36c2d39052ccbc9e2",
+    "serl_launcher/serl_launcher/utils/tensorflow_utils.py": "7520c0328b2d9b8d72ee84e2b3977e4c66454eb7abd0baa8e89ccf784e407bab",
+    "serl_launcher/serl_launcher/utils/timer_utils.py": "f00e2796b70cd6b3d7f584f39a846b254eada3ff720f55b298931aa8c93e31ae",
+    "serl_launcher/serl_launcher/utils/tools.py": "0597888976713b827e63458db08437ca57e3a4359795fa7c58cf853853b8bd6a",
+    "serl_launcher/serl_launcher/utils/train_utils.py": "287318486363dbaf754123afe6f1647eaea47553246a4cb27039bb8ba8a370c6",
+    "serl_launcher/serl_launcher/vision/__init__.py": "34ca158f934f964ed0028be9820d7e19549f2064bc68984594628df6492c0cf9",
+    "serl_launcher/serl_launcher/vision/data_augmentations.py": "4e162c1fe30ec7520df24e2763770ae8f4d67189ab0119bdda3266706c604b2c",
+    "serl_launcher/serl_launcher/vision/film_conditioning_layer.py": "c36a370bf75692902e4233889ec0732296594ce2f714dc2ca8e75b76111c896a",
+    "serl_launcher/serl_launcher/vision/resnet_v1.py": "5582fb42145da35eceaaaf058758f9a6f850bfb1ea1c278a1b14526d4608c7bd",
+    "serl_launcher/serl_launcher/vision/spatial.py": "031944b90195adf57cb72d52ac1d928535e2b1a0d9c54dfdf2c6969b4f19d55d",
+    "serl_launcher/serl_launcher/wrappers/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "serl_launcher/serl_launcher/wrappers/chunking.py": "3c9e00b12a626892e19c874bb25519f1af65917020b8ce0fb08c3489d19fe23c",
+    "serl_launcher/serl_launcher/wrappers/norm.py": "9c397bc4e4b5768c66e01d7a025112c46c45091e4f5a48d66362ce769d28176e",
+    "serl_launcher/serl_launcher/wrappers/remap.py": "7c66be5dd765b75570f4d4f3c8311c934fc2420e0e5e22a416dbaf521c05185c",
+    "serl_launcher/serl_launcher/wrappers/serl_obs_wrappers.py": "51837e124fa6c35bdd87f3c65abcf37c53aa508f6fca0197052fc45bc225b4ff",
+    "serl_launcher/serl_launcher/wrappers/video_recorder.py": "cc8e192bee264d3b19470115d9ef24692c3d1310f21ea96941e41ce075cfe8de",
+    "serl_launcher/serl_launcher/wrappers/video_wrapper.py": "c419067ff497be04ae612974b9a21df1ec4c11338262ea4009c96fc8fe11fcf0",
+    "serl_launcher/setup.py": "943e072981e4861797bbfb5cd4d7cf14841dc1f554f59298fe158782b28efefc",
+    "serl_robot_infra/franka_env/__init__.py": "bb4328d1a69156c4132382acf8aa4bf6a769cf2e7b6736da9e5f90dbc3426b68",
+    "serl_robot_infra/franka_env/camera/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "serl_robot_infra/franka_env/camera/multi_video_capture.py": "8dad770702acab1ffb6fe9f1360b3c491c675f4349818fb449a4cd7736301573",
+    "serl_robot_infra/franka_env/camera/rs_capture.py": "b11de0b8c3ca2cbde4a491e32c65e91684e2de56f4dceb987a0f56599a1264d4",
+    "serl_robot_infra/franka_env/camera/video_capture.py": "09644a22b33874ce06b87c6b96d7db20a62c18ec69691e2398184c67313ab195",
+    "serl_robot_infra/franka_env/envs/__init__.py": "8c1b85ddd155f5c64cac23596f49044349ed1ef2d9283e84d0343303c10f647f",
+    "serl_robot_infra/franka_env/envs/dual_franka_env.py": "6d759b7022fb7410e83158cce27ea8e2e2bf1230f92296c29b76bf10963707b7",
+    "serl_robot_infra/franka_env/envs/franka_env.py": "44d68a2773da102bf39606ae3946757d17b473554bd6bd7cd0f8e200576c8d5f",
+    "serl_robot_infra/franka_env/envs/franka_wrench_env.py": "b66199a4d4280d9806400042f3db552053790595d9c42bc062c378bc8f349d2c",
+    "serl_robot_infra/franka_env/envs/relative_env.py": "7fb29caf4671ba2ae127b6e904b5ceabb6faa298ca5915a704c12969409789bb",
+    "serl_robot_infra/franka_env/envs/wrappers.py": "afdf243f4bae3176f8bc1d58bd84089680dfbe41e1c5012874942454e8c49d0e",
+    "serl_robot_infra/franka_env/spacemouse/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "serl_robot_infra/franka_env/spacemouse/pyspacemouse.py": "73e2e7989d3dd57ea8d7332557a08fc22dd2d2a9bacaf7cdb4364a97dfad4907",
+    "serl_robot_infra/franka_env/spacemouse/spacemouse_expert.py": "ab560c63bc7589fe6db214f6c51c91bdafeb59e11ce7ffb21417a7fb4370a79e",
+    "serl_robot_infra/franka_env/spacemouse/spacemouse_test.py": "ae443f7bb393864c500a441a6635d86b9a2dda3dba2a63dde257dd97b417f9a8",
+    "serl_robot_infra/franka_env/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "serl_robot_infra/franka_env/utils/rotations.py": "5e14a2a7c652ef5415d8835658beded31c9e607a898d561eb0532fd5e95bd4d9",
+    "serl_robot_infra/franka_env/utils/transformations.py": "d8666b8354498a63d06607034cd54535e969506bfc614d373e573717404b2c3c",
+    "serl_robot_infra/nubelax/__init__.py": "db75babb936e7742eebee8c00f32801d4bee9b9e64dcd3ca90f74635bcbce14e",
+    "serl_robot_infra/nubelax/env.py": "14e781e200df40b65d6fe8a9f296e7e7b580562570532cbdd67d4d8c720b2f7a",
+    "serl_robot_infra/nubelax/mock_server.py": "1ce8ab5b98f5d20445d4b7bc577ec9909cd025a6112099d08e069f0d5b26a783",
+    "serl_robot_infra/robot_servers/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "serl_robot_infra/robot_servers/franka_eggflip_server.py": "27e4ee425b66eb1fc239f71b3a36dd4f96af91fbd641952112981d4ab588d5e2",
+    "serl_robot_infra/robot_servers/franka_gripper_server.py": "44efee9b3b232ec7744c52f39af682e0a1fa771d127ba6d442d96b63b8173ee6",
+    "serl_robot_infra/robot_servers/franka_server.py": "03afb14ffbb95e17890eb75d44441458747e2ddb27e64c8c622febb63523b339",
+    "serl_robot_infra/robot_servers/gripper_server.py": "e56383660745a06834d29accf5addc92408347d0244a6b323e13414a80aee33b",
+    "serl_robot_infra/robot_servers/robotiq_gripper_server.py": "be2051c670d1737120efce8f6ef3fa3c6b5a7459fbdb07fd4a2a684e94c4d3d8",
+    "serl_robot_infra/setup.py": "d23bd582b05136853f993b00068811db116ad5344163ba3dc448450a701a78bb",
+    "tests/test_stage2.py": "4874982e9cebd14a06545af1cbd760e6242a5561c4f0ffd013cfe3d811524f75"
+  },
+  "artifacts": "/home/operator/Workspace/vla/hil-serl/runs/p0/artifacts/hilserl-stage2-040jpaq2",
+  "artifact_files": {
+    "actor.log": {
+      "bytes": 44922,
+      "sha256": "81b3ba37cf5122ccda802f8d9059c4b67758d5238893adb651da0ca759d7b6e0",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/actor_summary.json": {
+      "bytes": 101,
+      "sha256": "c18771e11fda0b8a824694128aa3aa3e7f3433277b4d456bc7f7b4a0b96b6389",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/buffer/transitions_100.pkl": {
+      "bytes": 19908449,
+      "sha256": "ecce6acba036053327d7fc909f49e57fb5321967ab8f061e2277f5b12c9d5666",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/buffer/transitions_200.pkl": {
+      "bytes": 19711338,
+      "sha256": "3d1197cce2b7099f7f921b512ca69852d0e1b535dd0b42d2ab32025da50133a6",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/buffer/transitions_300.pkl": {
+      "bytes": 19711338,
+      "sha256": "7f4402e8fe2d4fa4224fb3e89c027e587f58a39c5b441d6e0617165062a744f2",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/buffer/transitions_400.pkl": {
+      "bytes": 19711338,
+      "sha256": "4e032902268e448cefb56b72ecad738e0b626cbc0797e6994172e445e86d3f4a",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/buffer/transitions_500.pkl": {
+      "bytes": 19711338,
+      "sha256": "b95f957c648edd85b2313808bf005936b9202eeedd176d45dc3ec3aba435a0c7",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/buffer/transitions_600.pkl": {
+      "bytes": 19711338,
+      "sha256": "123e112d793a4f24baf6c8e163c1cd11855c5386c3c33217b601e5d9a8fdd4dd",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/buffer/transitions_700.pkl": {
+      "bytes": 19711338,
+      "sha256": "bac14c65e6adb064dbdabf1a6f2733d0a1c86de61fa883b756577b3d41604292",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/buffer/transitions_800.pkl": {
+      "bytes": 19711338,
+      "sha256": "751680a8aab5ed0abc1c56fefca986aa0a4e815b20b7a39633279c72a6fc4ae2",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/buffer/transitions_900.pkl": {
+      "bytes": 19711338,
+      "sha256": "95f20a9b9236f807257957e6b8a0d2aeb470d01bef0c2a068783d5739dde3a65",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/buffer/transitions_999.pkl": {
+      "bytes": 19514227,
+      "sha256": "8c63c511bc4c5dbf639e63d25f816173d7a2c0047472f951122e33f300529d84",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/checkpoint_5/_CHECKPOINT_METADATA": {
+      "bytes": 258,
+      "sha256": "cc90fef26d3b63af2bc7f2fe5878c1e7c8bbdba5eb7b9da84cd61fee28ec97ce",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/checkpoint_5/_METADATA": {
+      "bytes": 370663,
+      "sha256": "aeaee43ec48f8ee615c0058f28f77e87cbd2f9bf53735be8a755bd0299437d4f",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/checkpoint_5/array_metadatas/process_0": {
+      "bytes": 122703,
+      "sha256": "c342c970e62319a786fbc32b3d55d09dfbba870c400a107ddaf4bf92d57aa187",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/checkpoint_5/d/c6be95279389e1ae3714a5063c4b26bc": {
+      "bytes": 71966,
+      "sha256": "e3325166620bd0ae5d6c389943f5651dcba90db70b1557e2776b62b3581b99dd",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/checkpoint_5/manifest.ocdbt": {
+      "bytes": 119,
+      "sha256": "1d7d3a4851de699e582879d284b0174fa778aaf3c8bdcc6681902e65beb6d9bd",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/checkpoint_5/ocdbt.process_0/d/5569a3fcd01740c0839ac0e555ce680b": {
+      "bytes": 7723,
+      "sha256": "60ca683960f5f617dc3486ba84554968bede7263f374cd1ac1ea1f08b2ecfad6",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/checkpoint_5/ocdbt.process_0/d/6c4cebc66a19ad0b10be9963476a2b26": {
+      "bytes": 77500416,
+      "sha256": "51be7d2f9105e2de8683806f1519c4f893f35684b929b6bff3381e9b572515f2",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/checkpoint_5/ocdbt.process_0/d/78cb6ca08836cf7bed994956066f0fb1": {
+      "bytes": 1499,
+      "sha256": "2377a77aa0aee2dff507e83518488a1da561e9bf79e8c5f21d399015e09b8438",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/checkpoint_5/ocdbt.process_0/d/f1fcc08c1a55ef23ea0bdd4d8cc2f67d": {
+      "bytes": 171,
+      "sha256": "4322e96cd3829e98d2a117a6ec7128cdaa27f5f3a65c63fc53133c63c1413e9b",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/checkpoint_5/ocdbt.process_0/manifest.ocdbt": {
+      "bytes": 259,
+      "sha256": "ff5dd600c054fcd6e605f9c15aabcfc5165532584d9d857297e58eac6a0a275e",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/checkpoint_9/_CHECKPOINT_METADATA": {
+      "bytes": 258,
+      "sha256": "097cdb7e4362437f46bd802b24f12a21933b5f340437137029d942b8ea8cbe04",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/checkpoint_9/_METADATA": {
+      "bytes": 370663,
+      "sha256": "aeaee43ec48f8ee615c0058f28f77e87cbd2f9bf53735be8a755bd0299437d4f",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/checkpoint_9/array_metadatas/process_0": {
+      "bytes": 122703,
+      "sha256": "c342c970e62319a786fbc32b3d55d09dfbba870c400a107ddaf4bf92d57aa187",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/checkpoint_9/d/fc42fa5a927e3b8d7f526664b3a720f4": {
+      "bytes": 72012,
+      "sha256": "0e0d9d1f96e8c57b96c224c201d264811185a087fd20aec3d99834864c2b5041",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/checkpoint_9/manifest.ocdbt": {
+      "bytes": 119,
+      "sha256": "b1d8b6d39a76bb427204bec271b0fc6e399f0311c1f9a4be673bde6ff5db8ab2",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/checkpoint_9/ocdbt.process_0/d/0aeca468b177a4d48f1465b9f96d3c71": {
+      "bytes": 1518,
+      "sha256": "73808b30ecae6fefb9180def10dd513ff34288d06c7105873f14fbf6e1440c73",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/checkpoint_9/ocdbt.process_0/d/3bbf3bf7778ac5523e96235f7fe8933b": {
+      "bytes": 1499,
+      "sha256": "2377a77aa0aee2dff507e83518488a1da561e9bf79e8c5f21d399015e09b8438",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/checkpoint_9/ocdbt.process_0/d/3fc6bdceb9b9d44f606becc08b43118d": {
+      "bytes": 77688832,
+      "sha256": "c208b5465d867ff22f28f3a6fea86b14b423abc9399c810bab1e69c5e3342133",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/checkpoint_9/ocdbt.process_0/d/4764b877ec260516397482b4198eeb69": {
+      "bytes": 171,
+      "sha256": "4322e96cd3829e98d2a117a6ec7128cdaa27f5f3a65c63fc53133c63c1413e9b",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/checkpoint_9/ocdbt.process_0/manifest.ocdbt": {
+      "bytes": 254,
+      "sha256": "1c7e69945cf120c5b96a7142f9da17fceb840ea634c8ee3b61f5637c2d147d51",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/demo_buffer/transitions_100.pkl": {
+      "bytes": 1971348,
+      "sha256": "93af4b43dbc87ccb3b76e3619f04665c50036efa118b4cb7fd6674ad5457f7c5",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/demo_buffer/transitions_200.pkl": {
+      "bytes": 1971348,
+      "sha256": "96c6ce9733664f06a2981e02c6cbb43de1f4fdb4ea03c2b8200873f142334d12",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/demo_buffer/transitions_300.pkl": {
+      "bytes": 1971348,
+      "sha256": "af09ce07543775385c183f0252cfb03338f80e22aa9ac67c67a24bd4c5451941",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/demo_buffer/transitions_400.pkl": {
+      "bytes": 1971348,
+      "sha256": "3c938cc436056075156f8eabab9338e423ae4db8d67ae9cf97e562d2c5d22bcd",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/demo_buffer/transitions_500.pkl": {
+      "bytes": 1971348,
+      "sha256": "1066d470833e37545ef3174098f4b6b6b7b4517573979025a3456537c9883655",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/demo_buffer/transitions_600.pkl": {
+      "bytes": 1971348,
+      "sha256": "429d7fa348756499a22eaa9a7e4e6f71cb7e53a5d2d9de1015473c77ceceb825",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/demo_buffer/transitions_700.pkl": {
+      "bytes": 1971348,
+      "sha256": "c5fc3525fb52d691c923d5dac96e088f343b0901f1ec5230a2375733f89b2926",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/demo_buffer/transitions_800.pkl": {
+      "bytes": 1971348,
+      "sha256": "89e86d2d6c97acef4cbc53f958ce72a38e3d4605159c5570e8d1824cfa38a1c7",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/demo_buffer/transitions_900.pkl": {
+      "bytes": 1971348,
+      "sha256": "2c023dd5b28b03dc5a2e81b115617e87b21a572f85d938d143414d2be8e9acdd",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/demo_buffer/transitions_999.pkl": {
+      "bytes": 1971348,
+      "sha256": "961baa1a39665f49133ab7b8fbb1d54459bcc0abf28fd1bc618fefa8585fa802",
+      "mode": "-rw-rw-r--"
+    },
+    "checkpoints/learner_summary.json": {
+      "bytes": 691,
+      "sha256": "87d32f37c3f84cc0edb4084614c51339d4b766bc7ad7aeb28a939725e7fdeea3",
+      "mode": "-rw-rw-r--"
+    },
+    "episodes/0ba98f0d588c41d893f8ea8a57a8b9ca.jsonl": {
+      "bytes": 622,
+      "sha256": "b75dc1cc43621acb633c9a13752b53056544e47c9467b8b04721452f70d03a24",
+      "mode": "-rw-rw-r--"
+    },
+    "episodes/3931e7df08a44f2d8c58368d2712ec21.jsonl": {
+      "bytes": 34263,
+      "sha256": "32bfcc94abfacc8e6e814986a5d53ec98788cdb1e79daedc904cb9adffb669aa",
+      "mode": "-rw-rw-r--"
+    },
+    "episodes/3bd83bd749104cfbabbeab3c2e01684d.jsonl": {
+      "bytes": 33654,
+      "sha256": "a3c439897543dbead6f52a9ad95e550b705a6ec0ec753c3bf5da7c60d241f410",
+      "mode": "-rw-rw-r--"
+    },
+    "episodes/3e2bd4715f934319a563370714f51984.jsonl": {
+      "bytes": 33887,
+      "sha256": "c9bab2ae36f1933527a954e02233ff3675e0dd5deb95abd30d7994d1ba432e75",
+      "mode": "-rw-rw-r--"
+    },
+    "episodes/54f0b02bc6db43629adcfa5b907d2b21.jsonl": {
+      "bytes": 34894,
+      "sha256": "5ff1c3c0b66568a885de00f6aae061ab7f107df5e77c5aaa20e0a3314368103b",
+      "mode": "-rw-rw-r--"
+    },
+    "episodes/560b4f1b2fcb4e03b4b83fb84ee2105c.jsonl": {
+      "bytes": 33409,
+      "sha256": "a262af26effc2b6f26fa3f7fa3439457849f827d013ab40430ef07d624f18087",
+      "mode": "-rw-rw-r--"
+    },
+    "episodes/5b0aa304550b434d8805bfa657fddd34.jsonl": {
+      "bytes": 34726,
+      "sha256": "44c305f752e1e16bae02c5652b4f1ee6e6cebdd449106e5663f7e1a49e0a57b2",
+      "mode": "-rw-rw-r--"
+    },
+    "episodes/6051f05fcc1c41e68a8337191f1ac065.jsonl": {
+      "bytes": 34239,
+      "sha256": "cec39983e0e5be432c7d0043320b37dc893430dfccb1f42733c13fcdbed87571",
+      "mode": "-rw-rw-r--"
+    },
+    "episodes/6066de435c854ee8b6562940a52df96c.jsonl": {
+      "bytes": 34485,
+      "sha256": "73a78dac00d000cf864913e67d143429669116589153c0c89b6cf673476fb933",
+      "mode": "-rw-rw-r--"
+    },
+    "episodes/69b4d32d0ee4451492fe537338e87f1a.jsonl": {
+      "bytes": 34341,
+      "sha256": "2c6abe979e7b1cb1bf9447f9f620c37b943084d0740beb4d108f68540217a122",
+      "mode": "-rw-rw-r--"
+    },
+    "episodes/6b15f387dac84aabb5f06dae9a15b25b.jsonl": {
+      "bytes": 34532,
+      "sha256": "4aee44c04a602b5e5f3006ce1c4d199dc791a47950a42e734dc31b940c14c4dd",
+      "mode": "-rw-rw-r--"
+    },
+    "episodes/7966e9a2a3734d75a1b41a3790f32c7b.jsonl": {
+      "bytes": 33360,
+      "sha256": "4a2f08b97fc30abe3d8a7f22dfe2465d5ab0a23be34d32e176e44efd44451931",
+      "mode": "-rw-rw-r--"
+    },
+    "episodes/83ad9ed405bc4332b342ed193309dac5.jsonl": {
+      "bytes": 33279,
+      "sha256": "54c45bfe226bd023f06d445275a8250b650b0efd285d0ba0c2e29b9c3320226d",
+      "mode": "-rw-rw-r--"
+    },
+    "episodes/86039099803f441d83596db5e412c543.jsonl": {
+      "bytes": 34215,
+      "sha256": "0476e32e02a68dbbf3571cde4fde4bdaaba70bd48a5e3a239ea55ba70f582ebb",
+      "mode": "-rw-rw-r--"
+    },
+    "episodes/9ce7be21b959469baebb2c7895fb606c.jsonl": {
+      "bytes": 34040,
+      "sha256": "86b4116da77acc1885c3a02d7ee8644f6cc8d4509981e4c5b0a6f8b4777ebaa5",
+      "mode": "-rw-rw-r--"
+    },
+    "episodes/a6963e5c4113453c8b2e904f1a821d4d.jsonl": {
+      "bytes": 34841,
+      "sha256": "717e0b6d7f0fbd75fee682285800b93d6a935895f8f8e7444a5a885f7c41bebf",
+      "mode": "-rw-rw-r--"
+    },
+    "episodes/a80dd6b75f634f77adb5a323ee5be8e3.jsonl": {
+      "bytes": 34191,
+      "sha256": "3d0bf9b964482489b25ec6470cd35cfe305b3f7a0c9274953481d979b1c74431",
+      "mode": "-rw-rw-r--"
+    },
+    "episodes/abefaa43086640a482e894af3bf29f7d.jsonl": {
+      "bytes": 34438,
+      "sha256": "1aa8e018261d59de50b849c85cd2a0ba0efe5bd0205c83ed191af1cbec975a7d",
+      "mode": "-rw-rw-r--"
+    },
+    "episodes/c7f995872fc945f194b8a9827e7bf68e.jsonl": {
+      "bytes": 33866,
+      "sha256": "bb2b48dc731af5b1a3ddfa0f93cce2a901a196285e2366384572166c31a638a4",
+      "mode": "-rw-rw-r--"
+    },
+    "episodes/cfddcf6097dc41b5aa8c10c0908edd83.jsonl": {
+      "bytes": 33827,
+      "sha256": "cebed8e93850535cfb820caacb43acf53af6a751062d09c2c71ba394a5de4c13",
+      "mode": "-rw-rw-r--"
+    },
+    "episodes/d4b37f2d210d48d8af0b0b05d146a542.jsonl": {
+      "bytes": 34196,
+      "sha256": "5ca03324efc4d63c774e2a5894ba1b50f955827b05b561e03a47476a1c8f2265",
+      "mode": "-rw-rw-r--"
+    },
+    "episodes/d8abe5dac690403da61a1995ee4735bd.jsonl": {
+      "bytes": 34063,
+      "sha256": "8d5aff36b96ca5aa1c7051d78a4abf96d35f011d303ee9685e8711b8ff065233",
+      "mode": "-rw-rw-r--"
+    },
+    "episodes/e1f3967cbc72470c9be1ff9ddc5a5b37.jsonl": {
+      "bytes": 34730,
+      "sha256": "7718608a2890c7c7764a8d0afad7e2651b2abd2fedb18b2de63a63f88f4f7da9",
+      "mode": "-rw-rw-r--"
+    },
+    "episodes/ee5af90164b8488dbd971c8f0138af5b.jsonl": {
+      "bytes": 33748,
+      "sha256": "b32901632355c7598ba08cfdeca05ac335de240f7bf1254ea337e1a559b649d2",
+      "mode": "-rw-rw-r--"
+    },
+    "episodes/f129f44c4d54432bbea7e3f97410855f.jsonl": {
+      "bytes": 34636,
+      "sha256": "c99ba65fe76a9d24f9bc07869c0c1882dfd2c26a8122de0395152fcb43fe333b",
+      "mode": "-rw-rw-r--"
+    },
+    "episodes/f36853a460b846bcb3d3bafd9ed2a83a.jsonl": {
+      "bytes": 34733,
+      "sha256": "025f4126575a522b6d5a4cda7ec199069f4fc11d607567c5273fd7fb325d1552",
+      "mode": "-rw-rw-r--"
+    },
+    "learner.log": {
+      "bytes": 191368,
+      "sha256": "52d988b33eda072b96bc906989ef617cc0f259c85a55bb4ef5b9c7bcf81e36de",
+      "mode": "-rw-rw-r--"
+    },
+    "mock.log": {
+      "bytes": 94836,
+      "sha256": "cdd118fd002abaaa2253f51494fa93ae9194d9792ba1ebd7b385f7a46fd4e91f",
+      "mode": "-rw-rw-r--"
+    },
+    "synthetic_demos.pkl": {
+      "bytes": 39440234,
+      "sha256": "694f0b3fd0f5ff0fc908417e78c17bfadbe356bbd5316db1fc0df7b2209e7ce9",
+      "mode": "-rw-rw-r--"
+    }
+  }
+}

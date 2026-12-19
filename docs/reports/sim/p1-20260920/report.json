@@ -1,0 +1,487 @@
+{
+  "phase": "P1",
+  "status": "passed",
+  "checks": {
+    "fr3_torque_model": {
+      "dof": 7,
+      "actuators": 7,
+      "default_position_servos_removed": true
+    },
+    "dual_rgb_render": {
+      "state": [
+        1,
+        19
+      ],
+      "wrist_1": [
+        1,
+        128,
+        128,
+        3
+      ],
+      "wrist_2": [
+        1,
+        128,
+        128,
+        3
+      ]
+    },
+    "six_axis_positive_response": [
+      [
+        0.00022588803434464566,
+        1.9482748872676025e-07,
+        0.00010212146369703579,
+        -2.084803257603731e-05,
+        -0.0004427676605643654,
+        4.250025601644331e-06
+      ],
+      [
+        8.349331181989328e-08,
+        0.00033893412701720604,
+        -8.763717053161812e-07,
+        0.0002014284770486962,
+        3.1172370749400734e-07,
+        0.0001920357584013715
+      ],
+      [
+        8.898351247399461e-05,
+        3.0052992520714177e-06,
+        0.00024164011696037324,
+        2.6096396830532084e-05,
+        -0.00032939327194968996,
+        2.6266196387268164e-06
+      ],
+      [
+        -1.2555396712854439e-06,
+        0.00012362220761454713,
+        -1.201719434268389e-06,
+        0.0015383570769865143,
+        -7.17533245498102e-06,
+        -0.0003507567470146101
+      ],
+      [
+        -0.00025445808768947975,
+        2.674722172606954e-06,
+        -0.0001247676441462897,
+        1.6850425759148643e-05,
+        0.0020987566932411266,
+        1.2605664118148701e-06
+      ],
+      [
+        1.470880348630743e-07,
+        3.707672129935565e-05,
+        7.676948002299788e-08,
+        -0.00021944942218834435,
+        1.6994459734246578e-06,
+        0.0025456446974786787
+      ]
+    ],
+    "free_space_step": {
+      "target_m": 0.001,
+      "final_displacement_m": 0.0010244863614925492
+    },
+    "aligned_contact": {
+      "final_tip": [
+        0.5000622301557731,
+        1.993818999560875e-05,
+        0.1850198569621653
+      ],
+      "peak_force_N": 0.0
+    },
+    "wall_contact": {
+      "final_tip": [
+        0.5140430915743308,
+        6.114682355112453e-06,
+        0.20000244823761512
+      ],
+      "peak_force_N": 7.278308954672949
+    },
+    "sidewall_contact": {
+      "final_tip": [
+        0.5005008187750634,
+        1.9367918215231916e-05,
+        0.18510195038014232
+      ],
+      "peak_force_N": 4.382456898977897
+    },
+    "stability": {
+      "policy_steps": 1000,
+      "physics_steps": 50000,
+      "seconds": 11.94575075499597,
+      "rng_seed": 42
+    },
+    "render_context_reopen": {
+      "cycles": 3,
+      "all_closed": true
+    }
+  },
+  "started_utc": "2026-09-20T10:55:23.920945+00:00",
+  "git_head": "2554c1a12000243f74dd4ddbb89894bee6b0ba5e",
+  "scope": "FR3 simulation physics only; P2 task and shared schema not accepted here",
+  "config": {
+    "version": "fr3-cylinder-p1-v1",
+    "scope": "P1 physics candidate, not a frozen P2 policy or hardware configuration",
+    "timestep": 0.001,
+    "substeps": 50,
+    "hole_center": [
+      0.5,
+      0.0,
+      0.2
+    ],
+    "hole_radius": 0.0055,
+    "hole_depth": 0.03,
+    "wall_segments": 24,
+    "peg_radius": 0.005,
+    "peg_length": 0.02,
+    "fixture_mass": 0.2,
+    "peg_mass": 0.012,
+    "gripper_width": 0.01,
+    "initial_tip_clearance": 0.02,
+    "action_scale": [
+      0.002,
+      0.002,
+      0.002,
+      0.02,
+      0.02,
+      0.02
+    ],
+    "workspace_low": [
+      -0.1,
+      -0.1,
+      0.001
+    ],
+    "workspace_high": [
+      0.1,
+      0.1,
+      0.2
+    ],
+    "stiffness": [
+      2000,
+      2000,
+      2000,
+      100,
+      100,
+      100
+    ],
+    "damping": [
+      90,
+      90,
+      90,
+      15,
+      15,
+      15
+    ],
+    "nullspace_stiffness": 5,
+    "nullspace_damping": 2,
+    "reference_translation_limit": 0.005,
+    "reference_rotation_limit": 0.05,
+    "torque_limits": [
+      87,
+      87,
+      87,
+      87,
+      12,
+      12,
+      12
+    ],
+    "torque_rate_limits": [
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000
+    ],
+    "force_limit": 10.0,
+    "joint_frictionloss": 0.05,
+    "friction": [
+      0.4,
+      0.005,
+      0.0001
+    ],
+    "camera_keys": {
+      "wrist_1": "tool-mounted close view",
+      "wrist_2": "fixed oblique global view"
+    },
+    "workspace_frame": "fixture, axes aligned to FR3 base; origin = hole_center",
+    "contact_solref": [
+      0.01,
+      1
+    ],
+    "contact_solimp": [
+      0.9,
+      0.95,
+      0.001
+    ]
+  },
+  "mujoco_version": "3.3.7",
+  "source": {
+    "repository": "https://github.com/google-deepmind/mujoco_menagerie",
+    "commit": "822c2d8f877dd166c5b7d3c9f7e3c3b6589473b7",
+    "model": "franka_fr3",
+    "hardware_revision_status": "simulation candidate; physical FR3 revision unconfirmed",
+    "license": "Apache-2.0; see franka_fr3/LICENSE",
+    "files": {
+      "fr3.xml": {
+        "sha256": "8f33d865ea6fb9596bea5cc242c8de43dbf3dd372e323b44e229e7840fecd47d",
+        "bytes": 8843
+      },
+      "LICENSE": {
+        "sha256": "5e15554a918bf661583d7df7a1014177be4fed561532aaaee852dca06c71821a",
+        "bytes": 12927
+      },
+      "README.md": {
+        "sha256": "19c8ad2e78fb0d046bd9db23a64448a81f046d5b4fe0bdd0eeebeec6759fab41",
+        "bytes": 1767
+      },
+      "CHANGELOG.md": {
+        "sha256": "a7c798743420ab2d01b35d0cb0714d40328e1babfb339afae0b527eb1f569693",
+        "bytes": 370
+      },
+      "assets/link0_0.obj": {
+        "sha256": "c830c25874a8a5736580cfce6f247fd145782d0b050fa424b00dd8194d8b2872",
+        "bytes": 1444419
+      },
+      "assets/link0_1.obj": {
+        "sha256": "12f0affb9b540574f28ddf579413455a4728a093498457c9408539c31e2efcb8",
+        "bytes": 134554
+      },
+      "assets/link0_2.obj": {
+        "sha256": "19a4d2fd6fef4fa09e109349bdaa315a00a00b17c814392902665bd92217f94c",
+        "bytes": 949120
+      },
+      "assets/link0_3.obj": {
+        "sha256": "ed22c0de7adbc10618321715e047d1d9a36acca3260bc9497acd3ebda998e4e0",
+        "bytes": 2281227
+      },
+      "assets/link0_4.obj": {
+        "sha256": "bc99c6e6b4752daa010ec2ac4ab38457eca0a1b75fcb4a60139b8200e186454d",
+        "bytes": 291361
+      },
+      "assets/link0_5.obj": {
+        "sha256": "dbccb46d8a3bfd602cd110a0bf69036e42661ec89c0074f18dc10dbdd2c0325e",
+        "bytes": 2729951
+      },
+      "assets/link0_6.obj": {
+        "sha256": "9205596427463353249ab5acc7c7b4f5eb8be358527cd9e229b656b16f5bd1fe",
+        "bytes": 1448529
+      },
+      "assets/link1.obj": {
+        "sha256": "a9e73987b774f3fb76ec640c2f6e172b128736363792f1697a13d7795f745663",
+        "bytes": 862466
+      },
+      "assets/link2.obj": {
+        "sha256": "1818f1eed57552d006a3e9353a670a39c271ac67833274efcee2403db7e4fa92",
+        "bytes": 853861
+      },
+      "assets/link3_0.obj": {
+        "sha256": "d15c6360be859d55ed1e0d5b08317c4c26d5b3a2a4743c04faf4cc07080f5c9a",
+        "bytes": 954393
+      },
+      "assets/link3_1.obj": {
+        "sha256": "89c2c02bdb1c5175d42c5181b4dcc0bb282fab1c5a0c2f99183c156ad45c2f6d",
+        "bytes": 2148256
+      },
+      "assets/link4_0.obj": {
+        "sha256": "8da93d2b65258890be3dfaa39f3cef5acd3d85e7e4e515eb6eb7e1284c3af795",
+        "bytes": 957444
+      },
+      "assets/link4_1.obj": {
+        "sha256": "0428a185f74edb3a23c81d71adc9269c8b63f73805f9d210960a5d425fee060d",
+        "bytes": 2145586
+      },
+      "assets/link5_0.obj": {
+        "sha256": "bcc32346b6558d8a1c42594b6988d4f6f68ece2e0a769c28b0242d5b398e1f86",
+        "bytes": 1235806
+      },
+      "assets/link5_1.obj": {
+        "sha256": "d2ef3af3be96ebb7c3f78cf3cedbdfb36b375db8dc32068c5dca613d9086e5e5",
+        "bytes": 186395
+      },
+      "assets/link5_2.obj": {
+        "sha256": "a897831482eed642e5d441d1a1abf0ede89d37672f8168ce2cd40d620e25daca",
+        "bytes": 2847962
+      },
+      "assets/link6_0.obj": {
+        "sha256": "f2a77f8890b3c24de62c6f23c2c63e59cb95b0e3986741d00ac12ec733156635",
+        "bytes": 544
+      },
+      "assets/link6_1.obj": {
+        "sha256": "4165ccedf27ec576c8fe3ec86702a43cbdacfb2a25328f6762721a92d22ca8fc",
+        "bytes": 15225
+      },
+      "assets/link6_2.obj": {
+        "sha256": "1111395c7a1c4a1c803e35969fb4cdd5a183a21292a0da5f0519f6d684083445",
+        "bytes": 2447199
+      },
+      "assets/link6_3.obj": {
+        "sha256": "86fc49381273ccc0079b1f7ce5a77ce363e85ef4df5ebcf2b07c1ae6173043e6",
+        "bytes": 23993
+      },
+      "assets/link6_4.obj": {
+        "sha256": "ed3f2d2a05b7d7704f4d04f38b99ce59792a8ef79e2f989567a0319a9f029599",
+        "bytes": 1378
+      },
+      "assets/link6_5.obj": {
+        "sha256": "435abeff7bded0c6e9af1e3f98857413fd3964a65c138efc9d99703d9dfffbbb",
+        "bytes": 345691
+      },
+      "assets/link6_6.obj": {
+        "sha256": "b76323550be892e32482f5dee5ca0631b080cf6543404495961834de19f89e71",
+        "bytes": 3762367
+      },
+      "assets/link6_7.obj": {
+        "sha256": "5189566a36197a91792e8704f9dd0097e63a1141c5aca72427fb977d4389c72a",
+        "bytes": 13910
+      },
+      "assets/link7_0.obj": {
+        "sha256": "bc0953056e78a063c0de7c81f7ba320b74f7957ee5e7da0786e678be64769ab2",
+        "bytes": 887197
+      },
+      "assets/link7_1.obj": {
+        "sha256": "bab975d59b724a0fac020d80c4483b77d29b9217485f0aae0b866a1b70b56fad",
+        "bytes": 933413
+      },
+      "assets/link7_2.obj": {
+        "sha256": "7f7b27bab891757731d78c0b717a1da3fc48cebb6db5d3cd37994d768ce9b509",
+        "bytes": 2409912
+      },
+      "assets/link7_3.obj": {
+        "sha256": "3ccfdcf6043602577da37969244a660ebd72bc4bd172b7fbeb542809b62dccff",
+        "bytes": 1310980
+      },
+      "assets/link0.stl": {
+        "sha256": "dfc6d94330de8ddb005b311bfdba9f3b8e1aa7c256b71592ee7ff32cb9a9a5aa",
+        "bytes": 10084
+      },
+      "assets/link1.stl": {
+        "sha256": "e41a39a94108fcf56aacff603fc91ec80541f4c1af17b51a0de5617f5566e6d2",
+        "bytes": 15084
+      },
+      "assets/link2.stl": {
+        "sha256": "370f7605a0fae3529db169ded50f52f171024aa792d4d773bc84197301f6a039",
+        "bytes": 15084
+      },
+      "assets/link3.stl": {
+        "sha256": "0a8d638b9349c6c0eefc4e888636ac4838c4b27170f18a51699321118af709c1",
+        "bytes": 15084
+      },
+      "assets/link4.stl": {
+        "sha256": "0180ebb5772ec9840cb049750cffb29a9ddc90311752a16ea34757782ef9e48d",
+        "bytes": 15084
+      },
+      "assets/link5.stl": {
+        "sha256": "dd17e688c7870e722283525879643d53a74c0024d328b0e14b034b54c8b6c31a",
+        "bytes": 15084
+      },
+      "assets/link6.stl": {
+        "sha256": "20b768e99a0e0440b5754dcca108016434e57937cc356acd9c352ccd3cb27f77",
+        "bytes": 10084
+      },
+      "assets/link7.stl": {
+        "sha256": "92ac6afcf7574c034d3170d8a68e95ac9048ab9d0dd5bbd8311b86e551b9ab1c",
+        "bytes": 10084
+      }
+    }
+  },
+  "seconds": 22.963529850007035,
+  "finished_utc": "2026-09-20T10:55:46.886332+00:00",
+  "artifact_sha256": {
+    "dirty.patch": "05fad01f01e762492a96d35df9cf321ddf7405179f4b19c074c73042c2f156a1",
+    "sidewall.csv": "7751f9211d6e55d8e31fc61346ad01c4eda9ea00df93faa0194a113e15ae2d7f",
+    "sidewall_close.png": "39202afdb2bc919380e399fa568d5c6de1818f7c08561d291675615268791a84",
+    "scene.xml": "2a14078623cba35338d2c05c088f61f0afe4658b46007c8aaba3ca851bdbd73c",
+    "free_step.csv": "dbd4a4cd21bf2e686abecbbdb60c555195a3f647fb87ed8baf317aa1bb4162c3",
+    "free_step.png": "c2319b9b291898f46d63e38ac4689a9a3c22f23ded51650c8b59e7c432c0dfe3",
+    "wrist_2.png": "cd1b3586e20e107183783c36ca0799452c19ade096d5874205c5770c0fa96645",
+    "aligned_close.png": "5a8703b3bbd50e25e4cf3c2a299e719cd8be6ce85811413678e33092685e782b",
+    "config.json": "ef1543a36211db98fb1c408db646193f1ad1daf2f1ec3f9a44904ef3d5c44180",
+    "contact_response.png": "6a9cfcacd23e8de3c14da700b1260137b265d064a3a812a3c489ab42c4ccea6b",
+    "aligned.csv": "00e570e57d12cd540c91db6a796bffca4b03cbfd09bce08a00aad5af40ad9a28",
+    "controller_traces.npz": "80064cfe89a44f0101195bb89154dd232e9f74878b3f495862a0af0f5e8763af",
+    "wrist_1.png": "c923dc75587b3f32107d9aa8eb8fbe0605baf4d7010ad42be97cc7e8017ec058",
+    "wall_close.png": "b7083757a9ef0556956049f243b5627155d5e5f6b735563aafabdddad5ae4012",
+    "contact.mp4": "1dda5573ff6abc4cb07199b4465afb34b35b23050ea73f30bccf13e23394a6b3",
+    "wall.csv": "79be58ac5009f7ba577e6038bf8233e11f683a0852e9f0e5e7d55850e5694314",
+    "source-snapshot.tar.gz": "b9f2e97b174a18b63facb0ea19d940e244d565ef723ba49299c56a067877e796"
+  },
+  "source_sha256": {
+    ".gitignore": "d11d3cf5d941e850e7b4bf888f21f04c69de78ff55e8ef7b397f1e7abce2804d",
+    "configs/sim_p1.json": "ef1543a36211db98fb1c408db646193f1ad1daf2f1ec3f9a44904ef3d5c44180",
+    "environment/conda-local-linux-64.explicit.txt": "c95443c64a18025076ca4f9f3cee32d3ccb9ae9d9d82d4550da601522027308c",
+    "environment/requirements-local.lock.txt": "9b482153df9aac2fce2c39e06f1b1ef9ca38dfea94d36faacf6e04021697c4ce",
+    "scripts/fetch_sim_assets.py": "b412069ad912914269e2b8dce34f943503de34e4743203eadb5773e82ff970f8",
+    "scripts/preview_sim.py": "1f0da6750d58d3eba01c99ae9025b6bbbde0c2c6671ac7c74aa128df482a6f70",
+    "scripts/verify_sim.py": "2a666af8afb856dc3f8163b4b08bf58c5dbce98cba42b4ddd51b74bab006f441",
+    "serl_robot_infra/nubelax_sim/README.md": "d2946f770bea41ba586ca2a09205a8ec19822eb5787e503bcfd3767c645e3378",
+    "serl_robot_infra/nubelax_sim/__init__.py": "ce80e743f1b18d6de776845acc0174b5ae3f9be3b0e84280be8fa11c000d84ce",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/CHANGELOG.md": "a7c798743420ab2d01b35d0cb0714d40328e1babfb339afae0b527eb1f569693",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/LICENSE": "5e15554a918bf661583d7df7a1014177be4fed561532aaaee852dca06c71821a",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/README.md": "19c8ad2e78fb0d046bd9db23a64448a81f046d5b4fe0bdd0eeebeec6759fab41",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link0.stl": "dfc6d94330de8ddb005b311bfdba9f3b8e1aa7c256b71592ee7ff32cb9a9a5aa",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link0_0.obj": "c830c25874a8a5736580cfce6f247fd145782d0b050fa424b00dd8194d8b2872",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link0_1.obj": "12f0affb9b540574f28ddf579413455a4728a093498457c9408539c31e2efcb8",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link0_2.obj": "19a4d2fd6fef4fa09e109349bdaa315a00a00b17c814392902665bd92217f94c",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link0_3.obj": "ed22c0de7adbc10618321715e047d1d9a36acca3260bc9497acd3ebda998e4e0",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link0_4.obj": "bc99c6e6b4752daa010ec2ac4ab38457eca0a1b75fcb4a60139b8200e186454d",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link0_5.obj": "dbccb46d8a3bfd602cd110a0bf69036e42661ec89c0074f18dc10dbdd2c0325e",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link0_6.obj": "9205596427463353249ab5acc7c7b4f5eb8be358527cd9e229b656b16f5bd1fe",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link1.obj": "a9e73987b774f3fb76ec640c2f6e172b128736363792f1697a13d7795f745663",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link1.stl": "e41a39a94108fcf56aacff603fc91ec80541f4c1af17b51a0de5617f5566e6d2",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link2.obj": "1818f1eed57552d006a3e9353a670a39c271ac67833274efcee2403db7e4fa92",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link2.stl": "370f7605a0fae3529db169ded50f52f171024aa792d4d773bc84197301f6a039",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link3.stl": "0a8d638b9349c6c0eefc4e888636ac4838c4b27170f18a51699321118af709c1",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link3_0.obj": "d15c6360be859d55ed1e0d5b08317c4c26d5b3a2a4743c04faf4cc07080f5c9a",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link3_1.obj": "89c2c02bdb1c5175d42c5181b4dcc0bb282fab1c5a0c2f99183c156ad45c2f6d",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link4.stl": "0180ebb5772ec9840cb049750cffb29a9ddc90311752a16ea34757782ef9e48d",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link4_0.obj": "8da93d2b65258890be3dfaa39f3cef5acd3d85e7e4e515eb6eb7e1284c3af795",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link4_1.obj": "0428a185f74edb3a23c81d71adc9269c8b63f73805f9d210960a5d425fee060d",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link5.stl": "dd17e688c7870e722283525879643d53a74c0024d328b0e14b034b54c8b6c31a",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link5_0.obj": "bcc32346b6558d8a1c42594b6988d4f6f68ece2e0a769c28b0242d5b398e1f86",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link5_1.obj": "d2ef3af3be96ebb7c3f78cf3cedbdfb36b375db8dc32068c5dca613d9086e5e5",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link5_2.obj": "a897831482eed642e5d441d1a1abf0ede89d37672f8168ce2cd40d620e25daca",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link6.stl": "20b768e99a0e0440b5754dcca108016434e57937cc356acd9c352ccd3cb27f77",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link6_0.obj": "f2a77f8890b3c24de62c6f23c2c63e59cb95b0e3986741d00ac12ec733156635",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link6_1.obj": "4165ccedf27ec576c8fe3ec86702a43cbdacfb2a25328f6762721a92d22ca8fc",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link6_2.obj": "1111395c7a1c4a1c803e35969fb4cdd5a183a21292a0da5f0519f6d684083445",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link6_3.obj": "86fc49381273ccc0079b1f7ce5a77ce363e85ef4df5ebcf2b07c1ae6173043e6",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link6_4.obj": "ed3f2d2a05b7d7704f4d04f38b99ce59792a8ef79e2f989567a0319a9f029599",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link6_5.obj": "435abeff7bded0c6e9af1e3f98857413fd3964a65c138efc9d99703d9dfffbbb",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link6_6.obj": "b76323550be892e32482f5dee5ca0631b080cf6543404495961834de19f89e71",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link6_7.obj": "5189566a36197a91792e8704f9dd0097e63a1141c5aca72427fb977d4389c72a",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link7.stl": "92ac6afcf7574c034d3170d8a68e95ac9048ab9d0dd5bbd8311b86e551b9ab1c",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link7_0.obj": "bc0953056e78a063c0de7c81f7ba320b74f7957ee5e7da0786e678be64769ab2",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link7_1.obj": "bab975d59b724a0fac020d80c4483b77d29b9217485f0aae0b866a1b70b56fad",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link7_2.obj": "7f7b27bab891757731d78c0b717a1da3fc48cebb6db5d3cd37994d768ce9b509",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/assets/link7_3.obj": "3ccfdcf6043602577da37969244a660ebd72bc4bd172b7fbeb542809b62dccff",
+    "serl_robot_infra/nubelax_sim/assets/franka_fr3/fr3.xml": "8f33d865ea6fb9596bea5cc242c8de43dbf3dd372e323b44e229e7840fecd47d",
+    "serl_robot_infra/nubelax_sim/assets/source.json": "344cfe402d930b20e52968aee3231df11df13497e4c59409b324985111bae18b",
+    "serl_robot_infra/nubelax_sim/controller.py": "3792732abbfa8a946d68d964215a064b6a650bf3cf0073dfa10ea7b370b014bb",
+    "serl_robot_infra/nubelax_sim/env.py": "da7e2c6fc961cb71cfae51ff4e3957a83b404aec92ff443712baa53fab04c541",
+    "serl_robot_infra/nubelax_sim/scene.py": "e7a5ea5041a2132e2d53af80543b0fc531021cf406c3d72ded5593f87691fd54",
+    "tests/test_sim_env.py": "0152c74abcd5be79b6b658193dcca2b6d95944dd8bfbe37e421d01e1e10e496a"
+  },
+  "video": {
+    "width": 1280,
+    "height": 480,
+    "encoded_fps": 20,
+    "sampled_policy_steps": 2,
+    "playback_simulation_speed": 2
+  },
+  "additional_validation": {
+    "unit_tests": 8,
+    "unit_tests_passed": 8,
+    "window": {
+      "phase": "P1 preview",
+      "status": "passed",
+      "steps": 85,
+      "key_events_executed": 0,
+      "window_opened": true,
+      "resources_closed": true,
+      "seconds": 5.068341901001986
+    },
+    "pip_check": "No broken requirements found.",
+    "compileall": "passed",
+    "git_diff_check": "passed"
+  }
+}

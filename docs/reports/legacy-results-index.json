@@ -1,0 +1,204 @@
+{
+  "as_of": "2026-12-19",
+  "scope": "Original local checkout, before redaction. Archived records summarized from contemporaneous reports are not new runs.",
+  "manifest_method": "For each group, concatenate UTF-8 lines in sorted pathlib path order: lowercase SHA256 of original bytes, two spaces, path relative to repository root, LF. Hash the concatenation with SHA256.",
+  "original_markdown_under_docs": 241,
+  "original_docs_reports": {
+    "luoshi": {
+      "files": 45,
+      "bytes": 420565,
+      "file_types": {
+        ".json": 6,
+        ".md": 38,
+        ".png": 1
+      },
+      "manifest_sha256": "53cf5135f730cae7c7f8091c09189088d35a1214d5822367f7dfb3c22ce47116"
+    },
+    "sim": {
+      "files": 135,
+      "bytes": 4258968,
+      "file_types": {
+        ".json": 76,
+        ".jsonl": 4,
+        ".log": 23,
+        ".md": 12,
+        ".png": 19,
+        ".svg": 1
+      },
+      "manifest_sha256": "bb59fb162d66ae70ddd12a94488d3b0433e75ce6124436fe53fe6008d7600696"
+    },
+    "stage2": {
+      "files": 22,
+      "bytes": 164481,
+      "file_types": {
+        "": 1,
+        ".json": 6,
+        ".log": 10,
+        ".md": 2,
+        ".sha256": 3
+      },
+      "manifest_sha256": "28577a80565e5b704705e276719b46778faa693edff265f12dfc0093d58d289a"
+    },
+    "top_level": {
+      "files": 6,
+      "bytes": 20572,
+      "file_types": {
+        ".json": 3,
+        ".log": 3
+      },
+      "manifest_sha256": "ca8d5009287334baa2d193c26cc9aefa787682b4aa5ba4e0193db30bd7cd04ea"
+    }
+  },
+  "present_examples": [
+    {
+      "path": "docs/reports/luoshi/baseline-20261023/hil-smoke.json",
+      "bytes": 536,
+      "sha256": "63cfed857874d74a7d8b26c5e1637a5885489c354891bad1979c9497db5b7eb8"
+    },
+    {
+      "path": "docs/reports/luoshi/implementation-20261023/checks.json",
+      "bytes": 5685,
+      "sha256": "0c20f630bd887def74f46abce1a16ec96e3dad27ebf81cb2100fbcbb5c6de2be"
+    },
+    {
+      "path": "docs/reports/luoshi/implementation-20261023/fr3-regression.json",
+      "bytes": 279,
+      "sha256": "e92d63dc50cbd09299a08ec21ed667cb4ec50cdafcb27800e925d1204079ab44"
+    },
+    {
+      "path": "docs/reports/luoshi/implementation-20261023/online-preview.png",
+      "bytes": 184517,
+      "sha256": "ef79ba0a98e3b7937d27b1adaef30e1ffa86ad34c8a91967aebfe1b088a6baf8"
+    },
+    {
+      "path": "docs/reports/luoshi/implementation-20261023/soak.json",
+      "bytes": 1022,
+      "sha256": "0d5ed15eb93885ca07b021f2d42fd461d7f5a26db202cf2c244dfb7450873c13"
+    },
+    {
+      "path": "docs/reports/luoshi/implementation-20261023/storage-followup.json",
+      "bytes": 1017,
+      "sha256": "836a7fc7e4d81c6d1ed6db0deaeb04f597dc6f2b8eb04ee20ba69929056d014e"
+    },
+    {
+      "path": "docs/reports/luoshi/implementation-20261023/training.json",
+      "bytes": 1385,
+      "sha256": "aaee9c30daaaf04a76cfda97764a71753a4a055ec36016f5ca2736eb06e942cd"
+    }
+  ],
+  "availability": [
+    {
+      "path": "runs/",
+      "status": "absent_at_legacy_checkout"
+    },
+    {
+      "path": "hil-serl-archive/insertion-v4",
+      "status": "data_volume_not_readable",
+      "source": "docs/11-06-v4备份复核与SSD空间释放.md"
+    },
+    {
+      "path": "hil-serl-archive/insertion-v5-20261120",
+      "status": "data_volume_not_readable",
+      "source": "docs/11-20-v5完整备份与SSD空间释放.md",
+      "reported_files": 323561,
+      "reported_bytes": 230948410753,
+      "reported_checkpoints": 191
+    },
+    {
+      "path": "hil-serl-archive/insertion-v5-raw-20261127",
+      "status": "data_volume_not_readable",
+      "source": "docs/11-27-v5新采集数据归档与SSD空间释放.md",
+      "reported_files": 240625,
+      "reported_bytes": 117775262577,
+      "reported_directories": 505
+    },
+    {
+      "path": "runs/luoshi_hil/exports/v5-left-force-success15-20261123.zip",
+      "status": "documented_only_not_rehashed",
+      "source": "docs/11-23-左臂力信号15条成功数据打包.md",
+      "reported_sha256": "7ae63829277863c405943effd70d31cd30d1547ce5e78cdeff2f795d270b14af",
+      "reported_bytes": 6598924010,
+      "reported_steps": 6143
+    },
+    {
+      "path": "data/ftp1_teleop/right/",
+      "status": "separate_right_arm_december_fixture_data_excluded",
+      "source": "docs/11-28-FTP1采集数据打包传输.md"
+    }
+  ],
+  "historical_results": [
+    {
+      "source": "docs/reports/luoshi/10-28-左臂USB插拔返回仿真.md",
+      "task": "simulation_only_bc_with_scripted_corrections",
+      "trials": 40,
+      "insert_extract": 37,
+      "insert_extract_and_return": 24
+    },
+    {
+      "source": "docs/11-17-v5单帧BC与实机指标评测.md",
+      "task": "v5_bc_step6000",
+      "train_val_test_episodes": [
+        40,
+        10,
+        10
+      ],
+      "test_mse": 0.00114968,
+      "test_zero_action_mse": 0.00299497
+    },
+    {
+      "source": "docs/11-17-v5视觉分类器训练与测试.md",
+      "task": "v5_classifier",
+      "test_frames": 3724,
+      "confusion": {
+        "tp": 549,
+        "tn": 3119,
+        "fp": 56,
+        "fn": 0
+      },
+      "episodes_early": 10,
+      "episodes_tested": 10
+    },
+    {
+      "source": "docs/11-24-逐帧Q差与Policy热力图及训练裁剪.md",
+      "task": "v5_telemetry_directory_or_report_check",
+      "commits": 303,
+      "success_without_telemetry": 144,
+      "any_telemetry_marker": 87,
+      "other_failed": 57,
+      "other_aborted": 15
+    },
+    {
+      "source": "docs/11-25-跨主机采集交接与六维力子集兼容.md",
+      "task": "one_v5_online_episode",
+      "valid_samples": 315,
+      "valid_current_next_pairs": 312,
+      "steps": 312,
+      "intervention_steps": 226
+    },
+    {
+      "source": "docs/11-25-在线SAC800步Actor与750步Critic评估.md",
+      "task": "offline_evaluation_of_online_policy",
+      "episodes": 10,
+      "frames": 3365,
+      "mse_initial": 0.00264433,
+      "mse_actor_800": 0.03871188,
+      "fraction_prefer_demo_initial": 0.968202,
+      "fraction_prefer_demo_critic_750": 0.547697
+    },
+    {
+      "source": "docs/11-26-全量v5数据排队SAC对照.md",
+      "task": "queued_not_confirmed_complete",
+      "commits": 466,
+      "train_episodes": 375,
+      "train_frames": 129895,
+      "held_out": 38,
+      "aborted": 43,
+      "excluded_missing_visual_reward": 10
+    }
+  ],
+  "offline_checks_20261219": {
+    "command": "PYTHONPATH=serl_robot_infra:serl_launcher:examples python -B -m pytest -p no:cacheprovider -q tests/test_luoshi_force_telemetry.py tests/test_luoshi_payload.py tests/test_luoshi_session.py",
+    "passed": 23,
+    "hardware_connected": false
+  }
+}

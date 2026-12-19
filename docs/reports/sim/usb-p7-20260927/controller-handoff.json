@@ -1,0 +1,7 @@
+{
+  "time": "2026-09-27T08:28:31.872271+00:00",
+  "reason": "Increase evaluation workers from 3 to 7 after resource check; existing evaluators continue unchanged",
+  "controller_pid": 1658481,
+  "signals": "SIGTERM to controller only; no signals sent to evaluation workers",
+  "frozen_evaluator_unchanged": true
+}

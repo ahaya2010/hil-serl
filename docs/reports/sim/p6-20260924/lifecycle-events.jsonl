@@ -1,0 +1,3 @@
+{"event": "focus_pause", "physics_time_before": 1.2499999999999731, "physics_time_after": 1.2499999999999731, "remained_paused_on_focus_gain": true, "synthetic": true}
+{"event": "paused_reset", "count": 80, "synthetic": true}
+{"event": "early_exit", "count": 150, "synthetic": true}

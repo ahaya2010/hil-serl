@@ -1,0 +1,640 @@
+{
+  "status": "completed",
+  "scope": "P7a L1 only",
+  "protocol_sha256": "8e234d14669490fe0a004923a0ea3fa913720928d1cc69388990c2459458b663",
+  "bindings_sha256": "95f469dcc66455a1797684a85fd4e90f2e965e80d1b993b7f3f3c82b93d22b3c",
+  "policies": {
+    "random": {
+      "overall": {
+        "episodes": 100,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_wilson95": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "termination_counts": {
+          "time_limit": 92,
+          "force_limit": 4,
+          "arm_collision": 3,
+          "invalid_geometry": 1
+        },
+        "exception_rate": 0.0,
+        "force_limit_rate": 0.04,
+        "workspace_limit_rate": 0.0,
+        "stall_rate": 0.0,
+        "timeout_rate": 0.92,
+        "peak_force_max_N": 23.238178672115662,
+        "peak_force_p95_N": 0.0,
+        "successful_sim_seconds_mean": null,
+        "final_geometry_median": {
+          "depth_m": -0.0188727038836468,
+          "lateral_m": 0.014369110290549915,
+          "tilt_rad": 0.05504341273473569
+        },
+        "timeouts_before_socket": 92,
+        "intervention_steps": 0
+      },
+      "by_station": {
+        "A": {
+          "episodes": 50,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_wilson95": [
+            6.938893903907228e-18,
+            0.07134759913335872
+          ],
+          "termination_counts": {
+            "time_limit": 49,
+            "invalid_geometry": 1
+          },
+          "exception_rate": 0.0,
+          "force_limit_rate": 0.0,
+          "workspace_limit_rate": 0.0,
+          "stall_rate": 0.0,
+          "timeout_rate": 0.98,
+          "peak_force_max_N": 0.0,
+          "peak_force_p95_N": 0.0,
+          "successful_sim_seconds_mean": null,
+          "final_geometry_median": {
+            "depth_m": -0.019025401952859032,
+            "lateral_m": 0.012535878768876678,
+            "tilt_rad": 0.04997547647039802
+          },
+          "timeouts_before_socket": 49,
+          "intervention_steps": 0
+        },
+        "B": {
+          "episodes": 50,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_wilson95": [
+            6.938893903907228e-18,
+            0.07134759913335872
+          ],
+          "termination_counts": {
+            "time_limit": 43,
+            "force_limit": 4,
+            "arm_collision": 3
+          },
+          "exception_rate": 0.0,
+          "force_limit_rate": 0.08,
+          "workspace_limit_rate": 0.0,
+          "stall_rate": 0.0,
+          "timeout_rate": 0.86,
+          "peak_force_max_N": 23.238178672115662,
+          "peak_force_p95_N": 16.368803064762044,
+          "successful_sim_seconds_mean": null,
+          "final_geometry_median": {
+            "depth_m": -0.018589651707278262,
+            "lateral_m": 0.016387711328798273,
+            "tilt_rad": 0.05839235632684373
+          },
+          "timeouts_before_socket": 43,
+          "intervention_steps": 0
+        }
+      },
+      "engineering_target_met": false,
+      "wall_seconds": 1021.9699629809475
+    },
+    "expert": {
+      "overall": {
+        "episodes": 100,
+        "successes": 100,
+        "success_rate": 1.0,
+        "success_wilson95": [
+          0.9630065017930143,
+          1.0
+        ],
+        "termination_counts": {
+          "success": 100
+        },
+        "exception_rate": 0.0,
+        "force_limit_rate": 0.0,
+        "workspace_limit_rate": 0.0,
+        "stall_rate": 0.0,
+        "timeout_rate": 0.0,
+        "peak_force_max_N": 0.0,
+        "peak_force_p95_N": 0.0,
+        "successful_sim_seconds_mean": 4.914310000000043,
+        "final_geometry_median": {
+          "depth_m": 0.009011312083101986,
+          "lateral_m": 5.833821336887531e-05,
+          "tilt_rad": 0.001316551145664546
+        },
+        "timeouts_before_socket": 0,
+        "intervention_steps": 0
+      },
+      "by_station": {
+        "A": {
+          "episodes": 50,
+          "successes": 50,
+          "success_rate": 1.0,
+          "success_wilson95": [
+            0.9286524008666414,
+            1.0
+          ],
+          "termination_counts": {
+            "success": 50
+          },
+          "exception_rate": 0.0,
+          "force_limit_rate": 0.0,
+          "workspace_limit_rate": 0.0,
+          "stall_rate": 0.0,
+          "timeout_rate": 0.0,
+          "peak_force_max_N": 0.0,
+          "peak_force_p95_N": 0.0,
+          "successful_sim_seconds_mean": 4.564639999999925,
+          "final_geometry_median": {
+            "depth_m": 0.009067484421458119,
+            "lateral_m": 8.126544686320488e-05,
+            "tilt_rad": 0.0018012461871890861
+          },
+          "timeouts_before_socket": 0,
+          "intervention_steps": 0
+        },
+        "B": {
+          "episodes": 50,
+          "successes": 50,
+          "success_rate": 1.0,
+          "success_wilson95": [
+            0.9286524008666414,
+            1.0
+          ],
+          "termination_counts": {
+            "success": 50
+          },
+          "exception_rate": 0.0,
+          "force_limit_rate": 0.0,
+          "workspace_limit_rate": 0.0,
+          "stall_rate": 0.0,
+          "timeout_rate": 0.0,
+          "peak_force_max_N": 0.0,
+          "peak_force_p95_N": 0.0,
+          "successful_sim_seconds_mean": 5.263980000000159,
+          "final_geometry_median": {
+            "depth_m": 0.008951936916208604,
+            "lateral_m": 3.3249653025317055e-05,
+            "tilt_rad": 0.0009894305045832484
+          },
+          "timeouts_before_socket": 0,
+          "intervention_steps": 0
+        }
+      },
+      "engineering_target_met": true,
+      "wall_seconds": 466.53486602799967
+    },
+    "bc_shared": {
+      "overall": {
+        "episodes": 100,
+        "successes": 7,
+        "success_rate": 0.07,
+        "success_wilson95": [
+          0.03431926106727268,
+          0.137495147390735
+        ],
+        "termination_counts": {
+          "force_limit": 37,
+          "time_limit": 56,
+          "success": 7
+        },
+        "exception_rate": 0.0,
+        "force_limit_rate": 0.37,
+        "workspace_limit_rate": 0.0,
+        "stall_rate": 0.0,
+        "timeout_rate": 0.56,
+        "peak_force_max_N": 13.972218000423897,
+        "peak_force_p95_N": 13.085666401391121,
+        "successful_sim_seconds_mean": 5.229142857143005,
+        "final_geometry_median": {
+          "depth_m": -1.0735813680115905e-05,
+          "lateral_m": 0.0012086714031871878,
+          "tilt_rad": 0.0063917608172337215
+        },
+        "timeouts_before_socket": 30,
+        "intervention_steps": 0
+      },
+      "by_station": {
+        "A": {
+          "episodes": 50,
+          "successes": 6,
+          "success_rate": 0.12,
+          "success_wilson95": [
+            0.05617600150932274,
+            0.23804817383202992
+          ],
+          "termination_counts": {
+            "force_limit": 37,
+            "success": 6,
+            "time_limit": 7
+          },
+          "exception_rate": 0.0,
+          "force_limit_rate": 0.74,
+          "workspace_limit_rate": 0.0,
+          "stall_rate": 0.0,
+          "timeout_rate": 0.14,
+          "peak_force_max_N": 13.972218000423897,
+          "peak_force_p95_N": 13.349963393522087,
+          "successful_sim_seconds_mean": 5.223833333333479,
+          "final_geometry_median": {
+            "depth_m": -9.67254417804167e-06,
+            "lateral_m": 0.0012086714031871878,
+            "tilt_rad": 0.005990844266427843
+          },
+          "timeouts_before_socket": 0,
+          "intervention_steps": 0
+        },
+        "B": {
+          "episodes": 50,
+          "successes": 1,
+          "success_rate": 0.02,
+          "success_wilson95": [
+            0.003539259271646236,
+            0.10495443589637815
+          ],
+          "termination_counts": {
+            "time_limit": 49,
+            "success": 1
+          },
+          "exception_rate": 0.0,
+          "force_limit_rate": 0.0,
+          "workspace_limit_rate": 0.0,
+          "stall_rate": 0.0,
+          "timeout_rate": 0.98,
+          "peak_force_max_N": 7.335160277126278,
+          "peak_force_p95_N": 7.152345383826795,
+          "successful_sim_seconds_mean": 5.261000000000158,
+          "final_geometry_median": {
+            "depth_m": -1.1237083541516465e-05,
+            "lateral_m": 0.001237707155892282,
+            "tilt_rad": 0.00713106437486434
+          },
+          "timeouts_before_socket": 30,
+          "intervention_steps": 0
+        }
+      },
+      "engineering_target_met": false,
+      "wall_seconds": 803.3495486320462
+    },
+    "bc_dual_reference": {
+      "overall": {
+        "episodes": 100,
+        "successes": 88,
+        "success_rate": 0.88,
+        "success_wilson95": [
+          0.8018790057328857,
+          0.9300059356298052
+        ],
+        "termination_counts": {
+          "success": 88,
+          "time_limit": 12
+        },
+        "exception_rate": 0.0,
+        "force_limit_rate": 0.0,
+        "workspace_limit_rate": 0.0,
+        "stall_rate": 0.0,
+        "timeout_rate": 0.12,
+        "peak_force_max_N": 0.5196884695013279,
+        "peak_force_p95_N": 0.3991707202824955,
+        "successful_sim_seconds_mean": 4.976215909090971,
+        "final_geometry_median": {
+          "depth_m": 0.008971346055904812,
+          "lateral_m": 0.00022306396630503606,
+          "tilt_rad": 0.0012520119403264226
+        },
+        "timeouts_before_socket": 0,
+        "intervention_steps": 0
+      },
+      "by_station": {
+        "A": {
+          "episodes": 50,
+          "successes": 41,
+          "success_rate": 0.82,
+          "success_wilson95": [
+            0.6920394632569922,
+            0.9022980732976582
+          ],
+          "termination_counts": {
+            "success": 41,
+            "time_limit": 9
+          },
+          "exception_rate": 0.0,
+          "force_limit_rate": 0.0,
+          "workspace_limit_rate": 0.0,
+          "stall_rate": 0.0,
+          "timeout_rate": 0.18,
+          "peak_force_max_N": 0.5196884695013279,
+          "peak_force_p95_N": 0.45964532699264665,
+          "successful_sim_seconds_mean": 4.588073170731641,
+          "final_geometry_median": {
+            "depth_m": 0.009011942238023382,
+            "lateral_m": 0.00023526068144190203,
+            "tilt_rad": 0.0017458740077114499
+          },
+          "timeouts_before_socket": 0,
+          "intervention_steps": 0
+        },
+        "B": {
+          "episodes": 50,
+          "successes": 47,
+          "success_rate": 0.94,
+          "success_wilson95": [
+            0.8378290831116182,
+            0.979385029651026
+          ],
+          "termination_counts": {
+            "success": 47,
+            "time_limit": 3
+          },
+          "exception_rate": 0.0,
+          "force_limit_rate": 0.0,
+          "workspace_limit_rate": 0.0,
+          "stall_rate": 0.0,
+          "timeout_rate": 0.06,
+          "peak_force_max_N": 0.0,
+          "peak_force_p95_N": 0.0,
+          "successful_sim_seconds_mean": 5.314808510638474,
+          "final_geometry_median": {
+            "depth_m": 0.008935066482533999,
+            "lateral_m": 0.0001860248106485023,
+            "tilt_rad": 0.0009771548542507986
+          },
+          "timeouts_before_socket": 0,
+          "intervention_steps": 0
+        }
+      },
+      "engineering_target_met": true,
+      "wall_seconds": 560.6834652089747
+    },
+    "sac_none": {
+      "overall": {
+        "episodes": 100,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_wilson95": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "termination_counts": {
+          "time_limit": 100
+        },
+        "exception_rate": 0.0,
+        "force_limit_rate": 0.0,
+        "workspace_limit_rate": 0.0,
+        "stall_rate": 0.0,
+        "timeout_rate": 1.0,
+        "peak_force_max_N": 0.0,
+        "peak_force_p95_N": 0.0,
+        "successful_sim_seconds_mean": null,
+        "final_geometry_median": {
+          "depth_m": -0.07739890126567789,
+          "lateral_m": 0.08087276093468396,
+          "tilt_rad": 0.23569460460322242
+        },
+        "timeouts_before_socket": 100,
+        "intervention_steps": 0
+      },
+      "by_station": {
+        "A": {
+          "episodes": 50,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_wilson95": [
+            6.938893903907228e-18,
+            0.07134759913335872
+          ],
+          "termination_counts": {
+            "time_limit": 50
+          },
+          "exception_rate": 0.0,
+          "force_limit_rate": 0.0,
+          "workspace_limit_rate": 0.0,
+          "stall_rate": 0.0,
+          "timeout_rate": 1.0,
+          "peak_force_max_N": 0.0,
+          "peak_force_p95_N": 0.0,
+          "successful_sim_seconds_mean": null,
+          "final_geometry_median": {
+            "depth_m": -0.14298513864830847,
+            "lateral_m": 0.06333820768954593,
+            "tilt_rad": 0.10123357613303405
+          },
+          "timeouts_before_socket": 50,
+          "intervention_steps": 0
+        },
+        "B": {
+          "episodes": 50,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_wilson95": [
+            6.938893903907228e-18,
+            0.07134759913335872
+          ],
+          "termination_counts": {
+            "time_limit": 50
+          },
+          "exception_rate": 0.0,
+          "force_limit_rate": 0.0,
+          "workspace_limit_rate": 0.0,
+          "stall_rate": 0.0,
+          "timeout_rate": 1.0,
+          "peak_force_max_N": 0.0,
+          "peak_force_p95_N": 0.0,
+          "successful_sim_seconds_mean": null,
+          "final_geometry_median": {
+            "depth_m": -0.012859662850878221,
+            "lateral_m": 0.0990154233660438,
+            "tilt_rad": 0.3722566840495021
+          },
+          "timeouts_before_socket": 50,
+          "intervention_steps": 0
+        }
+      },
+      "engineering_target_met": false,
+      "wall_seconds": 1104.0112920530373
+    },
+    "sac_scripted": {
+      "overall": {
+        "episodes": 100,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_wilson95": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "termination_counts": {
+          "time_limit": 100
+        },
+        "exception_rate": 0.0,
+        "force_limit_rate": 0.0,
+        "workspace_limit_rate": 0.0,
+        "stall_rate": 0.0,
+        "timeout_rate": 1.0,
+        "peak_force_max_N": 0.0,
+        "peak_force_p95_N": 0.0,
+        "successful_sim_seconds_mean": null,
+        "final_geometry_median": {
+          "depth_m": -0.12403868948092234,
+          "lateral_m": 0.037313925196839196,
+          "tilt_rad": 0.1699411354344399
+        },
+        "timeouts_before_socket": 100,
+        "intervention_steps": 0
+      },
+      "by_station": {
+        "A": {
+          "episodes": 50,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_wilson95": [
+            6.938893903907228e-18,
+            0.07134759913335872
+          ],
+          "termination_counts": {
+            "time_limit": 50
+          },
+          "exception_rate": 0.0,
+          "force_limit_rate": 0.0,
+          "workspace_limit_rate": 0.0,
+          "stall_rate": 0.0,
+          "timeout_rate": 1.0,
+          "peak_force_max_N": 0.0,
+          "peak_force_p95_N": 0.0,
+          "successful_sim_seconds_mean": null,
+          "final_geometry_median": {
+            "depth_m": -0.15141553717806308,
+            "lateral_m": 0.06001330595629252,
+            "tilt_rad": 0.10790037468747782
+          },
+          "timeouts_before_socket": 50,
+          "intervention_steps": 0
+        },
+        "B": {
+          "episodes": 50,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_wilson95": [
+            6.938893903907228e-18,
+            0.07134759913335872
+          ],
+          "termination_counts": {
+            "time_limit": 50
+          },
+          "exception_rate": 0.0,
+          "force_limit_rate": 0.0,
+          "workspace_limit_rate": 0.0,
+          "stall_rate": 0.0,
+          "timeout_rate": 1.0,
+          "peak_force_max_N": 0.0,
+          "peak_force_p95_N": 0.0,
+          "successful_sim_seconds_mean": null,
+          "final_geometry_median": {
+            "depth_m": -0.10003903289860783,
+            "lateral_m": 0.018466811301208842,
+            "tilt_rad": 0.235629007465675
+          },
+          "timeouts_before_socket": 50,
+          "intervention_steps": 0
+        }
+      },
+      "engineering_target_met": false,
+      "wall_seconds": 1073.4535412850091
+    },
+    "sac_human": {
+      "overall": {
+        "episodes": 100,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_wilson95": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "termination_counts": {
+          "time_limit": 50,
+          "arm_collision": 50
+        },
+        "exception_rate": 0.0,
+        "force_limit_rate": 0.0,
+        "workspace_limit_rate": 0.0,
+        "stall_rate": 0.0,
+        "timeout_rate": 0.5,
+        "peak_force_max_N": 0.0,
+        "peak_force_p95_N": 0.0,
+        "successful_sim_seconds_mean": null,
+        "final_geometry_median": {
+          "depth_m": -0.0433141537354879,
+          "lateral_m": 0.02311951416701582,
+          "tilt_rad": 0.06930531085029752
+        },
+        "timeouts_before_socket": 50,
+        "intervention_steps": 0
+      },
+      "by_station": {
+        "A": {
+          "episodes": 50,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_wilson95": [
+            6.938893903907228e-18,
+            0.07134759913335872
+          ],
+          "termination_counts": {
+            "time_limit": 50
+          },
+          "exception_rate": 0.0,
+          "force_limit_rate": 0.0,
+          "workspace_limit_rate": 0.0,
+          "stall_rate": 0.0,
+          "timeout_rate": 1.0,
+          "peak_force_max_N": 0.0,
+          "peak_force_p95_N": 0.0,
+          "successful_sim_seconds_mean": null,
+          "final_geometry_median": {
+            "depth_m": -0.04602706088752594,
+            "lateral_m": 0.02984276507493214,
+            "tilt_rad": 0.04554510982668355
+          },
+          "timeouts_before_socket": 50,
+          "intervention_steps": 0
+        },
+        "B": {
+          "episodes": 50,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_wilson95": [
+            6.938893903907228e-18,
+            0.07134759913335872
+          ],
+          "termination_counts": {
+            "arm_collision": 50
+          },
+          "exception_rate": 0.0,
+          "force_limit_rate": 0.0,
+          "workspace_limit_rate": 0.0,
+          "stall_rate": 0.0,
+          "timeout_rate": 0.0,
+          "peak_force_max_N": 0.0,
+          "peak_force_p95_N": 0.0,
+          "successful_sim_seconds_mean": null,
+          "final_geometry_median": {
+            "depth_m": -0.042648643112322235,
+            "lateral_m": 0.01953925228618917,
+            "tilt_rad": 0.09282512263563013
+          },
+          "timeouts_before_socket": 0,
+          "intervention_steps": 0
+        }
+      },
+      "engineering_target_met": false,
+      "wall_seconds": 692.8351003640564
+    }
+  },
+  "limitations": [
+    "Single training seed engineering evaluation; not P7b",
+    "Independent local insertion, not autonomous transport/withdrawal or continuous 20-cycle task",
+    "Human checkpoint has extra updates and offset-scene experience; not budget matched",
+    "Expert uses privileged socket geometry",
+    "P7 migration diagnostics and 3-seed long training remain separate follow-up",
+    "Images plus proprioception as network input do not alone prove causal visual recognition"
+  ]
+}

@@ -1,0 +1,27 @@
+jax==0.6.2
+jaxlib==0.6.2
+jax-cuda12-plugin==0.6.2
+jax-cuda12-pjrt==0.6.2
+numpy==1.26.4
+scipy==1.13.1
+ml-dtypes==0.5.1
+flax==0.10.6
+optax==0.2.5
+chex==0.1.89
+orbax-checkpoint==0.11.13
+distrax==0.1.5
+tensorflow==2.19.0
+tensorflow-probability==0.25.0
+tf-keras==2.19.0
+gym==0.26.2
+gymnasium==0.29.1
+opencv-python==4.10.0.84
+moviepy==1.0.3
+mujoco==3.3.7
+nvidia-cuda-nvcc-cu12>=12.8,<12.9
+nvidia-cuda-runtime-cu12>=12.8,<12.9
+nvidia-cuda-cupti-cu12>=12.8,<12.9
+nvidia-cuda-nvrtc-cu12>=12.8,<12.9
+# cuSPARSE 12.5.10.65 requires __nvJitLinkGetErrorLogSize_12_9.
+nvidia-nvjitlink-cu12>=12.9,<13
+nvidia-cudnn-cu12>=9.8,<9.9

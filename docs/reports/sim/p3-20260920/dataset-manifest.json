@@ -1,0 +1,3905 @@
+{
+  "status": "passed",
+  "dataset": "demo",
+  "format": "sim-dataset-v1",
+  "started_utc": "2026-09-20T11:53:40.090154+00:00",
+  "root_seed": 42,
+  "source": "scripted",
+  "reward_mode": "oracle",
+  "quotas": {
+    "success": 60,
+    "side_stuck": 7,
+    "orientation": 7,
+    "shallow": 7,
+    "outside": 7,
+    "timeout": 6,
+    "over_force": 6
+  },
+  "episodes": [
+    {
+      "episode_id": "ca7d0848866743a4aca1c07d314cba1d",
+      "file": "episodes/ca7d0848866743a4aca1c07d314cba1d.npz",
+      "sha256": "bbf1089281bcf5206b697235ae45cef2a3abf26af18a4425f7ac89c2b15f9ea2",
+      "seed": 1736585694,
+      "steps": 109,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015571189406381442,
+        "lateral_m": 8.417099851769418e-05,
+        "tilt_rad": 0.0020735336957741378,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.850233844703494e-05,
+          3.036675566821151e-05,
+          -0.015571189406381442
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0,
+      "video": "videos/success.mp4"
+    },
+    {
+      "episode_id": "2a8b18b71ad041ad82a9f4244aafd8cd",
+      "file": "episodes/2a8b18b71ad041ad82a9f4244aafd8cd.npz",
+      "sha256": "90af8a024df8fb13c4b020af542a107cb476caa418e1c795354e7709adf34c2b",
+      "seed": 1174474401,
+      "steps": 113,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015566891198272696,
+        "lateral_m": 8.261823160946299e-05,
+        "tilt_rad": 0.002021736943008855,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.890212542417778e-05,
+          2.4499526481591156e-05,
+          -0.015566891198272696
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "e997e6e627ba474bbb659070b166b5ea",
+      "file": "episodes/e997e6e627ba474bbb659070b166b5ea.npz",
+      "sha256": "8587c82e440dd674f87e513dea5b8226dac4bfd7a24ba19f9282787e972fdfb1",
+      "seed": 644229610,
+      "steps": 113,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015573976353412212,
+        "lateral_m": 8.039599374016919e-05,
+        "tilt_rad": 0.0018831293228250476,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.946595262889927e-05,
+          1.2193366321523445e-05,
+          -0.015573976353412212
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "2b04e1e59bb946a192785eb28a8b9726",
+      "file": "episodes/2b04e1e59bb946a192785eb28a8b9726.npz",
+      "sha256": "e506affa99b9f6de559ee638cce138443126536c09425b0dbd18b6b423a750d2",
+      "seed": 2060924057,
+      "steps": 110,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.01556539391823221,
+        "lateral_m": 8.314122991760745e-05,
+        "tilt_rad": 0.0020511904637730873,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.847383654734011e-05,
+          2.7464906512744766e-05,
+          -0.01556539391823221
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "94bae820b23548238fa17dc43ad2f41f",
+      "file": "episodes/94bae820b23548238fa17dc43ad2f41f.npz",
+      "sha256": "b528ebacad9bee32d13a84acdad457c6e7e933703c9b1d11d51692d8dbaf1b76",
+      "seed": 1427756234,
+      "steps": 109,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015570497891328989,
+        "lateral_m": 8.216541435161034e-05,
+        "tilt_rad": 0.0020093324330096507,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.859497187731322e-05,
+          2.3957998897574032e-05,
+          -0.015570497891328989
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "ae5fa70cb83d482392a3a206e4569fd5",
+      "file": "episodes/ae5fa70cb83d482392a3a206e4569fd5.npz",
+      "sha256": "1d3f1a8dffb0b26760c54469adb5678fae0b073c4dd9e7f1521830fc8f33688a",
+      "seed": 1678403138,
+      "steps": 112,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.01557346830048734,
+        "lateral_m": 8.22862284238338e-05,
+        "tilt_rad": 0.0019912130625635307,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.916780958291036e-05,
+          2.2438389292981766e-05,
+          -0.01557346830048734
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "7d7e41a3aace4a9d92eef190a5e73c0a",
+      "file": "episodes/7d7e41a3aace4a9d92eef190a5e73c0a.npz",
+      "sha256": "90ea29630efb37790d0b91d230ed72f58bd557aed2dc87d6ce06cd4f7411b76d",
+      "seed": 1672354784,
+      "steps": 112,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015566806571498941,
+        "lateral_m": 8.022826475174759e-05,
+        "tilt_rad": 0.0018732136632892643,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.955470906583952e-05,
+          1.0374137579873078e-05,
+          -0.015566806571498941
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "14c27ac0bce34e89947fa5a5af391a3b",
+      "file": "episodes/14c27ac0bce34e89947fa5a5af391a3b.npz",
+      "sha256": "639350de0c250dbc8cd2154a403fcfd5eb142528ee1e14cf8f76c145bac89549",
+      "seed": 1837539062,
+      "steps": 112,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015569928262642516,
+        "lateral_m": 8.005703794771707e-05,
+        "tilt_rad": 0.001864115808322165,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.940558593835609e-05,
+          1.0192264063914188e-05,
+          -0.015569928262642516
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "8993cd1fe77a4156a7efbd1dce74e830",
+      "file": "episodes/8993cd1fe77a4156a7efbd1dce74e830.npz",
+      "sha256": "428ccc8dfb4b2a03a132b62dd254620a38f5bb645a41d51868c6e1d62dd36197",
+      "seed": 1703992263,
+      "steps": 114,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015569513347860022,
+        "lateral_m": 8.157731179633842e-05,
+        "tilt_rad": 0.001959021063124775,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.938760810902432e-05,
+          1.8774063988518592e-05,
+          -0.015569513347860022
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "a08e982bcc7c452785af8b43ecd16b69",
+      "file": "episodes/a08e982bcc7c452785af8b43ecd16b69.npz",
+      "sha256": "c5f37fc102e6bfbaab43a6b15d99c939700a8b206bda6850b2bc282027ad057d",
+      "seed": 80020199,
+      "steps": 106,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015569532746833512,
+        "lateral_m": 7.954681634333389e-05,
+        "tilt_rad": 0.0017881446977361542,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.948135503116117e-05,
+          3.226483034296263e-06,
+          -0.015569532746833512
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "8ab07ed8a28d47adb8bf1338e44dfb61",
+      "file": "episodes/8ab07ed8a28d47adb8bf1338e44dfb61.npz",
+      "sha256": "883548d1a1ac28a3225adcba5404192bbb848eba10d8a08153e5766499c777ce",
+      "seed": 892939586,
+      "steps": 110,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015567888605346282,
+        "lateral_m": 8.051861092381214e-05,
+        "tilt_rad": 0.0017124559573704825,
+        "shaft_clear": true,
+        "tip_fixture": [
+          8.049922670118537e-05,
+          -1.7666934118297555e-06,
+          -0.015567888605346282
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "213b2ac3690b4470841a816af9ffb82a",
+      "file": "episodes/213b2ac3690b4470841a816af9ffb82a.npz",
+      "sha256": "d4b9f02f0de800a5e12580c94a2b1be2527ff01e1acea6890aaa9fd842f08711",
+      "seed": 271185799,
+      "steps": 112,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015572941829903781,
+        "lateral_m": 8.038197720912486e-05,
+        "tilt_rad": 0.0018339350074650861,
+        "shaft_clear": true,
+        "tip_fixture": [
+          8.003582023916637e-05,
+          7.451827875905037e-06,
+          -0.015572941829903781
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "edf6053291b04e5f9889740fb655ea2c",
+      "file": "episodes/edf6053291b04e5f9889740fb655ea2c.npz",
+      "sha256": "946c03f7f76bfdabcc456d57b85d5c876c1594e5bfd14d4562b24839cf1e616e",
+      "seed": 746248808,
+      "steps": 109,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015567027701370775,
+        "lateral_m": 7.995009647291229e-05,
+        "tilt_rad": 0.001818199509730511,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.975698709427921e-05,
+          5.553461593543342e-06,
+          -0.015567027701370775
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "f5d6c395bc2f4ed3b9a99ad895f291f9",
+      "file": "episodes/f5d6c395bc2f4ed3b9a99ad895f291f9.npz",
+      "sha256": "9cbc3daaa45f4ac1918f9fbf03f24bc0a6297c2ce6e58e1d60e87af8f49ed273",
+      "seed": 66180791,
+      "steps": 107,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015565731098394306,
+        "lateral_m": 7.988051547652803e-05,
+        "tilt_rad": 0.0018590104413532711,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.93519008687328e-05,
+          9.174561641551962e-06,
+          -0.015565731098394306
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "104c2a9f9c294643b1726d90afc10502",
+      "file": "episodes/104c2a9f9c294643b1726d90afc10502.npz",
+      "sha256": "c74edcf3dc9f20989319703f5789f8410caae3def323896f496e1e55d8a79b15",
+      "seed": 897559527,
+      "steps": 111,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015572272690325767,
+        "lateral_m": 8.041631064151769e-05,
+        "tilt_rad": 0.0017066841762355836,
+        "shaft_clear": true,
+        "tip_fixture": [
+          8.040115983737672e-05,
+          -1.560933694194435e-06,
+          -0.015572272690325767
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "31469b3b06db4aeea0d50ded50821b78",
+      "file": "episodes/31469b3b06db4aeea0d50ded50821b78.npz",
+      "sha256": "84dd3fa2f041b5b29701a6f4d05fc518343a1fd1b046610fed4c33002ab04b4b",
+      "seed": 1514331005,
+      "steps": 114,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.01556890405663423,
+        "lateral_m": 8.511353501688108e-05,
+        "tilt_rad": 0.0020988316338112723,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.88108673210391e-05,
+          3.214282245191628e-05,
+          -0.01556890405663423
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "fb6418be384045478dbea8a94d1763f6",
+      "file": "episodes/fb6418be384045478dbea8a94d1763f6.npz",
+      "sha256": "670a532629680a15fdf0b00d820e495e8cb680ec1b6c6d369297dbf5ba47b77c",
+      "seed": 709091162,
+      "steps": 113,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015566753159031162,
+        "lateral_m": 8.336737041499963e-05,
+        "tilt_rad": 0.002042504335752016,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.898664173002832e-05,
+          2.6668874706742045e-05,
+          -0.015566753159031162
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "eef31d3800db46d899da32468e6fb1f4",
+      "file": "episodes/eef31d3800db46d899da32468e6fb1f4.npz",
+      "sha256": "bdce2d80a0a8f33bf7bad5c086646520d9d81b0201fc0cf3f1837b0444c5f041",
+      "seed": 1836270209,
+      "steps": 108,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015566220658306085,
+        "lateral_m": 8.33322849076715e-05,
+        "tilt_rad": 0.0020576176134874786,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.844441946393236e-05,
+          2.8120148699819617e-05,
+          -0.015566220658306085
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "7591342685d84a339e2c35b1e86dc95e",
+      "file": "episodes/7591342685d84a339e2c35b1e86dc95e.npz",
+      "sha256": "6b73539e8a5aa953fefdbf2cade0b179ad34f66781c9a0e6988bf846b9aebd60",
+      "seed": 222056180,
+      "steps": 113,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.01556664951106495,
+        "lateral_m": 8.444873301510318e-05,
+        "tilt_rad": 0.0020793829371759296,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.876672990306157e-05,
+          3.0453091275506374e-05,
+          -0.01556664951106495
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "842c8dee067e4250841b4ab5090b3e75",
+      "file": "episodes/842c8dee067e4250841b4ab5090b3e75.npz",
+      "sha256": "43139d8ac5409fce6fcc55636f221923bc2db732d851fca0b40c8ae0103c37ad",
+      "seed": 1421454815,
+      "steps": 110,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015565714332096948,
+        "lateral_m": 8.048978554052046e-05,
+        "tilt_rad": 0.0019099290385375016,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.928736623427751e-05,
+          1.3860704599353065e-05,
+          -0.015565714332096948
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "83b32f1747984767b2ac6feb61b7afa9",
+      "file": "episodes/83b32f1747984767b2ac6feb61b7afa9.npz",
+      "sha256": "8b2894d6044d2b21811e96ba5a16ce6571153daec8ce5a713087228c3e238b4a",
+      "seed": 1466836313,
+      "steps": 109,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015570014377132648,
+        "lateral_m": 8.066813034299339e-05,
+        "tilt_rad": 0.001943332129657389,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.875492558440106e-05,
+          1.746450541039233e-05,
+          -0.015570014377132648
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "5ed4cca40b40409ba1643c804c6f9630",
+      "file": "episodes/5ed4cca40b40409ba1643c804c6f9630.npz",
+      "sha256": "02a885caeac74cfc7d05cac25ab9f3e0e0b54b090f90de4b592f2b32fa74c7b6",
+      "seed": 594336853,
+      "steps": 114,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015571386132903892,
+        "lateral_m": 8.074967848546503e-05,
+        "tilt_rad": 0.0018960178338107139,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.971108658014904e-05,
+          1.2909424918173463e-05,
+          -0.015571386132903892
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "95fa2fa3bd934696bfe6388cf19c1fb4",
+      "file": "episodes/95fa2fa3bd934696bfe6388cf19c1fb4.npz",
+      "sha256": "3699351b787cc40bd3769045411ed6563e75fbe34c27e7a24b2042c12a36239d",
+      "seed": 404210475,
+      "steps": 113,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015567470512394207,
+        "lateral_m": 8.398087882376665e-05,
+        "tilt_rad": 0.0020611047913567325,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.895661212453298e-05,
+          2.861191027925661e-05,
+          -0.015567470512394207
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "0b31adf775224952b8186befa0cdff38",
+      "file": "episodes/0b31adf775224952b8186befa0cdff38.npz",
+      "sha256": "6545771d4a676f1885909711f2fa370e62700c75570787bc05b7a58c57113230",
+      "seed": 301129323,
+      "steps": 111,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015571819900674334,
+        "lateral_m": 8.031212228244662e-05,
+        "tilt_rad": 0.0017828970123116817,
+        "shaft_clear": true,
+        "tip_fixture": [
+          8.025784825926787e-05,
+          2.952080334779473e-06,
+          -0.015571819900674334
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "64bbea41d6264185ab18c23548c9fc80",
+      "file": "episodes/64bbea41d6264185ab18c23548c9fc80.npz",
+      "sha256": "612181cb37a951791b80a1f563937d558365291dc53f2bbdb6737dd099a41445",
+      "seed": 1002275622,
+      "steps": 107,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015571620426424466,
+        "lateral_m": 8.012285283636972e-05,
+        "tilt_rad": 0.001748234886825365,
+        "shaft_clear": true,
+        "tip_fixture": [
+          8.012268965228748e-05,
+          1.617081376549198e-07,
+          -0.015571620426424466
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "caa01e8852d346039eb0d08bf2ecf548",
+      "file": "episodes/caa01e8852d346039eb0d08bf2ecf548.npz",
+      "sha256": "7d4c4be59e44178ccfaa4ecb52e4b6832e6cf8d1c165af39f4d57498fa4439c9",
+      "seed": 1261957103,
+      "steps": 108,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.01556935954690223,
+        "lateral_m": 8.064086512915094e-05,
+        "tilt_rad": 0.001726208433771761,
+        "shaft_clear": true,
+        "tip_fixture": [
+          8.063134183009154e-05,
+          -1.2392915140679842e-06,
+          -0.01556935954690223
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "584f58f999ce4d76acadb831a2c2a69b",
+      "file": "episodes/584f58f999ce4d76acadb831a2c2a69b.npz",
+      "sha256": "1d7147d02dfef637330ed81f20e1615f931a10a01333ed5fb050d2795d77015f",
+      "seed": 1807519375,
+      "steps": 110,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015572383807593699,
+        "lateral_m": 8.014426709003913e-05,
+        "tilt_rad": 0.0017680366360790928,
+        "shaft_clear": true,
+        "tip_fixture": [
+          8.012244975613442e-05,
+          1.8699177723218566e-06,
+          -0.015572383807593699
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "83f9d8a49a8442e6a255f7c1a72811fb",
+      "file": "episodes/83f9d8a49a8442e6a255f7c1a72811fb.npz",
+      "sha256": "c86273f69d28f3e7291f10a07792ec1d2427fa3910089ce9913a0b5f1cab14f3",
+      "seed": 1511897303,
+      "steps": 111,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015574749803966611,
+        "lateral_m": 8.091664608032435e-05,
+        "tilt_rad": 0.0017031088123858954,
+        "shaft_clear": true,
+        "tip_fixture": [
+          8.089779480016349e-05,
+          -1.7465421148975079e-06,
+          -0.015574749803966611
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "175e5bd048e342789116df89dbd2c1a4",
+      "file": "episodes/175e5bd048e342789116df89dbd2c1a4.npz",
+      "sha256": "e758b0839d0142dc1279cd450b90e6143417a2d4364cd7cce0fb36df3b239e0d",
+      "seed": 2139123184,
+      "steps": 112,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.01557412954713273,
+        "lateral_m": 8.041247761558475e-05,
+        "tilt_rad": 0.0018075131357696162,
+        "shaft_clear": true,
+        "tip_fixture": [
+          8.023483351276081e-05,
+          5.3421014082917885e-06,
+          -0.01557412954713273
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "d069d35a828d47e5aed2be568922bb0d",
+      "file": "episodes/d069d35a828d47e5aed2be568922bb0d.npz",
+      "sha256": "5c0eda27d26dbd04aa8373491c7375f659d0eeb3a4f9bc33204b99bb0b8ef732",
+      "seed": 957106490,
+      "steps": 106,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.01557043039472172,
+        "lateral_m": 8.015051785179561e-05,
+        "tilt_rad": 0.0017124438445904591,
+        "shaft_clear": true,
+        "tip_fixture": [
+          8.012356932026943e-05,
+          -2.078256791396628e-06,
+          -0.01557043039472172
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "cc3a352dc5004c97b87aadef2cb6c0e0",
+      "file": "episodes/cc3a352dc5004c97b87aadef2cb6c0e0.npz",
+      "sha256": "df1be6c6ab2eb76cb89fe50c09fd30c9a0b50033de400d1c097f03163730c04c",
+      "seed": 967354416,
+      "steps": 108,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015566114576481962,
+        "lateral_m": 7.993960678612317e-05,
+        "tilt_rad": 0.0017554535356785778,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.99393498050639e-05,
+          2.0269648152107945e-07,
+          -0.015566114576481962
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "c3704766f1134d759554fa55f48b2b44",
+      "file": "episodes/c3704766f1134d759554fa55f48b2b44.npz",
+      "sha256": "44a3877552fbdffad4f6bbe19337c2f56201c195852c9d30caa9c4fe0205265e",
+      "seed": 460817047,
+      "steps": 111,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.0155674898860697,
+        "lateral_m": 7.978971895984224e-05,
+        "tilt_rad": 0.0017834770523334385,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.974703475400118e-05,
+          2.609540119395676e-06,
+          -0.0155674898860697
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "62e74f192ba6425b92588b056dc4a0e9",
+      "file": "episodes/62e74f192ba6425b92588b056dc4a0e9.npz",
+      "sha256": "9c06810f62cf8c60bfc7662e2f48ab4d08574554d581ae14722c0dfd8bcd8593",
+      "seed": 593882983,
+      "steps": 112,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015572324833953571,
+        "lateral_m": 8.02888864652074e-05,
+        "tilt_rad": 0.0018324713632701093,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.996050768496064e-05,
+          7.254136791260213e-06,
+          -0.015572324833953571
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "c9482d0530cf47b28ee0aa6c65e42eb5",
+      "file": "episodes/c9482d0530cf47b28ee0aa6c65e42eb5.npz",
+      "sha256": "ae526783289027a6d6ffbe8a49bf46305a20596a53b7980b794860eb501e4daf",
+      "seed": 1803345379,
+      "steps": 113,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015567498304202562,
+        "lateral_m": 8.061271022780882e-05,
+        "tilt_rad": 0.0018949994950260964,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.964018725555739e-05,
+          1.2483974694480402e-05,
+          -0.015567498304202562
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "9e0d5d6dd1f44009b12ef8dc26e8511c",
+      "file": "episodes/9e0d5d6dd1f44009b12ef8dc26e8511c.npz",
+      "sha256": "8385602c8fdc907d8e7f6d6e153fc272cd3a6a55d2c67ad12d7b2060ffc87231",
+      "seed": 1839565134,
+      "steps": 109,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015574515933623741,
+        "lateral_m": 8.245359178142628e-05,
+        "tilt_rad": 0.0020034923150081506,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.898166102580283e-05,
+          2.367471265429141e-05,
+          -0.015574515933623741
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "b9681dd5facb4f14a3067bffdfa6c151",
+      "file": "episodes/b9681dd5facb4f14a3067bffdfa6c151.npz",
+      "sha256": "bb08160e61b0e299d95b318799aa7d5a097da938cd506358d68541073dba44d4",
+      "seed": 994727096,
+      "steps": 113,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015568630257184995,
+        "lateral_m": 8.174610042065862e-05,
+        "tilt_rad": 0.0019885886355982393,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.881185477916316e-05,
+          2.1705217811680696e-05,
+          -0.015568630257184995
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "ad4c2e9e7b014e93817b99180081bc76",
+      "file": "episodes/ad4c2e9e7b014e93817b99180081bc76.npz",
+      "sha256": "d8a3d3f9789362e6249f82c9cacb1412b1f95c5c2352771910a5e6d3c099b6e4",
+      "seed": 1832669037,
+      "steps": 109,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015566852102397999,
+        "lateral_m": 8.010896318269194e-05,
+        "tilt_rad": 0.0017106121004160355,
+        "shaft_clear": true,
+        "tip_fixture": [
+          8.008258127094958e-05,
+          -2.0557624346329858e-06,
+          -0.015566852102397999
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "35c4e81c27e243749309f81e92057158",
+      "file": "episodes/35c4e81c27e243749309f81e92057158.npz",
+      "sha256": "7dd16869680f8b920df09fd796218aadd6d286b419549e8113fd02f84c7f872c",
+      "seed": 203355300,
+      "steps": 108,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015567275450309,
+        "lateral_m": 7.994895844755547e-05,
+        "tilt_rad": 0.0018923350301290431,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.898956753116663e-05,
+          1.2348448408128707e-05,
+          -0.015567275450309
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "aef3df0ecdad4506ae15b20b976b996d",
+      "file": "episodes/aef3df0ecdad4506ae15b20b976b996d.npz",
+      "sha256": "ef01d31d695cdb30dade68688f7d39a73c64c72ba695aeffaf58c69000bcd65e",
+      "seed": 1728507548,
+      "steps": 109,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015574142175322155,
+        "lateral_m": 8.189032386586099e-05,
+        "tilt_rad": 0.00197572109750994,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.917539152249708e-05,
+          2.0911301253506404e-05,
+          -0.015574142175322155
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "15c1516208e948398962b3843c4c82bf",
+      "file": "episodes/15c1516208e948398962b3843c4c82bf.npz",
+      "sha256": "737f38e7f292c180870501c0111fe6bb6a470ae71a3eace9659578d1d2520638",
+      "seed": 366345608,
+      "steps": 109,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.01556654574396054,
+        "lateral_m": 8.080577867533708e-05,
+        "tilt_rad": 0.0019256881021180081,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.934059988741704e-05,
+          1.5318063742926564e-05,
+          -0.01556654574396054
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "5597e19d7be24b509fa5f91c09036d15",
+      "file": "episodes/5597e19d7be24b509fa5f91c09036d15.npz",
+      "sha256": "fd0ceeadfc9d40cfdf697c9c2dc06b81a66dcaf252487242b0d8976e8108dbbb",
+      "seed": 877308530,
+      "steps": 113,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015565144581684252,
+        "lateral_m": 8.440657018863057e-05,
+        "tilt_rad": 0.0021146846020181393,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.824864019876457e-05,
+          3.164837117534653e-05,
+          -0.015565144581684252
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "a5dd42ff1da0442eaf149d19a60cee5a",
+      "file": "episodes/a5dd42ff1da0442eaf149d19a60cee5a.npz",
+      "sha256": "05405ffda0e3c3ae6af120be888ba8dda43ce95efab9aac6d0c58373c60a72e5",
+      "seed": 699704561,
+      "steps": 111,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.01557418000986346,
+        "lateral_m": 8.049837309290621e-05,
+        "tilt_rad": 0.0017140298491558927,
+        "shaft_clear": true,
+        "tip_fixture": [
+          8.048525903506281e-05,
+          -1.4529792371420968e-06,
+          -0.01557418000986346
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "9f4d8fdba78b4fc49612db7835c69c0e",
+      "file": "episodes/9f4d8fdba78b4fc49612db7835c69c0e.npz",
+      "sha256": "0fdce1f370f41b6d69d21513c78bfb7ff62e398d050bb310865d5e396b2629ee",
+      "seed": 1214129892,
+      "steps": 112,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015572250888974667,
+        "lateral_m": 8.017579590857921e-05,
+        "tilt_rad": 0.001818964971776658,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.992467479579413e-05,
+          6.340710398740569e-06,
+          -0.015572250888974667
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "c35d22ce106d4520ab561d55e8cfe5a4",
+      "file": "episodes/c35d22ce106d4520ab561d55e8cfe5a4.npz",
+      "sha256": "6f26ae79f5be548a682be151cfb3475f3ef8228261dd54acf437ab9bcdf5f3e0",
+      "seed": 982296541,
+      "steps": 106,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.01556802588209755,
+        "lateral_m": 8.026384176239511e-05,
+        "tilt_rad": 0.0016982756014716587,
+        "shaft_clear": true,
+        "tip_fixture": [
+          8.022717947444891e-05,
+          -2.4256891872959687e-06,
+          -0.01556802588209755
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "12663f4cfc1b4a3ba7fa5ec09067dfca",
+      "file": "episodes/12663f4cfc1b4a3ba7fa5ec09067dfca.npz",
+      "sha256": "bfc96903f6c09cbe1acd50159d47a0b29a9cc755af86ff5fccaa7c5c1385d8da",
+      "seed": 1008363332,
+      "steps": 107,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015569183043054095,
+        "lateral_m": 8.010459234776909e-05,
+        "tilt_rad": 0.0016922522226369547,
+        "shaft_clear": true,
+        "tip_fixture": [
+          8.005643766135564e-05,
+          -2.7771395672069303e-06,
+          -0.015569183043054095
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "47d22bb008994ddc9e89553c95c7918e",
+      "file": "episodes/47d22bb008994ddc9e89553c95c7918e.npz",
+      "sha256": "aca605208c9c9172365e55797fd91b217d3c5e2425264de3a3b242bc875d07c0",
+      "seed": 1627980851,
+      "steps": 112,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015574159268014694,
+        "lateral_m": 8.034885691021071e-05,
+        "tilt_rad": 0.0017997654463424904,
+        "shaft_clear": true,
+        "tip_fixture": [
+          8.021966476063278e-05,
+          4.554579285642842e-06,
+          -0.015574159268014694
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "78f2589a150745c082b71d84ceb5c185",
+      "file": "episodes/78f2589a150745c082b71d84ceb5c185.npz",
+      "sha256": "0be3f5c5c0e462d8e7a60cc442484edacbcd135107056d326bf6cdfebfdbf3e9",
+      "seed": 1468235937,
+      "steps": 108,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015566253876608795,
+        "lateral_m": 7.98285133649905e-05,
+        "tilt_rad": 0.0018719273364303248,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.914633994969206e-05,
+          1.0413857048771453e-05,
+          -0.015566253876608795
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "3eb3104c19384501b94dbebd4de0a3ae",
+      "file": "episodes/3eb3104c19384501b94dbebd4de0a3ae.npz",
+      "sha256": "3cfb00594a23ffef1eecdbf5a807c29a9aafe46f79066d0c75731dbc013ed856",
+      "seed": 832103413,
+      "steps": 111,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015567473284054039,
+        "lateral_m": 8.012162222640705e-05,
+        "tilt_rad": 0.001783552664374419,
+        "shaft_clear": true,
+        "tip_fixture": [
+          8.007991875352233e-05,
+          2.584755427568767e-06,
+          -0.015567473284054039
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "73c1b3a8e18748a1af0dda3f753c0bc2",
+      "file": "episodes/73c1b3a8e18748a1af0dda3f753c0bc2.npz",
+      "sha256": "10df75fac89718a54429391b359ec1f19c0b093719da7b2eb65b381ac16d40e2",
+      "seed": 657036833,
+      "steps": 114,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015573467529031885,
+        "lateral_m": 8.095305893380946e-05,
+        "tilt_rad": 0.001898347683683974,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.982643492428253e-05,
+          1.345875321194776e-05,
+          -0.015573467529031885
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "d9e856032cf54ae19ce7b4c4d2cdc68f",
+      "file": "episodes/d9e856032cf54ae19ce7b4c4d2cdc68f.npz",
+      "sha256": "83c195547c94d8d86831c6e17273e43e6b555e10d2ab6a74586194eb146146fe",
+      "seed": 1503807725,
+      "steps": 111,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.01556765726014923,
+        "lateral_m": 8.016196823555103e-05,
+        "tilt_rad": 0.0017389829243397192,
+        "shaft_clear": true,
+        "tip_fixture": [
+          8.016102787820176e-05,
+          -3.8827941955901394e-07,
+          -0.01556765726014923
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "db8c47c7fd5349c59ebb6b2fd45960d8",
+      "file": "episodes/db8c47c7fd5349c59ebb6b2fd45960d8.npz",
+      "sha256": "dff9329bf385b7983b752c37ad51661e61fe2784ae48d8e7411c2476d7dac1f6",
+      "seed": 1689825783,
+      "steps": 112,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015571056794659973,
+        "lateral_m": 8.032344509665465e-05,
+        "tilt_rad": 0.0017988287456484873,
+        "shaft_clear": true,
+        "tip_fixture": [
+          8.02158037847866e-05,
+          4.157000764482581e-06,
+          -0.015571056794659973
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "9c00d2ffbe424070bd278aed98374db0",
+      "file": "episodes/9c00d2ffbe424070bd278aed98374db0.npz",
+      "sha256": "ca51a2e75a8d3db95b45d530951a04f8f84cea4144918170b22fe1b1ed7fd5f6",
+      "seed": 1634534867,
+      "steps": 114,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015570052910025337,
+        "lateral_m": 8.091406219568396e-05,
+        "tilt_rad": 0.00190734997421148,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.969830317542607e-05,
+          1.3973758691378754e-05,
+          -0.015570052910025337
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "ffb99ed4597244f6a46fc202ec89f027",
+      "file": "episodes/ffb99ed4597244f6a46fc202ec89f027.npz",
+      "sha256": "84c22a8f2a372c9a8bc972f6798c6c59cf782ffae8c78e3004c2e54b5ee6127b",
+      "seed": 1418625633,
+      "steps": 108,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015567411906490521,
+        "lateral_m": 8.178634764197335e-05,
+        "tilt_rad": 0.0019957430134822,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.875620372251064e-05,
+          2.2055997729237267e-05,
+          -0.015567411906490521
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "dbb7edc406b74f68afb169cccc1506eb",
+      "file": "episodes/dbb7edc406b74f68afb169cccc1506eb.npz",
+      "sha256": "ec3d0f3f0513a49a68bb82990898523573a045958c1d5835d56cfe88240c9d37",
+      "seed": 1788162654,
+      "steps": 112,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.0155660739428932,
+        "lateral_m": 7.985606592052109e-05,
+        "tilt_rad": 0.0018582376907091763,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.933837125478618e-05,
+          9.078221793959883e-06,
+          -0.0155660739428932
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "c19d677b1bc5439e87c0cbe9be905760",
+      "file": "episodes/c19d677b1bc5439e87c0cbe9be905760.npz",
+      "sha256": "9363e777336bd080f4658b147f6ce6d9c3d614d63d9cb25b033951e7edbb71c9",
+      "seed": 994157215,
+      "steps": 111,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015568028650600176,
+        "lateral_m": 7.984816771335117e-05,
+        "tilt_rad": 0.001776067420270364,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.982122825737981e-05,
+          2.073983284100259e-06,
+          -0.015568028650600176
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "87e1972146ac40c2916c916d0c447e2e",
+      "file": "episodes/87e1972146ac40c2916c916d0c447e2e.npz",
+      "sha256": "67964bf629e94a2046150bed8961d29bd4a9c22454893b3ef267a3ed853e668b",
+      "seed": 1934070250,
+      "steps": 111,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015568546198372779,
+        "lateral_m": 7.992369977620396e-05,
+        "tilt_rad": 0.0017668916744019237,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.991038098743448e-05,
+          1.4590395333416618e-06,
+          -0.015568546198372779
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "57d7c4284f1d408eae1ff8cd8a6a43fb",
+      "file": "episodes/57d7c4284f1d408eae1ff8cd8a6a43fb.npz",
+      "sha256": "2a982a27070182f600016a2f2f063c0407fa2aa1e36ef2619f1db68ec290a62e",
+      "seed": 1058199160,
+      "steps": 110,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015575656650306587,
+        "lateral_m": 8.073159489963084e-05,
+        "tilt_rad": 0.001709807482405794,
+        "shaft_clear": true,
+        "tip_fixture": [
+          8.071445758279185e-05,
+          -1.6633556907038268e-06,
+          -0.015575656650306587
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "2d91739c62604d2e9b933f10a9852dcb",
+      "file": "episodes/2d91739c62604d2e9b933f10a9852dcb.npz",
+      "sha256": "d8fe6fdc2c9db3080712dff7167bcdc815ae2c3dd9c8d924c08c2c29d98cb8d4",
+      "seed": 15810352,
+      "steps": 110,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.01556735284425403,
+        "lateral_m": 8.046261128854714e-05,
+        "tilt_rad": 0.0017119500723978736,
+        "shaft_clear": true,
+        "tip_fixture": [
+          8.044990655392954e-05,
+          -1.4298079716659344e-06,
+          -0.01556735284425403
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "37a5e6fa1bfc4e6a90e932970c2fa26f",
+      "file": "episodes/37a5e6fa1bfc4e6a90e932970c2fa26f.npz",
+      "sha256": "72c06c40c976835d34030bc9dd7416a574f501daa0cc48c4dd20553da4dab1b6",
+      "seed": 2095132793,
+      "steps": 111,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015573640763529736,
+        "lateral_m": 8.06743526738603e-05,
+        "tilt_rad": 0.0017084739543075684,
+        "shaft_clear": true,
+        "tip_fixture": [
+          8.06539469285518e-05,
+          -1.8143936157129266e-06,
+          -0.015573640763529736
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "e7cb998348494eb49f98f94d69ee7136",
+      "file": "episodes/e7cb998348494eb49f98f94d69ee7136.npz",
+      "sha256": "c941da3945f33a2b181688eb51bd7165f3c97d9b1df0eecf1a96193c51054429",
+      "seed": 273969192,
+      "steps": 113,
+      "succeed": true,
+      "stratum": "success",
+      "requested_case": "success",
+      "quota_match": true,
+      "reason": "success",
+      "geometry": {
+        "depth_m": 0.015574020572766571,
+        "lateral_m": 8.395449820456475e-05,
+        "tilt_rad": 0.0020465946369751862,
+        "shaft_clear": true,
+        "tip_fixture": [
+          7.92184544290252e-05,
+          2.7799177085962887e-05,
+          -0.015574020572766571
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "f5f473bcdd0645b5a2224eea042b7fb6",
+      "file": "episodes/f5f473bcdd0645b5a2224eea042b7fb6.npz",
+      "sha256": "2c4a4159793b72c44f89ba139f9074b8370c4fcda9175059f76b981a57033ed1",
+      "seed": 647492256,
+      "steps": 131,
+      "succeed": false,
+      "stratum": "side_stuck",
+      "requested_case": "side_stuck",
+      "quota_match": true,
+      "reason": "stagnation",
+      "geometry": {
+        "depth_m": -4.247820264528801e-06,
+        "lateral_m": 0.014321349388700461,
+        "tilt_rad": 0.0012188060472127988,
+        "shaft_clear": true,
+        "tip_fixture": [
+          0.01432134831183609,
+          5.55376455178814e-06,
+          4.247820264528801e-06
+        ]
+      },
+      "peak_force_N": 7.1657523981101905,
+      "provider_recoveries": 0,
+      "video": "videos/side_stuck.mp4"
+    },
+    {
+      "episode_id": "d561e8695b254de9bc0a4e3225f9f0cf",
+      "file": "episodes/d561e8695b254de9bc0a4e3225f9f0cf.npz",
+      "sha256": "8db4e9d0a0457b87e03fa9c9c55be79144deb38c1949b1743831db3ead50acde",
+      "seed": 358571597,
+      "steps": 131,
+      "succeed": false,
+      "stratum": "side_stuck",
+      "requested_case": "side_stuck",
+      "quota_match": true,
+      "reason": "stagnation",
+      "geometry": {
+        "depth_m": -4.206061914920761e-06,
+        "lateral_m": 0.013643351384849978,
+        "tilt_rad": 0.0012249718017532747,
+        "shaft_clear": true,
+        "tip_fixture": [
+          0.013643350256424422,
+          5.5489649007711895e-06,
+          4.206061914920761e-06
+        ]
+      },
+      "peak_force_N": 7.061216496371456,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "5ec590604e4b46c4b9746ce959b0a571",
+      "file": "episodes/5ec590604e4b46c4b9746ce959b0a571.npz",
+      "sha256": "20f99dbec107f8171b29243840d1f6af8f904fd2ac80129b432b648e4b556a81",
+      "seed": 781482172,
+      "steps": 131,
+      "succeed": false,
+      "stratum": "side_stuck",
+      "requested_case": "side_stuck",
+      "quota_match": true,
+      "reason": "stagnation",
+      "geometry": {
+        "depth_m": -4.190535989642696e-06,
+        "lateral_m": 0.013838658220629867,
+        "tilt_rad": 0.001223389328253982,
+        "shaft_clear": true,
+        "tip_fixture": [
+          0.013838657107862468,
+          5.549631895854219e-06,
+          4.190535989642696e-06
+        ]
+      },
+      "peak_force_N": 7.026259380186209,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "e4410645ce1b4e5cb71d4315083007f8",
+      "file": "episodes/e4410645ce1b4e5cb71d4315083007f8.npz",
+      "sha256": "4d641e48d90fb132af396d92e83b78d72b3c688ed816f2c4a115b995cd2f54f0",
+      "seed": 300116149,
+      "steps": 131,
+      "succeed": false,
+      "stratum": "side_stuck",
+      "requested_case": "side_stuck",
+      "quota_match": true,
+      "reason": "stagnation",
+      "geometry": {
+        "depth_m": -4.192221402517932e-06,
+        "lateral_m": 0.013779976269343032,
+        "tilt_rad": 0.0012232448566684212,
+        "shaft_clear": true,
+        "tip_fixture": [
+          0.013779975150331872,
+          5.553367734589943e-06,
+          4.192221402517932e-06
+        ]
+      },
+      "peak_force_N": 7.149036973353685,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "a793ec1ef8744c849c75d723a15596b3",
+      "file": "episodes/a793ec1ef8744c849c75d723a15596b3.npz",
+      "sha256": "2ae6a4daef3bdfb2d67ce50eb0bd12b11fb8df1791159c711b0153c46f2f2563",
+      "seed": 1728218153,
+      "steps": 131,
+      "succeed": false,
+      "stratum": "side_stuck",
+      "requested_case": "side_stuck",
+      "quota_match": true,
+      "reason": "stagnation",
+      "geometry": {
+        "depth_m": -4.169423160525765e-06,
+        "lateral_m": 0.014010580074652767,
+        "tilt_rad": 0.001220728930311884,
+        "shaft_clear": true,
+        "tip_fixture": [
+          0.01401057897301923,
+          5.555992131301878e-06,
+          4.169423160525765e-06
+        ]
+      },
+      "peak_force_N": 7.201766948775082,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "ebcf38d0a48a404cbafb92e93d963c1f",
+      "file": "episodes/ebcf38d0a48a404cbafb92e93d963c1f.npz",
+      "sha256": "aee8cc01ab96804193f824ed14b8631d07fb147477fb51bd6f71cc10727ab2c4",
+      "seed": 417983399,
+      "steps": 131,
+      "succeed": false,
+      "stratum": "side_stuck",
+      "requested_case": "side_stuck",
+      "quota_match": true,
+      "reason": "stagnation",
+      "geometry": {
+        "depth_m": -4.212992219494033e-06,
+        "lateral_m": 0.013543839155704914,
+        "tilt_rad": 0.0012256906239906228,
+        "shaft_clear": true,
+        "tip_fixture": [
+          0.013543838015703373,
+          5.556977032793899e-06,
+          4.212992219494033e-06
+        ]
+      },
+      "peak_force_N": 7.59931590191225,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "a57fecb6ad89441fb5f1c3004a1e7050",
+      "file": "episodes/a57fecb6ad89441fb5f1c3004a1e7050.npz",
+      "sha256": "354ec8918e9e9aaed0afae08f8881b58f6bb8aa2e566465a7fca8f681a23efb3",
+      "seed": 245951442,
+      "steps": 131,
+      "succeed": false,
+      "stratum": "side_stuck",
+      "requested_case": "side_stuck",
+      "quota_match": true,
+      "reason": "stagnation",
+      "geometry": {
+        "depth_m": -4.184691259147971e-06,
+        "lateral_m": 0.013873668317205077,
+        "tilt_rad": 0.0012225236210233303,
+        "shaft_clear": true,
+        "tip_fixture": [
+          0.013873667205534467,
+          5.553908299746464e-06,
+          4.184691259147971e-06
+        ]
+      },
+      "peak_force_N": 7.119419480372486,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "d0367519267c4ff5a0e37edf86e35571",
+      "file": "episodes/d0367519267c4ff5a0e37edf86e35571.npz",
+      "sha256": "46672e6c7187a457bf637022cb8b2ee646b80c54f06d3408c2f23d21e60201c3",
+      "seed": 2110414503,
+      "steps": 200,
+      "succeed": false,
+      "stratum": "orientation",
+      "requested_case": "orientation",
+      "quota_match": true,
+      "reason": "time_limit",
+      "geometry": {
+        "depth_m": -0.003006025785820373,
+        "lateral_m": 1.5248351084927605e-05,
+        "tilt_rad": 0.0736067190412544,
+        "shaft_clear": true,
+        "tip_fixture": [
+          1.2572846360635493e-06,
+          1.5196428730235648e-05,
+          0.003006025785820373
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0,
+      "video": "videos/orientation.mp4"
+    },
+    {
+      "episode_id": "1afe5b93bf2d4f79aeddec132d3cef0c",
+      "file": "episodes/1afe5b93bf2d4f79aeddec132d3cef0c.npz",
+      "sha256": "cccb30d177f8d9113f45e48fbb34afc5e90e9dec3c6279b8906f766ef33b8e09",
+      "seed": 385379892,
+      "steps": 200,
+      "succeed": false,
+      "stratum": "orientation",
+      "requested_case": "orientation",
+      "quota_match": true,
+      "reason": "time_limit",
+      "geometry": {
+        "depth_m": -0.0029960075148587097,
+        "lateral_m": 2.7358363346570887e-05,
+        "tilt_rad": 0.06546618639502985,
+        "shaft_clear": true,
+        "tip_fixture": [
+          -2.0571180076728458e-05,
+          1.8036257795169246e-05,
+          0.0029960075148587097
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "58be3bcc69f2499d9b82c127f4109301",
+      "file": "episodes/58be3bcc69f2499d9b82c127f4109301.npz",
+      "sha256": "513be03ab535d2d74989ac3922f33a138798e72f2493ab0e08163c4567748f18",
+      "seed": 208792589,
+      "steps": 200,
+      "succeed": false,
+      "stratum": "orientation",
+      "requested_case": "orientation",
+      "quota_match": true,
+      "reason": "time_limit",
+      "geometry": {
+        "depth_m": -0.002996159653618071,
+        "lateral_m": 3.153885971395957e-05,
+        "tilt_rad": 0.06601381090334321,
+        "shaft_clear": true,
+        "tip_fixture": [
+          -2.5733438943237774e-05,
+          1.823430262476401e-05,
+          0.002996159653618071
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "83ee6cdc1b24410d8c171c477a58c804",
+      "file": "episodes/83ee6cdc1b24410d8c171c477a58c804.npz",
+      "sha256": "29c790625ae7a7dd84d678abafd9a3162f498b1e1746d54b35ee7e9819b4a0f5",
+      "seed": 1539871362,
+      "steps": 200,
+      "succeed": false,
+      "stratum": "orientation",
+      "requested_case": "orientation",
+      "quota_match": true,
+      "reason": "time_limit",
+      "geometry": {
+        "depth_m": -0.0030178580125312486,
+        "lateral_m": 3.078510928176092e-05,
+        "tilt_rad": 0.08353463011092985,
+        "shaft_clear": true,
+        "tip_fixture": [
+          2.8499427720360933e-05,
+          1.164068610958499e-05,
+          0.0030178580125312486
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "8709fa83a1cc4b26abba5a5b7d8e83af",
+      "file": "episodes/8709fa83a1cc4b26abba5a5b7d8e83af.npz",
+      "sha256": "b6109edf8a1518f5ad549127c0ede53958b51f176c255f528c693a8f791ba47c",
+      "seed": 514446382,
+      "steps": 200,
+      "succeed": false,
+      "stratum": "orientation",
+      "requested_case": "orientation",
+      "quota_match": true,
+      "reason": "time_limit",
+      "geometry": {
+        "depth_m": -0.0030130831174040133,
+        "lateral_m": 1.4788799547577028e-05,
+        "tilt_rad": 0.08226864100873262,
+        "shaft_clear": true,
+        "tip_fixture": [
+          6.352416991503719e-06,
+          1.3354976242003179e-05,
+          0.0030130831174040133
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "03bb3a3e072b4eecacdb6314bab67e55",
+      "file": "episodes/03bb3a3e072b4eecacdb6314bab67e55.npz",
+      "sha256": "3d983822c3d9f30adbfdce0658638b7a2ff1d23d405e8c01c166dd14699a9c2d",
+      "seed": 74502570,
+      "steps": 200,
+      "succeed": false,
+      "stratum": "orientation",
+      "requested_case": "orientation",
+      "quota_match": true,
+      "reason": "time_limit",
+      "geometry": {
+        "depth_m": -0.002999686312610224,
+        "lateral_m": 2.1663300172887186e-05,
+        "tilt_rad": 0.06743708630617773,
+        "shaft_clear": true,
+        "tip_fixture": [
+          -1.3234158543545751e-05,
+          1.7150965629518034e-05,
+          0.002999686312610224
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "f3daa124307940e99a0cccbfaef5de6a",
+      "file": "episodes/f3daa124307940e99a0cccbfaef5de6a.npz",
+      "sha256": "164e9965da6577ffa2f4fc8b972cd9d437065416a115fe73643d729f231e7715",
+      "seed": 985514051,
+      "steps": 200,
+      "succeed": false,
+      "stratum": "orientation",
+      "requested_case": "orientation",
+      "quota_match": true,
+      "reason": "time_limit",
+      "geometry": {
+        "depth_m": -0.003001558619097587,
+        "lateral_m": 1.8967180193338142e-05,
+        "tilt_rad": 0.06807462882753425,
+        "shaft_clear": true,
+        "tip_fixture": [
+          -8.912773577743001e-06,
+          1.6742651869953128e-05,
+          0.003001558619097587
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "b7b350e77abd44aab0f45ddf671b54cb",
+      "file": "episodes/b7b350e77abd44aab0f45ddf671b54cb.npz",
+      "sha256": "f8cad914d5c8fae4d4fdf25d86fbe8d2bd407287d18256b490bd85d0761fa9cc",
+      "seed": 689805499,
+      "steps": 200,
+      "succeed": false,
+      "stratum": "shallow",
+      "requested_case": "shallow",
+      "quota_match": true,
+      "reason": "time_limit",
+      "geometry": {
+        "depth_m": 0.010376462333704772,
+        "lateral_m": 6.619190671250829e-05,
+        "tilt_rad": 0.0012805211993336036,
+        "shaft_clear": true,
+        "tip_fixture": [
+          6.391455436921572e-05,
+          1.721331618317538e-05,
+          -0.010376462333704772
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0,
+      "video": "videos/shallow.mp4"
+    },
+    {
+      "episode_id": "5df7df7728a04b4a95b5771a3ba60181",
+      "file": "episodes/5df7df7728a04b4a95b5771a3ba60181.npz",
+      "sha256": "1793ea5fd526385a93e42a46af1067fc2732cae7159fb848ba1eafb68498a7eb",
+      "seed": 1221362329,
+      "steps": 200,
+      "succeed": false,
+      "stratum": "shallow",
+      "requested_case": "shallow",
+      "quota_match": true,
+      "reason": "time_limit",
+      "geometry": {
+        "depth_m": 0.009454645515285114,
+        "lateral_m": 6.880726057497834e-05,
+        "tilt_rad": 0.0013914433137411043,
+        "shaft_clear": true,
+        "tip_fixture": [
+          6.599927961962313e-05,
+          1.9455955322825125e-05,
+          -0.009454645515285114
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "788e87dc34b7457d9bdfcbc088b1af15",
+      "file": "episodes/788e87dc34b7457d9bdfcbc088b1af15.npz",
+      "sha256": "1496911ac77f6d52925b3675c102cbc325c9ba34d39ff0c81dbd3cb19c1556d8",
+      "seed": 1917962804,
+      "steps": 200,
+      "succeed": false,
+      "stratum": "shallow",
+      "requested_case": "shallow",
+      "quota_match": true,
+      "reason": "time_limit",
+      "geometry": {
+        "depth_m": 0.010399599406548384,
+        "lateral_m": 6.859241124464548e-05,
+        "tilt_rad": 0.0011185474932665722,
+        "shaft_clear": true,
+        "tip_fixture": [
+          6.730700653450635e-05,
+          1.3216873749812689e-05,
+          -0.010399599406548384
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "f34e7e881dfc486cae5d28fe28c2a3d1",
+      "file": "episodes/f34e7e881dfc486cae5d28fe28c2a3d1.npz",
+      "sha256": "0d8b4a94f1e6fdff6ae9ececc7f0b568cc4539371b9f86b75c563f276ad2943d",
+      "seed": 1711206292,
+      "steps": 200,
+      "succeed": false,
+      "stratum": "shallow",
+      "requested_case": "shallow",
+      "quota_match": true,
+      "reason": "time_limit",
+      "geometry": {
+        "depth_m": 0.009731003243105277,
+        "lateral_m": 6.822022868539948e-05,
+        "tilt_rad": 0.0012106538623953436,
+        "shaft_clear": true,
+        "tip_fixture": [
+          6.646208112692477e-05,
+          1.538802697444583e-05,
+          -0.009731003243105277
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "99af09e81c024264be07c07f156e3ce2",
+      "file": "episodes/99af09e81c024264be07c07f156e3ce2.npz",
+      "sha256": "d0e9b655c1076940c1a0857834979fe07633a4fd958726c5d43ba09d8bb8970d",
+      "seed": 1545034907,
+      "steps": 200,
+      "succeed": false,
+      "stratum": "shallow",
+      "requested_case": "shallow",
+      "quota_match": true,
+      "reason": "time_limit",
+      "geometry": {
+        "depth_m": 0.009981579181469774,
+        "lateral_m": 7.061010227107417e-05,
+        "tilt_rad": 0.0014382496254938643,
+        "shaft_clear": true,
+        "tip_fixture": [
+          6.760714349158696e-05,
+          2.03730383507106e-05,
+          -0.009981579181469774
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "5ba2ba5963be48b7b480900461964715",
+      "file": "episodes/5ba2ba5963be48b7b480900461964715.npz",
+      "sha256": "117ea7de3c6959a16ee1ddcc2cd7576f6a00ff0329e6eed80cc1251a8cf70491",
+      "seed": 1465647816,
+      "steps": 200,
+      "succeed": false,
+      "stratum": "shallow",
+      "requested_case": "shallow",
+      "quota_match": true,
+      "reason": "time_limit",
+      "geometry": {
+        "depth_m": 0.009183551349013844,
+        "lateral_m": 6.294468618460184e-05,
+        "tilt_rad": 0.0010033912437574458,
+        "shaft_clear": true,
+        "tip_fixture": [
+          6.176397936044701e-05,
+          1.2134429217737506e-05,
+          -0.009183551349013844
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "ee1ca8aa00cf44cba2f210112e6c42d8",
+      "file": "episodes/ee1ca8aa00cf44cba2f210112e6c42d8.npz",
+      "sha256": "1b0303f492597edd0ffe1bc1a852a943c47938fa9fc943331d321671b6282cb6",
+      "seed": 89365756,
+      "steps": 200,
+      "succeed": false,
+      "stratum": "shallow",
+      "requested_case": "shallow",
+      "quota_match": true,
+      "reason": "time_limit",
+      "geometry": {
+        "depth_m": 0.009129132509316941,
+        "lateral_m": 6.786263816248631e-05,
+        "tilt_rad": 0.0012563418703636605,
+        "shaft_clear": true,
+        "tip_fixture": [
+          6.583086983842526e-05,
+          1.648132988228964e-05,
+          -0.009129132509316941
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "f4723eddf19a4ce98a03effc34a98b09",
+      "file": "episodes/f4723eddf19a4ce98a03effc34a98b09.npz",
+      "sha256": "9a9578f1b0fe48fa4b94427e4a4467b83b98042610e9c054ad393dea60e4e225",
+      "seed": 512746631,
+      "steps": 200,
+      "succeed": false,
+      "stratum": "outside",
+      "requested_case": "outside",
+      "quota_match": true,
+      "reason": "time_limit",
+      "geometry": {
+        "depth_m": -2.313748633155782e-06,
+        "lateral_m": 0.014225502861425402,
+        "tilt_rad": 0.0005719253127644185,
+        "shaft_clear": true,
+        "tip_fixture": [
+          0.01422550154428848,
+          6.121590347059533e-06,
+          2.313748633155782e-06
+        ]
+      },
+      "peak_force_N": 7.191591260230205,
+      "provider_recoveries": 0,
+      "video": "videos/outside.mp4"
+    },
+    {
+      "episode_id": "2a781cb874ab4d28bc01902b0914ad72",
+      "file": "episodes/2a781cb874ab4d28bc01902b0914ad72.npz",
+      "sha256": "c48e8a20eb73401fcdccf116396e50c8f5ef6f5b68c991b81096eca77cb20915",
+      "seed": 619179837,
+      "steps": 200,
+      "succeed": false,
+      "stratum": "outside",
+      "requested_case": "outside",
+      "quota_match": true,
+      "reason": "time_limit",
+      "geometry": {
+        "depth_m": -2.294284403701885e-06,
+        "lateral_m": 0.01406294765553309,
+        "tilt_rad": 0.0005731529269481023,
+        "shaft_clear": true,
+        "tip_fixture": [
+          0.014062946322615781,
+          6.122866237094167e-06,
+          2.294284403701885e-06
+        ]
+      },
+      "peak_force_N": 7.0500843563377105,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "72cd67f44b0c4ca4b1c2316087e0941e",
+      "file": "episodes/72cd67f44b0c4ca4b1c2316087e0941e.npz",
+      "sha256": "973be855b1ab4d3fdd3ad7f441575b1f342b90dd131522910a9f4fbff3f01c73",
+      "seed": 1060837197,
+      "steps": 200,
+      "succeed": false,
+      "stratum": "outside",
+      "requested_case": "outside",
+      "quota_match": true,
+      "reason": "time_limit",
+      "geometry": {
+        "depth_m": -2.307838114393862e-06,
+        "lateral_m": 0.014298545763753261,
+        "tilt_rad": 0.00057176701798451,
+        "shaft_clear": true,
+        "tip_fixture": [
+          0.014298544452443577,
+          6.123695072759232e-06,
+          2.307838114393862e-06
+        ]
+      },
+      "peak_force_N": 7.101393665311783,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "f641004d861a429e8e4a11d7b9040135",
+      "file": "episodes/f641004d861a429e8e4a11d7b9040135.npz",
+      "sha256": "7d5ce58096ea5404b34d076d42fe1a7fcd415427a9c7c5a23d162748cbac3f79",
+      "seed": 1580015994,
+      "steps": 200,
+      "succeed": false,
+      "stratum": "outside",
+      "requested_case": "outside",
+      "quota_match": true,
+      "reason": "time_limit",
+      "geometry": {
+        "depth_m": -2.283158417333564e-06,
+        "lateral_m": 0.014501313285033932,
+        "tilt_rad": 0.0005703263397645793,
+        "shaft_clear": true,
+        "tip_fixture": [
+          0.014501311981435679,
+          6.148802455747143e-06,
+          2.283158417333564e-06
+        ]
+      },
+      "peak_force_N": 7.342390894790974,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "498ffe2cf92842d49bd8ee17c4e2f6fc",
+      "file": "episodes/498ffe2cf92842d49bd8ee17c4e2f6fc.npz",
+      "sha256": "6f3f3c4ceb024f9acd61b7ff3e57c4e8222daf20f3086ce5e1392519549f1ba6",
+      "seed": 2084557916,
+      "steps": 200,
+      "succeed": false,
+      "stratum": "outside",
+      "requested_case": "outside",
+      "quota_match": true,
+      "reason": "time_limit",
+      "geometry": {
+        "depth_m": -2.2975209633194216e-06,
+        "lateral_m": 0.014375344397633489,
+        "tilt_rad": 0.0005710060390737649,
+        "shaft_clear": true,
+        "tip_fixture": [
+          0.014375343087668762,
+          6.136968834234052e-06,
+          2.2975209633194216e-06
+        ]
+      },
+      "peak_force_N": 7.298960469107197,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "d92f93397c804c5cbd19719f45c42ab9",
+      "file": "episodes/d92f93397c804c5cbd19719f45c42ab9.npz",
+      "sha256": "a62f054fb698d18869b9c615994db0302a1abfb91a6bbdc149d76cd43fb60dba",
+      "seed": 1405375178,
+      "steps": 200,
+      "succeed": false,
+      "stratum": "outside",
+      "requested_case": "outside",
+      "quota_match": true,
+      "reason": "time_limit",
+      "geometry": {
+        "depth_m": -2.294823620546671e-06,
+        "lateral_m": 0.01400762023068626,
+        "tilt_rad": 0.0005732048670409049,
+        "shaft_clear": true,
+        "tip_fixture": [
+          0.014007618889482603,
+          6.129774966538316e-06,
+          2.294823620546671e-06
+        ]
+      },
+      "peak_force_N": 7.184026522497691,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "15162a93d0d94d9b8b9ed16a231c32d5",
+      "file": "episodes/15162a93d0d94d9b8b9ed16a231c32d5.npz",
+      "sha256": "9a7c57b19da6a1bc75169d69d02ed75653de4b8f4aed0f1bd1722e7993d5ed15",
+      "seed": 1787264163,
+      "steps": 200,
+      "succeed": false,
+      "stratum": "outside",
+      "requested_case": "outside",
+      "quota_match": true,
+      "reason": "time_limit",
+      "geometry": {
+        "depth_m": -2.3019855953758384e-06,
+        "lateral_m": 0.013845490009276411,
+        "tilt_rad": 0.000574431443637935,
+        "shaft_clear": true,
+        "tip_fixture": [
+          0.0138454886558274,
+          6.12195456425076e-06,
+          2.3019855953758384e-06
+        ]
+      },
+      "peak_force_N": 7.034399154967402,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "24e0d5cddbbc435d8a78225d90e31f11",
+      "file": "episodes/24e0d5cddbbc435d8a78225d90e31f11.npz",
+      "sha256": "66d5cfb9c882ba2d7fdb8035fc42a88ac5bd3cbda33efff2a47e70c3f168c50e",
+      "seed": 2019291786,
+      "steps": 200,
+      "succeed": false,
+      "stratum": "timeout",
+      "requested_case": "timeout",
+      "quota_match": true,
+      "reason": "time_limit",
+      "geometry": {
+        "depth_m": -0.019999998639210502,
+        "lateral_m": 0.0009896455243694592,
+        "tilt_rad": 0.01791501694639224,
+        "shaft_clear": true,
+        "tip_fixture": [
+          -0.0006455227302627013,
+          -0.0007501324340532744,
+          0.019999998639210502
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0,
+      "video": "videos/timeout.mp4"
+    },
+    {
+      "episode_id": "b45c99df89604af9a1998a47366c537e",
+      "file": "episodes/b45c99df89604af9a1998a47366c537e.npz",
+      "sha256": "5a76a4721828ad137d97ce08b13f9ebc0cb7ea15a27eab6f65f470ba350fb8ff",
+      "seed": 202244289,
+      "steps": 200,
+      "succeed": false,
+      "stratum": "timeout",
+      "requested_case": "timeout",
+      "quota_match": true,
+      "reason": "time_limit",
+      "geometry": {
+        "depth_m": -0.0199999995291941,
+        "lateral_m": 0.0003242728261548049,
+        "tilt_rad": 0.02086469679362431,
+        "shaft_clear": true,
+        "tip_fixture": [
+          -0.00031713572470356557,
+          -6.765942579691755e-05,
+          0.0199999995291941
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "6262c3d296ad4bb6a173568a8dfec572",
+      "file": "episodes/6262c3d296ad4bb6a173568a8dfec572.npz",
+      "sha256": "20f9bc7a68f243d7d8d96163ce1466c28784840122ec6235a1c9f865dc0a54de",
+      "seed": 1268981354,
+      "steps": 200,
+      "succeed": false,
+      "stratum": "timeout",
+      "requested_case": "timeout",
+      "quota_match": true,
+      "reason": "time_limit",
+      "geometry": {
+        "depth_m": -0.019999179232864348,
+        "lateral_m": 0.0006632015544440138,
+        "tilt_rad": 0.009567634618970287,
+        "shaft_clear": true,
+        "tip_fixture": [
+          -0.0006542797029072586,
+          -0.00010841758243267368,
+          0.019999179232864348
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "a30de33f7d0a47c09af925b326511a17",
+      "file": "episodes/a30de33f7d0a47c09af925b326511a17.npz",
+      "sha256": "fed0d875a0439e7510bd7863d1ff85368dd601d6f591e16e0915e18abeafcdf4",
+      "seed": 1213835213,
+      "steps": 200,
+      "succeed": false,
+      "stratum": "timeout",
+      "requested_case": "timeout",
+      "quota_match": true,
+      "reason": "time_limit",
+      "geometry": {
+        "depth_m": -0.01999999959052148,
+        "lateral_m": 0.0009979232111955896,
+        "tilt_rad": 0.02018238015587398,
+        "shaft_clear": true,
+        "tip_fixture": [
+          0.000756243529273643,
+          -0.0006511117107491325,
+          0.01999999959052148
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "bfdcc6c6643a4ff19aff51aa62c2f513",
+      "file": "episodes/bfdcc6c6643a4ff19aff51aa62c2f513.npz",
+      "sha256": "0f22e1b6ebc28338cbc297d6cd57925bc7654c1f69391efb113a946d41cb5066",
+      "seed": 584634287,
+      "steps": 200,
+      "succeed": false,
+      "stratum": "timeout",
+      "requested_case": "timeout",
+      "quota_match": true,
+      "reason": "time_limit",
+      "geometry": {
+        "depth_m": -0.019999999683284204,
+        "lateral_m": 0.0005150771013372836,
+        "tilt_rad": 0.010808589866123043,
+        "shaft_clear": true,
+        "tip_fixture": [
+          0.0005130653667059983,
+          4.547911398496848e-05,
+          0.019999999683284204
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "fe352efb63ab417eb0baa0676e61908f",
+      "file": "episodes/fe352efb63ab417eb0baa0676e61908f.npz",
+      "sha256": "b44ec1f3fc495d7e04099c2ba8aebe9a755df1d38e469173075aded98568cb45",
+      "seed": 1367435498,
+      "steps": 200,
+      "succeed": false,
+      "stratum": "timeout",
+      "requested_case": "timeout",
+      "quota_match": true,
+      "reason": "time_limit",
+      "geometry": {
+        "depth_m": -0.01999999984450044,
+        "lateral_m": 0.00069311355700647,
+        "tilt_rad": 0.002664157822184839,
+        "shaft_clear": true,
+        "tip_fixture": [
+          -0.0004999066276842521,
+          -0.0004801039121935165,
+          0.01999999984450044
+        ]
+      },
+      "peak_force_N": 0.0,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "c4227d8470654258857e550d8c082f6d",
+      "file": "episodes/c4227d8470654258857e550d8c082f6d.npz",
+      "sha256": "2c297ef9bb33504810d731cce6cace2c3de9aef0ef8c895d8c199dd9161fd0ba",
+      "seed": 41927452,
+      "steps": 17,
+      "succeed": false,
+      "stratum": "over_force",
+      "requested_case": "over_force",
+      "quota_match": true,
+      "reason": "force_limit",
+      "geometry": {
+        "depth_m": 1.1391214058558558e-05,
+        "lateral_m": 0.013838109291440404,
+        "tilt_rad": 0.001867513026808292,
+        "shaft_clear": false,
+        "tip_fixture": [
+          0.013838109288888623,
+          2.657511302398531e-07,
+          -1.1391214058558558e-05
+        ]
+      },
+      "peak_force_N": 54.01523013365329,
+      "provider_recoveries": 0,
+      "video": "videos/over_force.mp4"
+    },
+    {
+      "episode_id": "f01c4eba452f4414a0c2660c28198f84",
+      "file": "episodes/f01c4eba452f4414a0c2660c28198f84.npz",
+      "sha256": "2717272700c28154b7dc610f6e8b2e912cb64521ddc3c2cdd1e20393fed202d5",
+      "seed": 1455819841,
+      "steps": 17,
+      "succeed": false,
+      "stratum": "over_force",
+      "requested_case": "over_force",
+      "quota_match": true,
+      "reason": "force_limit",
+      "geometry": {
+        "depth_m": 1.5776825748874124e-05,
+        "lateral_m": 0.014360066381160413,
+        "tilt_rad": 0.0018659571123297136,
+        "shaft_clear": false,
+        "tip_fixture": [
+          0.01436006637405313,
+          4.5179877290510537e-07,
+          -1.5776825748874124e-05
+        ]
+      },
+      "peak_force_N": 54.35635418623516,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "78951b16b3734ecab417e540fc26d21a",
+      "file": "episodes/78951b16b3734ecab417e540fc26d21a.npz",
+      "sha256": "bd7a51cf75f4a87d40604cd3d88015b9526908ec4918bb0a2cff69e9d1dc78cb",
+      "seed": 181342796,
+      "steps": 17,
+      "succeed": false,
+      "stratum": "over_force",
+      "requested_case": "over_force",
+      "quota_match": true,
+      "reason": "force_limit",
+      "geometry": {
+        "depth_m": 9.249190298314669e-06,
+        "lateral_m": 0.013583672731119456,
+        "tilt_rad": 0.0018682691735647742,
+        "shaft_clear": false,
+        "tip_fixture": [
+          0.013583672729996325,
+          1.7467822840141442e-07,
+          -9.249190298314669e-06
+        ]
+      },
+      "peak_force_N": 53.8394041040591,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "00ed7c3b3ed94fa3baf83e48523ae1f4",
+      "file": "episodes/00ed7c3b3ed94fa3baf83e48523ae1f4.npz",
+      "sha256": "371fe81f7e5cd546b3c0e2c2b41ac2e30c388a1e0f338096560d53fb9b697ded",
+      "seed": 1496303815,
+      "steps": 17,
+      "succeed": false,
+      "stratum": "over_force",
+      "requested_case": "over_force",
+      "quota_match": true,
+      "reason": "force_limit",
+      "geometry": {
+        "depth_m": 9.767987778134396e-06,
+        "lateral_m": 0.013645268300771096,
+        "tilt_rad": 0.001868086345504406,
+        "shaft_clear": false,
+        "tip_fixture": [
+          0.01364526829935285,
+          1.967350474216614e-07,
+          -9.767987778134396e-06
+        ]
+      },
+      "peak_force_N": 53.88201758962003,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "087d4aaf83ae4681a6e577a7f22d5b8e",
+      "file": "episodes/087d4aaf83ae4681a6e577a7f22d5b8e.npz",
+      "sha256": "e6c16c4b5aa79d41389841136564175d03ad1eedffff2603aa8ff39645a8f9e1",
+      "seed": 345075170,
+      "steps": 17,
+      "succeed": false,
+      "stratum": "over_force",
+      "requested_case": "over_force",
+      "quota_match": true,
+      "reason": "force_limit",
+      "geometry": {
+        "depth_m": 9.93561098773868e-06,
+        "lateral_m": 0.013665174114348925,
+        "tilt_rad": 0.0018680272407286369,
+        "shaft_clear": false,
+        "tip_fixture": [
+          0.013665174112828303,
+          2.0386055319300685e-07,
+          -9.93561098773868e-06
+        ]
+      },
+      "peak_force_N": 53.895785624792246,
+      "provider_recoveries": 0
+    },
+    {
+      "episode_id": "430a4aa880e348b8a377bf887bbe5f7a",
+      "file": "episodes/430a4aa880e348b8a377bf887bbe5f7a.npz",
+      "sha256": "e9ff9067a7529130ce2b81aec540bcb248325df529944d0869df693fc5cee9d6",
+      "seed": 717885372,
+      "steps": 17,
+      "succeed": false,
+      "stratum": "over_force",
+      "requested_case": "over_force",
+      "quota_match": true,
+      "reason": "force_limit",
+      "geometry": {
+        "depth_m": 1.0207707797572213e-05,
+        "lateral_m": 0.0136974909071902,
+        "tilt_rad": 0.0018679313037984523,
+        "shaft_clear": false,
+        "tip_fixture": [
+          0.013697490905496296,
+          2.1541698449333854e-07,
+          -1.0207707797572213e-05
+        ]
+      },
+      "peak_force_N": 53.91813266410274,
+      "provider_recoveries": 0
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 0,
+      "seed": 1736585694,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "ca7d0848866743a4aca1c07d314cba1d",
+      "quota_match": true
+    },
+    {
+      "attempt": 1,
+      "seed": 1174474401,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "2a8b18b71ad041ad82a9f4244aafd8cd",
+      "quota_match": true
+    },
+    {
+      "attempt": 2,
+      "seed": 644229610,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "e997e6e627ba474bbb659070b166b5ea",
+      "quota_match": true
+    },
+    {
+      "attempt": 3,
+      "seed": 2060924057,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "2b04e1e59bb946a192785eb28a8b9726",
+      "quota_match": true
+    },
+    {
+      "attempt": 4,
+      "seed": 1427756234,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "94bae820b23548238fa17dc43ad2f41f",
+      "quota_match": true
+    },
+    {
+      "attempt": 5,
+      "seed": 1678403138,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "ae5fa70cb83d482392a3a206e4569fd5",
+      "quota_match": true
+    },
+    {
+      "attempt": 6,
+      "seed": 1672354784,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "7d7e41a3aace4a9d92eef190a5e73c0a",
+      "quota_match": true
+    },
+    {
+      "attempt": 7,
+      "seed": 1837539062,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "14c27ac0bce34e89947fa5a5af391a3b",
+      "quota_match": true
+    },
+    {
+      "attempt": 8,
+      "seed": 1703992263,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "8993cd1fe77a4156a7efbd1dce74e830",
+      "quota_match": true
+    },
+    {
+      "attempt": 9,
+      "seed": 80020199,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "a08e982bcc7c452785af8b43ecd16b69",
+      "quota_match": true
+    },
+    {
+      "attempt": 10,
+      "seed": 892939586,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "8ab07ed8a28d47adb8bf1338e44dfb61",
+      "quota_match": true
+    },
+    {
+      "attempt": 11,
+      "seed": 271185799,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "213b2ac3690b4470841a816af9ffb82a",
+      "quota_match": true
+    },
+    {
+      "attempt": 12,
+      "seed": 746248808,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "edf6053291b04e5f9889740fb655ea2c",
+      "quota_match": true
+    },
+    {
+      "attempt": 13,
+      "seed": 66180791,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "f5d6c395bc2f4ed3b9a99ad895f291f9",
+      "quota_match": true
+    },
+    {
+      "attempt": 14,
+      "seed": 897559527,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "104c2a9f9c294643b1726d90afc10502",
+      "quota_match": true
+    },
+    {
+      "attempt": 15,
+      "seed": 1514331005,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "31469b3b06db4aeea0d50ded50821b78",
+      "quota_match": true
+    },
+    {
+      "attempt": 16,
+      "seed": 709091162,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "fb6418be384045478dbea8a94d1763f6",
+      "quota_match": true
+    },
+    {
+      "attempt": 17,
+      "seed": 1836270209,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "eef31d3800db46d899da32468e6fb1f4",
+      "quota_match": true
+    },
+    {
+      "attempt": 18,
+      "seed": 222056180,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "7591342685d84a339e2c35b1e86dc95e",
+      "quota_match": true
+    },
+    {
+      "attempt": 19,
+      "seed": 1421454815,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "842c8dee067e4250841b4ab5090b3e75",
+      "quota_match": true
+    },
+    {
+      "attempt": 20,
+      "seed": 1466836313,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "83b32f1747984767b2ac6feb61b7afa9",
+      "quota_match": true
+    },
+    {
+      "attempt": 21,
+      "seed": 594336853,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "5ed4cca40b40409ba1643c804c6f9630",
+      "quota_match": true
+    },
+    {
+      "attempt": 22,
+      "seed": 404210475,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "95fa2fa3bd934696bfe6388cf19c1fb4",
+      "quota_match": true
+    },
+    {
+      "attempt": 23,
+      "seed": 301129323,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "0b31adf775224952b8186befa0cdff38",
+      "quota_match": true
+    },
+    {
+      "attempt": 24,
+      "seed": 1002275622,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "64bbea41d6264185ab18c23548c9fc80",
+      "quota_match": true
+    },
+    {
+      "attempt": 25,
+      "seed": 1261957103,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "caa01e8852d346039eb0d08bf2ecf548",
+      "quota_match": true
+    },
+    {
+      "attempt": 26,
+      "seed": 1807519375,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "584f58f999ce4d76acadb831a2c2a69b",
+      "quota_match": true
+    },
+    {
+      "attempt": 27,
+      "seed": 1511897303,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "83f9d8a49a8442e6a255f7c1a72811fb",
+      "quota_match": true
+    },
+    {
+      "attempt": 28,
+      "seed": 2139123184,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "175e5bd048e342789116df89dbd2c1a4",
+      "quota_match": true
+    },
+    {
+      "attempt": 29,
+      "seed": 957106490,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "d069d35a828d47e5aed2be568922bb0d",
+      "quota_match": true
+    },
+    {
+      "attempt": 30,
+      "seed": 967354416,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "cc3a352dc5004c97b87aadef2cb6c0e0",
+      "quota_match": true
+    },
+    {
+      "attempt": 31,
+      "seed": 460817047,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "c3704766f1134d759554fa55f48b2b44",
+      "quota_match": true
+    },
+    {
+      "attempt": 32,
+      "seed": 593882983,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "62e74f192ba6425b92588b056dc4a0e9",
+      "quota_match": true
+    },
+    {
+      "attempt": 33,
+      "seed": 1803345379,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "c9482d0530cf47b28ee0aa6c65e42eb5",
+      "quota_match": true
+    },
+    {
+      "attempt": 34,
+      "seed": 1839565134,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "9e0d5d6dd1f44009b12ef8dc26e8511c",
+      "quota_match": true
+    },
+    {
+      "attempt": 35,
+      "seed": 994727096,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "b9681dd5facb4f14a3067bffdfa6c151",
+      "quota_match": true
+    },
+    {
+      "attempt": 36,
+      "seed": 1832669037,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "ad4c2e9e7b014e93817b99180081bc76",
+      "quota_match": true
+    },
+    {
+      "attempt": 37,
+      "seed": 203355300,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "35c4e81c27e243749309f81e92057158",
+      "quota_match": true
+    },
+    {
+      "attempt": 38,
+      "seed": 1728507548,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "aef3df0ecdad4506ae15b20b976b996d",
+      "quota_match": true
+    },
+    {
+      "attempt": 39,
+      "seed": 366345608,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "15c1516208e948398962b3843c4c82bf",
+      "quota_match": true
+    },
+    {
+      "attempt": 40,
+      "seed": 877308530,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "5597e19d7be24b509fa5f91c09036d15",
+      "quota_match": true
+    },
+    {
+      "attempt": 41,
+      "seed": 699704561,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "a5dd42ff1da0442eaf149d19a60cee5a",
+      "quota_match": true
+    },
+    {
+      "attempt": 42,
+      "seed": 1214129892,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "9f4d8fdba78b4fc49612db7835c69c0e",
+      "quota_match": true
+    },
+    {
+      "attempt": 43,
+      "seed": 982296541,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "c35d22ce106d4520ab561d55e8cfe5a4",
+      "quota_match": true
+    },
+    {
+      "attempt": 44,
+      "seed": 1008363332,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "12663f4cfc1b4a3ba7fa5ec09067dfca",
+      "quota_match": true
+    },
+    {
+      "attempt": 45,
+      "seed": 1627980851,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "47d22bb008994ddc9e89553c95c7918e",
+      "quota_match": true
+    },
+    {
+      "attempt": 46,
+      "seed": 1468235937,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "78f2589a150745c082b71d84ceb5c185",
+      "quota_match": true
+    },
+    {
+      "attempt": 47,
+      "seed": 832103413,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "3eb3104c19384501b94dbebd4de0a3ae",
+      "quota_match": true
+    },
+    {
+      "attempt": 48,
+      "seed": 657036833,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "73c1b3a8e18748a1af0dda3f753c0bc2",
+      "quota_match": true
+    },
+    {
+      "attempt": 49,
+      "seed": 1503807725,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "d9e856032cf54ae19ce7b4c4d2cdc68f",
+      "quota_match": true
+    },
+    {
+      "attempt": 50,
+      "seed": 1689825783,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "db8c47c7fd5349c59ebb6b2fd45960d8",
+      "quota_match": true
+    },
+    {
+      "attempt": 51,
+      "seed": 1634534867,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "9c00d2ffbe424070bd278aed98374db0",
+      "quota_match": true
+    },
+    {
+      "attempt": 52,
+      "seed": 1418625633,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "ffb99ed4597244f6a46fc202ec89f027",
+      "quota_match": true
+    },
+    {
+      "attempt": 53,
+      "seed": 1788162654,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "dbb7edc406b74f68afb169cccc1506eb",
+      "quota_match": true
+    },
+    {
+      "attempt": 54,
+      "seed": 994157215,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "c19d677b1bc5439e87c0cbe9be905760",
+      "quota_match": true
+    },
+    {
+      "attempt": 55,
+      "seed": 1934070250,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "87e1972146ac40c2916c916d0c447e2e",
+      "quota_match": true
+    },
+    {
+      "attempt": 56,
+      "seed": 1058199160,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "57d7c4284f1d408eae1ff8cd8a6a43fb",
+      "quota_match": true
+    },
+    {
+      "attempt": 57,
+      "seed": 15810352,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "2d91739c62604d2e9b933f10a9852dcb",
+      "quota_match": true
+    },
+    {
+      "attempt": 58,
+      "seed": 2095132793,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "37a5e6fa1bfc4e6a90e932970c2fa26f",
+      "quota_match": true
+    },
+    {
+      "attempt": 59,
+      "seed": 273969192,
+      "requested_case": "success",
+      "status": "completed",
+      "episode_id": "e7cb998348494eb49f98f94d69ee7136",
+      "quota_match": true
+    },
+    {
+      "attempt": 60,
+      "seed": 647492256,
+      "requested_case": "side_stuck",
+      "status": "completed",
+      "episode_id": "f5f473bcdd0645b5a2224eea042b7fb6",
+      "quota_match": true
+    },
+    {
+      "attempt": 61,
+      "seed": 358571597,
+      "requested_case": "side_stuck",
+      "status": "completed",
+      "episode_id": "d561e8695b254de9bc0a4e3225f9f0cf",
+      "quota_match": true
+    },
+    {
+      "attempt": 62,
+      "seed": 781482172,
+      "requested_case": "side_stuck",
+      "status": "completed",
+      "episode_id": "5ec590604e4b46c4b9746ce959b0a571",
+      "quota_match": true
+    },
+    {
+      "attempt": 63,
+      "seed": 300116149,
+      "requested_case": "side_stuck",
+      "status": "completed",
+      "episode_id": "e4410645ce1b4e5cb71d4315083007f8",
+      "quota_match": true
+    },
+    {
+      "attempt": 64,
+      "seed": 1728218153,
+      "requested_case": "side_stuck",
+      "status": "completed",
+      "episode_id": "a793ec1ef8744c849c75d723a15596b3",
+      "quota_match": true
+    },
+    {
+      "attempt": 65,
+      "seed": 417983399,
+      "requested_case": "side_stuck",
+      "status": "completed",
+      "episode_id": "ebcf38d0a48a404cbafb92e93d963c1f",
+      "quota_match": true
+    },
+    {
+      "attempt": 66,
+      "seed": 245951442,
+      "requested_case": "side_stuck",
+      "status": "completed",
+      "episode_id": "a57fecb6ad89441fb5f1c3004a1e7050",
+      "quota_match": true
+    },
+    {
+      "attempt": 67,
+      "seed": 2110414503,
+      "requested_case": "orientation",
+      "status": "completed",
+      "episode_id": "d0367519267c4ff5a0e37edf86e35571",
+      "quota_match": true
+    },
+    {
+      "attempt": 68,
+      "seed": 385379892,
+      "requested_case": "orientation",
+      "status": "completed",
+      "episode_id": "1afe5b93bf2d4f79aeddec132d3cef0c",
+      "quota_match": true
+    },
+    {
+      "attempt": 69,
+      "seed": 208792589,
+      "requested_case": "orientation",
+      "status": "completed",
+      "episode_id": "58be3bcc69f2499d9b82c127f4109301",
+      "quota_match": true
+    },
+    {
+      "attempt": 70,
+      "seed": 1539871362,
+      "requested_case": "orientation",
+      "status": "completed",
+      "episode_id": "83ee6cdc1b24410d8c171c477a58c804",
+      "quota_match": true
+    },
+    {
+      "attempt": 71,
+      "seed": 514446382,
+      "requested_case": "orientation",
+      "status": "completed",
+      "episode_id": "8709fa83a1cc4b26abba5a5b7d8e83af",
+      "quota_match": true
+    },
+    {
+      "attempt": 72,
+      "seed": 74502570,
+      "requested_case": "orientation",
+      "status": "completed",
+      "episode_id": "03bb3a3e072b4eecacdb6314bab67e55",
+      "quota_match": true
+    },
+    {
+      "attempt": 73,
+      "seed": 985514051,
+      "requested_case": "orientation",
+      "status": "completed",
+      "episode_id": "f3daa124307940e99a0cccbfaef5de6a",
+      "quota_match": true
+    },
+    {
+      "attempt": 74,
+      "seed": 689805499,
+      "requested_case": "shallow",
+      "status": "completed",
+      "episode_id": "b7b350e77abd44aab0f45ddf671b54cb",
+      "quota_match": true
+    },
+    {
+      "attempt": 75,
+      "seed": 1221362329,
+      "requested_case": "shallow",
+      "status": "completed",
+      "episode_id": "5df7df7728a04b4a95b5771a3ba60181",
+      "quota_match": true
+    },
+    {
+      "attempt": 76,
+      "seed": 1917962804,
+      "requested_case": "shallow",
+      "status": "completed",
+      "episode_id": "788e87dc34b7457d9bdfcbc088b1af15",
+      "quota_match": true
+    },
+    {
+      "attempt": 77,
+      "seed": 1711206292,
+      "requested_case": "shallow",
+      "status": "completed",
+      "episode_id": "f34e7e881dfc486cae5d28fe28c2a3d1",
+      "quota_match": true
+    },
+    {
+      "attempt": 78,
+      "seed": 1545034907,
+      "requested_case": "shallow",
+      "status": "completed",
+      "episode_id": "99af09e81c024264be07c07f156e3ce2",
+      "quota_match": true
+    },
+    {
+      "attempt": 79,
+      "seed": 1465647816,
+      "requested_case": "shallow",
+      "status": "completed",
+      "episode_id": "5ba2ba5963be48b7b480900461964715",
+      "quota_match": true
+    },
+    {
+      "attempt": 80,
+      "seed": 89365756,
+      "requested_case": "shallow",
+      "status": "completed",
+      "episode_id": "ee1ca8aa00cf44cba2f210112e6c42d8",
+      "quota_match": true
+    },
+    {
+      "attempt": 81,
+      "seed": 512746631,
+      "requested_case": "outside",
+      "status": "completed",
+      "episode_id": "f4723eddf19a4ce98a03effc34a98b09",
+      "quota_match": true
+    },
+    {
+      "attempt": 82,
+      "seed": 619179837,
+      "requested_case": "outside",
+      "status": "completed",
+      "episode_id": "2a781cb874ab4d28bc01902b0914ad72",
+      "quota_match": true
+    },
+    {
+      "attempt": 83,
+      "seed": 1060837197,
+      "requested_case": "outside",
+      "status": "completed",
+      "episode_id": "72cd67f44b0c4ca4b1c2316087e0941e",
+      "quota_match": true
+    },
+    {
+      "attempt": 84,
+      "seed": 1580015994,
+      "requested_case": "outside",
+      "status": "completed",
+      "episode_id": "f641004d861a429e8e4a11d7b9040135",
+      "quota_match": true
+    },
+    {
+      "attempt": 85,
+      "seed": 2084557916,
+      "requested_case": "outside",
+      "status": "completed",
+      "episode_id": "498ffe2cf92842d49bd8ee17c4e2f6fc",
+      "quota_match": true
+    },
+    {
+      "attempt": 86,
+      "seed": 1405375178,
+      "requested_case": "outside",
+      "status": "completed",
+      "episode_id": "d92f93397c804c5cbd19719f45c42ab9",
+      "quota_match": true
+    },
+    {
+      "attempt": 87,
+      "seed": 1787264163,
+      "requested_case": "outside",
+      "status": "completed",
+      "episode_id": "15162a93d0d94d9b8b9ed16a231c32d5",
+      "quota_match": true
+    },
+    {
+      "attempt": 88,
+      "seed": 2019291786,
+      "requested_case": "timeout",
+      "status": "completed",
+      "episode_id": "24e0d5cddbbc435d8a78225d90e31f11",
+      "quota_match": true
+    },
+    {
+      "attempt": 89,
+      "seed": 202244289,
+      "requested_case": "timeout",
+      "status": "completed",
+      "episode_id": "b45c99df89604af9a1998a47366c537e",
+      "quota_match": true
+    },
+    {
+      "attempt": 90,
+      "seed": 1268981354,
+      "requested_case": "timeout",
+      "status": "completed",
+      "episode_id": "6262c3d296ad4bb6a173568a8dfec572",
+      "quota_match": true
+    },
+    {
+      "attempt": 91,
+      "seed": 1213835213,
+      "requested_case": "timeout",
+      "status": "completed",
+      "episode_id": "a30de33f7d0a47c09af925b326511a17",
+      "quota_match": true
+    },
+    {
+      "attempt": 92,
+      "seed": 584634287,
+      "requested_case": "timeout",
+      "status": "completed",
+      "episode_id": "bfdcc6c6643a4ff19aff51aa62c2f513",
+      "quota_match": true
+    },
+    {
+      "attempt": 93,
+      "seed": 1367435498,
+      "requested_case": "timeout",
+      "status": "completed",
+      "episode_id": "fe352efb63ab417eb0baa0676e61908f",
+      "quota_match": true
+    },
+    {
+      "attempt": 94,
+      "seed": 41927452,
+      "requested_case": "over_force",
+      "status": "completed",
+      "episode_id": "c4227d8470654258857e550d8c082f6d",
+      "quota_match": true
+    },
+    {
+      "attempt": 95,
+      "seed": 1455819841,
+      "requested_case": "over_force",
+      "status": "completed",
+      "episode_id": "f01c4eba452f4414a0c2660c28198f84",
+      "quota_match": true
+    },
+    {
+      "attempt": 96,
+      "seed": 181342796,
+      "requested_case": "over_force",
+      "status": "completed",
+      "episode_id": "78951b16b3734ecab417e540fc26d21a",
+      "quota_match": true
+    },
+    {
+      "attempt": 97,
+      "seed": 1496303815,
+      "requested_case": "over_force",
+      "status": "completed",
+      "episode_id": "00ed7c3b3ed94fa3baf83e48523ae1f4",
+      "quota_match": true
+    },
+    {
+      "attempt": 98,
+      "seed": 345075170,
+      "requested_case": "over_force",
+      "status": "completed",
+      "episode_id": "087d4aaf83ae4681a6e577a7f22d5b8e",
+      "quota_match": true
+    },
+    {
+      "attempt": 99,
+      "seed": 717885372,
+      "requested_case": "over_force",
+      "status": "completed",
+      "episode_id": "430a4aa880e348b8a377bf887bbe5f7a",
+      "quota_match": true
+    }
+  ],
+  "gate": [
+    {
+      "seed": 1190961630,
+      "steps": 112,
+      "succeed": true,
+      "reason": "success"
+    },
+    {
+      "seed": 1075985415,
+      "steps": 114,
+      "succeed": true,
+      "reason": "success"
+    },
+    {
+      "seed": 978772107,
+      "steps": 114,
+      "succeed": true,
+      "reason": "success"
+    },
+    {
+      "seed": 1981113256,
+      "steps": 113,
+      "succeed": true,
+      "reason": "success"
+    },
+    {
+      "seed": 1021568457,
+      "steps": 109,
+      "succeed": true,
+      "reason": "success"
+    },
+    {
+      "seed": 1788288404,
+      "steps": 109,
+      "succeed": true,
+      "reason": "success"
+    },
+    {
+      "seed": 227939450,
+      "steps": 111,
+      "succeed": true,
+      "reason": "success"
+    },
+    {
+      "seed": 1938323840,
+      "steps": 111,
+      "succeed": true,
+      "reason": "success"
+    },
+    {
+      "seed": 818236820,
+      "steps": 114,
+      "succeed": true,
+      "reason": "success"
+    },
+    {
+      "seed": 786544930,
+      "steps": 113,
+      "succeed": true,
+      "reason": "success"
+    },
+    {
+      "seed": 1212254183,
+      "steps": 111,
+      "succeed": true,
+      "reason": "success"
+    },
+    {
+      "seed": 1064348410,
+      "steps": 112,
+      "succeed": true,
+      "reason": "success"
+    },
+    {
+      "seed": 1196217375,
+      "steps": 107,
+      "succeed": true,
+      "reason": "success"
+    },
+    {
+      "seed": 991873755,
+      "steps": 114,
+      "succeed": true,
+      "reason": "success"
+    },
+    {
+      "seed": 1063145372,
+      "steps": 113,
+      "succeed": true,
+      "reason": "success"
+    },
+    {
+      "seed": 1474200597,
+      "steps": 113,
+      "succeed": true,
+      "reason": "success"
+    },
+    {
+      "seed": 595114114,
+      "steps": 113,
+      "succeed": true,
+      "reason": "success"
+    },
+    {
+      "seed": 1641170204,
+      "steps": 109,
+      "succeed": true,
+      "reason": "success"
+    },
+    {
+      "seed": 1188802633,
+      "steps": 113,
+      "succeed": true,
+      "reason": "success"
+    },
+    {
+      "seed": 964996451,
+      "steps": 111,
+      "succeed": true,
+      "reason": "success"
+    }
+  ],
+  "infrastructure_errors": [],
+  "split_ratios": [
+    0.7,
+    0.15,
+    0.15
+  ],
+  "seed_manifest": "seed_manifest.json",
+  "schema": "fr3-preheld-v1",
+  "model_source_sha256": "344cfe402d930b20e52968aee3231df11df13497e4c59409b324985111bae18b",
+  "config_sha256": "fa1197d7577b23dbd84c0877ea60227246083ebd1b75fb35eb5cacc7828681ea",
+  "task_version": "fr3-cylinder-l1-v1",
+  "mujoco_version": "3.3.7",
+  "splits": {
+    "train": [
+      "83ee6cdc1b24410d8c171c477a58c804",
+      "58be3bcc69f2499d9b82c127f4109301",
+      "f3daa124307940e99a0cccbfaef5de6a",
+      "8709fa83a1cc4b26abba5a5b7d8e83af",
+      "1afe5b93bf2d4f79aeddec132d3cef0c",
+      "f4723eddf19a4ce98a03effc34a98b09",
+      "72cd67f44b0c4ca4b1c2316087e0941e",
+      "15162a93d0d94d9b8b9ed16a231c32d5",
+      "2a781cb874ab4d28bc01902b0914ad72",
+      "498ffe2cf92842d49bd8ee17c4e2f6fc",
+      "f01c4eba452f4414a0c2660c28198f84",
+      "430a4aa880e348b8a377bf887bbe5f7a",
+      "78951b16b3734ecab417e540fc26d21a",
+      "087d4aaf83ae4681a6e577a7f22d5b8e",
+      "5ba2ba5963be48b7b480900461964715",
+      "b7b350e77abd44aab0f45ddf671b54cb",
+      "788e87dc34b7457d9bdfcbc088b1af15",
+      "99af09e81c024264be07c07f156e3ce2",
+      "f34e7e881dfc486cae5d28fe28c2a3d1",
+      "a57fecb6ad89441fb5f1c3004a1e7050",
+      "f5f473bcdd0645b5a2224eea042b7fb6",
+      "a793ec1ef8744c849c75d723a15596b3",
+      "5ec590604e4b46c4b9746ce959b0a571",
+      "e4410645ce1b4e5cb71d4315083007f8",
+      "94bae820b23548238fa17dc43ad2f41f",
+      "35c4e81c27e243749309f81e92057158",
+      "e997e6e627ba474bbb659070b166b5ea",
+      "cc3a352dc5004c97b87aadef2cb6c0e0",
+      "7d7e41a3aace4a9d92eef190a5e73c0a",
+      "83f9d8a49a8442e6a255f7c1a72811fb",
+      "c35d22ce106d4520ab561d55e8cfe5a4",
+      "aef3df0ecdad4506ae15b20b976b996d",
+      "c19d677b1bc5439e87c0cbe9be905760",
+      "584f58f999ce4d76acadb831a2c2a69b",
+      "175e5bd048e342789116df89dbd2c1a4",
+      "9f4d8fdba78b4fc49612db7835c69c0e",
+      "64bbea41d6264185ab18c23548c9fc80",
+      "2d91739c62604d2e9b933f10a9852dcb",
+      "f5d6c395bc2f4ed3b9a99ad895f291f9",
+      "5597e19d7be24b509fa5f91c09036d15",
+      "ca7d0848866743a4aca1c07d314cba1d",
+      "7591342685d84a339e2c35b1e86dc95e",
+      "15c1516208e948398962b3843c4c82bf",
+      "c9482d0530cf47b28ee0aa6c65e42eb5",
+      "d069d35a828d47e5aed2be568922bb0d",
+      "eef31d3800db46d899da32468e6fb1f4",
+      "14c27ac0bce34e89947fa5a5af391a3b",
+      "d9e856032cf54ae19ce7b4c4d2cdc68f",
+      "5ed4cca40b40409ba1643c804c6f9630",
+      "edf6053291b04e5f9889740fb655ea2c",
+      "caa01e8852d346039eb0d08bf2ecf548",
+      "8993cd1fe77a4156a7efbd1dce74e830",
+      "95fa2fa3bd934696bfe6388cf19c1fb4",
+      "8ab07ed8a28d47adb8bf1338e44dfb61",
+      "87e1972146ac40c2916c916d0c447e2e",
+      "ae5fa70cb83d482392a3a206e4569fd5",
+      "db8c47c7fd5349c59ebb6b2fd45960d8",
+      "2a8b18b71ad041ad82a9f4244aafd8cd",
+      "57d7c4284f1d408eae1ff8cd8a6a43fb",
+      "a5dd42ff1da0442eaf149d19a60cee5a",
+      "9c00d2ffbe424070bd278aed98374db0",
+      "213b2ac3690b4470841a816af9ffb82a",
+      "104c2a9f9c294643b1726d90afc10502",
+      "83b32f1747984767b2ac6feb61b7afa9",
+      "842c8dee067e4250841b4ab5090b3e75",
+      "e7cb998348494eb49f98f94d69ee7136",
+      "24e0d5cddbbc435d8a78225d90e31f11",
+      "b45c99df89604af9a1998a47366c537e",
+      "6262c3d296ad4bb6a173568a8dfec572",
+      "a30de33f7d0a47c09af925b326511a17"
+    ],
+    "validation": [
+      "03bb3a3e072b4eecacdb6314bab67e55",
+      "f641004d861a429e8e4a11d7b9040135",
+      "00ed7c3b3ed94fa3baf83e48523ae1f4",
+      "ee1ca8aa00cf44cba2f210112e6c42d8",
+      "ebcf38d0a48a404cbafb92e93d963c1f",
+      "62e74f192ba6425b92588b056dc4a0e9",
+      "dbb7edc406b74f68afb169cccc1506eb",
+      "0b31adf775224952b8186befa0cdff38",
+      "ad4c2e9e7b014e93817b99180081bc76",
+      "ffb99ed4597244f6a46fc202ec89f027",
+      "31469b3b06db4aeea0d50ded50821b78",
+      "47d22bb008994ddc9e89553c95c7918e",
+      "a08e982bcc7c452785af8b43ecd16b69",
+      "c3704766f1134d759554fa55f48b2b44",
+      "bfdcc6c6643a4ff19aff51aa62c2f513"
+    ],
+    "test": [
+      "d0367519267c4ff5a0e37edf86e35571",
+      "d92f93397c804c5cbd19719f45c42ab9",
+      "c4227d8470654258857e550d8c082f6d",
+      "5df7df7728a04b4a95b5771a3ba60181",
+      "d561e8695b254de9bc0a4e3225f9f0cf",
+      "37a5e6fa1bfc4e6a90e932970c2fa26f",
+      "fb6418be384045478dbea8a94d1763f6",
+      "12663f4cfc1b4a3ba7fa5ec09067dfca",
+      "73c1b3a8e18748a1af0dda3f753c0bc2",
+      "78f2589a150745c082b71d84ceb5c185",
+      "b9681dd5facb4f14a3067bffdfa6c151",
+      "3eb3104c19384501b94dbebd4de0a3ae",
+      "2b04e1e59bb946a192785eb28a8b9726",
+      "9e0d5d6dd1f44009b12ef8dc26e8511c",
+      "fe352efb63ab417eb0baa0676e61908f"
+    ]
+  },
+  "bc_exports": {
+    "train": {
+      "file": "bc_train.pkl",
+      "sha256": "90eead93ab9b08293a6bad3f64dec2a90f258a842f7c7798953d34c25209fce7",
+      "transitions": 4645,
+      "episodes": [
+        {
+          "episode_id": "94bae820b23548238fa17dc43ad2f41f",
+          "start": 0,
+          "stop": 109
+        },
+        {
+          "episode_id": "35c4e81c27e243749309f81e92057158",
+          "start": 109,
+          "stop": 217
+        },
+        {
+          "episode_id": "e997e6e627ba474bbb659070b166b5ea",
+          "start": 217,
+          "stop": 330
+        },
+        {
+          "episode_id": "cc3a352dc5004c97b87aadef2cb6c0e0",
+          "start": 330,
+          "stop": 438
+        },
+        {
+          "episode_id": "7d7e41a3aace4a9d92eef190a5e73c0a",
+          "start": 438,
+          "stop": 550
+        },
+        {
+          "episode_id": "83f9d8a49a8442e6a255f7c1a72811fb",
+          "start": 550,
+          "stop": 661
+        },
+        {
+          "episode_id": "c35d22ce106d4520ab561d55e8cfe5a4",
+          "start": 661,
+          "stop": 767
+        },
+        {
+          "episode_id": "aef3df0ecdad4506ae15b20b976b996d",
+          "start": 767,
+          "stop": 876
+        },
+        {
+          "episode_id": "c19d677b1bc5439e87c0cbe9be905760",
+          "start": 876,
+          "stop": 987
+        },
+        {
+          "episode_id": "584f58f999ce4d76acadb831a2c2a69b",
+          "start": 987,
+          "stop": 1097
+        },
+        {
+          "episode_id": "175e5bd048e342789116df89dbd2c1a4",
+          "start": 1097,
+          "stop": 1209
+        },
+        {
+          "episode_id": "9f4d8fdba78b4fc49612db7835c69c0e",
+          "start": 1209,
+          "stop": 1321
+        },
+        {
+          "episode_id": "64bbea41d6264185ab18c23548c9fc80",
+          "start": 1321,
+          "stop": 1428
+        },
+        {
+          "episode_id": "2d91739c62604d2e9b933f10a9852dcb",
+          "start": 1428,
+          "stop": 1538
+        },
+        {
+          "episode_id": "f5d6c395bc2f4ed3b9a99ad895f291f9",
+          "start": 1538,
+          "stop": 1645
+        },
+        {
+          "episode_id": "5597e19d7be24b509fa5f91c09036d15",
+          "start": 1645,
+          "stop": 1758
+        },
+        {
+          "episode_id": "ca7d0848866743a4aca1c07d314cba1d",
+          "start": 1758,
+          "stop": 1867
+        },
+        {
+          "episode_id": "7591342685d84a339e2c35b1e86dc95e",
+          "start": 1867,
+          "stop": 1980
+        },
+        {
+          "episode_id": "15c1516208e948398962b3843c4c82bf",
+          "start": 1980,
+          "stop": 2089
+        },
+        {
+          "episode_id": "c9482d0530cf47b28ee0aa6c65e42eb5",
+          "start": 2089,
+          "stop": 2202
+        },
+        {
+          "episode_id": "d069d35a828d47e5aed2be568922bb0d",
+          "start": 2202,
+          "stop": 2308
+        },
+        {
+          "episode_id": "eef31d3800db46d899da32468e6fb1f4",
+          "start": 2308,
+          "stop": 2416
+        },
+        {
+          "episode_id": "14c27ac0bce34e89947fa5a5af391a3b",
+          "start": 2416,
+          "stop": 2528
+        },
+        {
+          "episode_id": "d9e856032cf54ae19ce7b4c4d2cdc68f",
+          "start": 2528,
+          "stop": 2639
+        },
+        {
+          "episode_id": "5ed4cca40b40409ba1643c804c6f9630",
+          "start": 2639,
+          "stop": 2753
+        },
+        {
+          "episode_id": "edf6053291b04e5f9889740fb655ea2c",
+          "start": 2753,
+          "stop": 2862
+        },
+        {
+          "episode_id": "caa01e8852d346039eb0d08bf2ecf548",
+          "start": 2862,
+          "stop": 2970
+        },
+        {
+          "episode_id": "8993cd1fe77a4156a7efbd1dce74e830",
+          "start": 2970,
+          "stop": 3084
+        },
+        {
+          "episode_id": "95fa2fa3bd934696bfe6388cf19c1fb4",
+          "start": 3084,
+          "stop": 3197
+        },
+        {
+          "episode_id": "8ab07ed8a28d47adb8bf1338e44dfb61",
+          "start": 3197,
+          "stop": 3307
+        },
+        {
+          "episode_id": "87e1972146ac40c2916c916d0c447e2e",
+          "start": 3307,
+          "stop": 3418
+        },
+        {
+          "episode_id": "ae5fa70cb83d482392a3a206e4569fd5",
+          "start": 3418,
+          "stop": 3530
+        },
+        {
+          "episode_id": "db8c47c7fd5349c59ebb6b2fd45960d8",
+          "start": 3530,
+          "stop": 3642
+        },
+        {
+          "episode_id": "2a8b18b71ad041ad82a9f4244aafd8cd",
+          "start": 3642,
+          "stop": 3755
+        },
+        {
+          "episode_id": "57d7c4284f1d408eae1ff8cd8a6a43fb",
+          "start": 3755,
+          "stop": 3865
+        },
+        {
+          "episode_id": "a5dd42ff1da0442eaf149d19a60cee5a",
+          "start": 3865,
+          "stop": 3976
+        },
+        {
+          "episode_id": "9c00d2ffbe424070bd278aed98374db0",
+          "start": 3976,
+          "stop": 4090
+        },
+        {
+          "episode_id": "213b2ac3690b4470841a816af9ffb82a",
+          "start": 4090,
+          "stop": 4202
+        },
+        {
+          "episode_id": "104c2a9f9c294643b1726d90afc10502",
+          "start": 4202,
+          "stop": 4313
+        },
+        {
+          "episode_id": "83b32f1747984767b2ac6feb61b7afa9",
+          "start": 4313,
+          "stop": 4422
+        },
+        {
+          "episode_id": "842c8dee067e4250841b4ab5090b3e75",
+          "start": 4422,
+          "stop": 4532
+        },
+        {
+          "episode_id": "e7cb998348494eb49f98f94d69ee7136",
+          "start": 4532,
+          "stop": 4645
+        }
+      ]
+    },
+    "validation": {
+      "file": "bc_validation.pkl",
+      "sha256": "909afbc8ab26a447faf730cfd3947fb3ff261a067279a2f410d248eeec3133d8",
+      "transitions": 995,
+      "episodes": [
+        {
+          "episode_id": "62e74f192ba6425b92588b056dc4a0e9",
+          "start": 0,
+          "stop": 112
+        },
+        {
+          "episode_id": "dbb7edc406b74f68afb169cccc1506eb",
+          "start": 112,
+          "stop": 224
+        },
+        {
+          "episode_id": "0b31adf775224952b8186befa0cdff38",
+          "start": 224,
+          "stop": 335
+        },
+        {
+          "episode_id": "ad4c2e9e7b014e93817b99180081bc76",
+          "start": 335,
+          "stop": 444
+        },
+        {
+          "episode_id": "ffb99ed4597244f6a46fc202ec89f027",
+          "start": 444,
+          "stop": 552
+        },
+        {
+          "episode_id": "31469b3b06db4aeea0d50ded50821b78",
+          "start": 552,
+          "stop": 666
+        },
+        {
+          "episode_id": "47d22bb008994ddc9e89553c95c7918e",
+          "start": 666,
+          "stop": 778
+        },
+        {
+          "episode_id": "a08e982bcc7c452785af8b43ecd16b69",
+          "start": 778,
+          "stop": 884
+        },
+        {
+          "episode_id": "c3704766f1134d759554fa55f48b2b44",
+          "start": 884,
+          "stop": 995
+        }
+      ]
+    },
+    "test": {
+      "file": "bc_test.pkl",
+      "sha256": "18ff8a11f4b83bc9f53736d3cfe63249a21695c9504cdcee9fcac51e7731d974",
+      "transitions": 996,
+      "episodes": [
+        {
+          "episode_id": "37a5e6fa1bfc4e6a90e932970c2fa26f",
+          "start": 0,
+          "stop": 111
+        },
+        {
+          "episode_id": "fb6418be384045478dbea8a94d1763f6",
+          "start": 111,
+          "stop": 224
+        },
+        {
+          "episode_id": "12663f4cfc1b4a3ba7fa5ec09067dfca",
+          "start": 224,
+          "stop": 331
+        },
+        {
+          "episode_id": "73c1b3a8e18748a1af0dda3f753c0bc2",
+          "start": 331,
+          "stop": 445
+        },
+        {
+          "episode_id": "78f2589a150745c082b71d84ceb5c185",
+          "start": 445,
+          "stop": 553
+        },
+        {
+          "episode_id": "b9681dd5facb4f14a3067bffdfa6c151",
+          "start": 553,
+          "stop": 666
+        },
+        {
+          "episode_id": "3eb3104c19384501b94dbebd4de0a3ae",
+          "start": 666,
+          "stop": 777
+        },
+        {
+          "episode_id": "2b04e1e59bb946a192785eb28a8b9726",
+          "start": 777,
+          "stop": 887
+        },
+        {
+          "episode_id": "9e0d5d6dd1f44009b12ef8dc26e8511c",
+          "start": 887,
+          "stop": 996
+        }
+      ]
+    }
+  },
+  "counts": {
+    "success": 60,
+    "side_stuck": 7,
+    "orientation": 7,
+    "shallow": 7,
+    "outside": 7,
+    "timeout": 6,
+    "over_force": 6
+  },
+  "total_transitions": 13055,
+  "seconds": 415.9828748489963
+}

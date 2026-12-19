@@ -1,0 +1,16 @@
+test_base_translation_left_rotation_and_scale (test_policy_contract.ContractTests) ... ok
+test_both_backends_same_observation (test_policy_contract.ContractTests) ... ok
+test_fr3_velocity_wrench_and_rgb (test_policy_contract.ContractTests) ... ok
+test_frozen_schema (test_policy_contract.ContractTests) ... ok
+test_intervention_clipping_in_rotated_workspace (test_policy_contract.ContractTests) ... ok
+test_marked_state_slices (test_policy_contract.ContractTests) ... ok
+test_quaternion_orders_and_transform_inverse (test_policy_contract.ContractTests) ... ok
+test_reject_units_color_and_malformed_state (test_policy_contract.ContractTests) ... ok
+test_rotated_workspace_clips_ray_without_amplifying_axes (test_policy_contract.ContractTests) ... ok
+test_spec_only_fresh_process_has_no_hardware_effects (test_policy_contract.ContractTests) ... ok
+test_transition_bootstrap_semantics (test_policy_contract.ContractTests) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.180s
+
+OK

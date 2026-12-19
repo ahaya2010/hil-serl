@@ -1,0 +1,82 @@
+{
+  "schema_id": "fr3-preheld-v1",
+  "action": {
+    "shape": [
+      6
+    ],
+    "dtype": "float32",
+    "range": [
+      -1,
+      1
+    ],
+    "frame": "FR3 base",
+    "translation_unit": "m",
+    "rotation": "rotvec; left multiplication",
+    "scale": [
+      0.002,
+      0.002,
+      0.002,
+      0.02,
+      0.02,
+      0.02
+    ],
+    "period_s": 0.05
+  },
+  "state": {
+    "shape": [
+      1,
+      19
+    ],
+    "dtype": "float32",
+    "fields": {
+      "pose": [
+        0,
+        6
+      ],
+      "velocity": [
+        6,
+        12
+      ],
+      "force": [
+        12,
+        15
+      ],
+      "torque": [
+        15,
+        18
+      ],
+      "gripper": [
+        18,
+        19
+      ]
+    },
+    "pose": "base TCP xyz (m), Euler xyz (rad)",
+    "velocity": "base TCP linear (m/s), angular (rad/s)",
+    "wrench": "base external force (N), moment about TCP (Nm)",
+    "gripper": "width in m; source measured or configured"
+  },
+  "images": {
+    "keys": [
+      "wrist_1",
+      "wrist_2"
+    ],
+    "shape": [
+      1,
+      128,
+      128,
+      3
+    ],
+    "dtype": "uint8",
+    "color": "RGB"
+  },
+  "transition": {
+    "dones": "terminated or truncated",
+    "masks": "1 - terminated"
+  },
+  "quaternion_orders": {
+    "MuJoCo": "wxyz",
+    "SciPy": "xyzw"
+  },
+  "executed_action": "clipped/intervention-selected normalized command; never inferred from displacement",
+  "intervene_action": "present only when an intervention occurred; equal to executed_action"
+}

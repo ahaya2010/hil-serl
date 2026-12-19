@@ -1,0 +1,59 @@
+B-arm finite waypoint diagnostic (2026-10-15)
+
+Scope
+This is a camera-free finite waypoint diagnostic, not a validated continuous
+SpaceMouse controller. It does not change robot collision settings or recover
+faults automatically. The normal B-arm teleoperation readiness gate stays closed.
+Deployment identity, mounting, payload, TLS pin and address remain local config.
+
+Findings
+The original asynchronous streaming controller starts by sending a holding goal.
+On the tested B-arm deployment, the robot completes that goal and returns Idle;
+ActiveControl then reports "Unexpected reply to a Move command". This reproduced
+with isolated official libfranka 0.21.3 as well as 0.20.5. Upgrading alone did not
+fix it. Merely accepting Idle during feedback allowed a hold but did not prove
+subsequent target tracking, so that shared-controller change was reverted.
+
+point_probe.cpp instead sends one nonzero goal immediately in a fresh asynchronous
+session, monitors measured progress, and explicitly stops at completion or fault.
+It does not restart a failed session. This worked for a small waypoint. A longer
+waypoint ran for 17.729 seconds before the existing 5 N estimated-force software
+guard stopped it at 5.006748 N. Total physical-world upward displacement across
+this test was 10.2206 mm; the requested total 30 mm was NOT completed.
+The user observed no contact or visible cable tension. This does not establish
+that the force estimate is erroneous or justify raising the threshold.
+
+Controls and limits
+The planner computes physical-world up from the verified mounting rotation,
+solves fixed-orientation IK, and checks 201 points along the joint path. Runtime
+checks include payload, joint and workspace bounds, estimated wrench, a 1.2 mm
+lateral corridor, 0.005 rad orientation change, desired speed, and measured pose
+speed over a 50 ms window. Joint velocity is limited to 0.0015 rad/s; Cartesian
+linear/angular speed checks are 0.005 m/s and 0.005 rad/s. Communication watchdogs
+and a finite timeout stop the session. These software checks are not a replacement
+for validated Watchman settings or onsite emergency-stop access.
+
+Usage from repository root
+  bash scripts/fr3_usb_python.sh scripts/franka_b_point_test.py --distance-mm 2
+The default performs read-only preflight and offline planning without motion.
+The --execute flag actually moves from the CURRENT pose and is only for an
+explicitly authorized onsite test after its prerequisites and force issue are
+resolved. Do not rerun it to finish the remainder automatically. SpaceMouse is
+not used. No cameras are initialized. The original fixed workspace preflight
+remains in force even though each reviewed finite move gets a local corridor.
+
+Validation and evidence
+Offline native checks cover IK/path planning, distance limits, measured pose
+speed, angular speed and stale measurements. Actual test reports, sampled states,
+heartbeat records, plan, per-test limits, and native stop reasons are saved under
+runs/franka_b_commissioning/point-*/. The aggregate outcome is recorded in
+runs/franka_b_commissioning/vertical-30mm-result.json, and the current continuous
+teleoperation status in teleop-readiness.json in that same local directory.
+
+Remaining work
+Obtain the manufacturer's applicable torque/force calibration and cable setup
+procedure for this tilted installation; verify its prerequisites before running
+it. Do not infer a calibration procedure from the absence of visible contact.
+Resolve target lifecycle/holding and test translation, rotation, release and
+stop behavior before enabling continuous SpaceMouse teleoperation. A finite
+waypoint success is not evidence that continuous streaming has been repaired.

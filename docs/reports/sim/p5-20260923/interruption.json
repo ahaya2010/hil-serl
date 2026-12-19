@@ -1,0 +1,40 @@
+{
+  "status": "interrupted",
+  "config": {
+    "run_dir": "/home/operator/Workspace/vla/hil-serl/runs/p5/interruption-001",
+    "demo_path": "/home/operator/Workspace/vla/hil-serl/runs/p3/data-001/bc_train.pkl",
+    "demo_sha256": "90eead93ab9b08293a6bad3f64dec2a90f258a842f7c7798953d34c25209fce7",
+    "schema": "fr3-preheld-v1",
+    "task_config_sha256": "fa1197d7577b23dbd84c0877ea60227246083ebd1b75fb35eb5cacc7828681ea",
+    "reward_mode": "oracle",
+    "intervention": "scripted",
+    "seed": 0,
+    "reset_seed_base": 1900000000,
+    "actor_steps": 500,
+    "learner_iterations": 40,
+    "start_actor_steps": 300,
+    "start_updates": 20,
+    "training_starts": 30,
+    "buffer_period": 1000,
+    "batch_size": 16,
+    "capacity": 20000,
+    "cta_ratio": 2,
+    "publish_period": 50,
+    "trainer_port": 43701,
+    "broadcast_port": 43365,
+    "timeout": 300,
+    "actor_period_s": 0.0,
+    "min_wall_seconds": 0.0,
+    "resume_commit": "/home/operator/Workspace/vla/hil-serl/runs/p5/interruption-001/parent_commit.json"
+  },
+  "parent_run": "/home/operator/Workspace/vla/hil-serl/runs/p5/preflight-001",
+  "intentional_fault": "SIGKILL actor",
+  "observed_actor_steps": 400,
+  "last_committed_steps": 300,
+  "seconds": 31.30002607003553,
+  "exit_codes": {
+    "learner": -15,
+    "actor": -9
+  },
+  "commit_sha256": "7aa327dbae6e79b6611a9814bc790550041c0f20e9eef4d45cda91ba83220b59"
+}

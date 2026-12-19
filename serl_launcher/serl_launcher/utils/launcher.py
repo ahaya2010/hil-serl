@@ -22,8 +22,17 @@ def make_bc_agent(
     sample_obs, 
     sample_action, 
     image_keys=("image",), 
-    encoder_type="resnet-pretrained"
+    encoder_type="resnet-pretrained",
+    proprioception=None,
+    loss='nll',
+    dropout_rate=0.25,
+    learning_rate=3e-4,
+    decay_steps=0,
+    image_augmentation=True,
 ):
+    if decay_steps:
+        import optax
+        learning_rate = optax.cosine_decay_schedule(learning_rate, decay_steps, alpha=.01)
     return BCAgent.create(
         jax.random.PRNGKey(seed),
         sample_obs,
@@ -32,7 +41,7 @@ def make_bc_agent(
             "activations": nn.tanh,
             "use_layer_norm": True,
             "hidden_dims": [512, 512, 512],
-            "dropout_rate": 0.25,
+            "dropout_rate": dropout_rate,
         },
         policy_kwargs={
             "tanh_squash_distribution": False,
@@ -41,9 +50,12 @@ def make_bc_agent(
             "std_max": 5,
         },
         use_proprio=True,
+        proprioception=proprioception,
+        loss=loss,
+        learning_rate=learning_rate,
         encoder_type=encoder_type,
         image_keys=image_keys,
-        augmentation_function=make_batch_augmentation_func(image_keys),
+        augmentation_function=make_batch_augmentation_func(image_keys) if image_augmentation else None,
     )
 
 

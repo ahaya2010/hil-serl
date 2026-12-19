@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "counts": {
+    "success": 300,
+    "side_stuck": 17,
+    "orientation": 17,
+    "shallow": 17,
+    "outside": 17,
+    "timeout": 16,
+    "over_force": 16
+  },
+  "total_transitions": 49279,
+  "seconds": 1476.4551488680008,
+  "schema": "fr3-preheld-v1",
+  "task_version": "fr3-cylinder-l1-v1",
+  "config_sha256": "fa1197d7577b23dbd84c0877ea60227246083ebd1b75fb35eb5cacc7828681ea",
+  "model_source_sha256": "344cfe402d930b20e52968aee3231df11df13497e4c59409b324985111bae18b",
+  "mujoco_version": "3.3.7",
+  "episodes": 400,
+  "attempts": 400,
+  "infrastructure_errors": 0,
+  "splits": {
+    "train": 280,
+    "validation": 63,
+    "test": 57
+  },
+  "expert_gate_successes": 20
+}

@@ -1,0 +1,8 @@
+{
+  "path": "runs/p6/usb-window-001/usb-demo-h264.mp4",
+  "codec": "H.264",
+  "decoded_frames": 641,
+  "fps": 20,
+  "width": 1280,
+  "height": 720
+}

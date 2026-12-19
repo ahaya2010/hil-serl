@@ -1,0 +1,16 @@
+{
+  "synthetic": true,
+  "hardware_opened": false,
+  "collection_export_passed": true,
+  "training_requested": true,
+  "bc_updates": 2,
+  "sac_updates": 3,
+  "online_transitions": 24,
+  "correction_transitions": 9,
+  "actor_learner_passed": true,
+  "applied_policy_updates": 1,
+  "verification_date": "2026-10-23",
+  "baseline_commit": "3f0b7ee",
+  "scope": "existing single-arm synthetic HIL pipeline; not AR-5 hardware or dual-arm acceptance",
+  "source_report": "runs/hil_preheld/verification-20261023-luoshi-baseline/report.json"
+}

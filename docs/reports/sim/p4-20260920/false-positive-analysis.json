@@ -1,0 +1,361 @@
+{
+  "scope": "Post-test diagnosis only; no threshold/model/label changes",
+  "false_positive_frames": 50,
+  "episodes_with_false_positives": 35,
+  "by_source_case": {
+    "success": 50
+  },
+  "geometry_met_but_hold_incomplete": 50,
+  "details": [
+    {
+      "episode_id": "339234cc10c446c9bf4b4934be373a20",
+      "frame": 110,
+      "source_case": "success",
+      "hold_s": 0.15400000000005143,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "4ff514a9dc7d447bb616b9d9f64b9b4b",
+      "frame": 113,
+      "source_case": "success",
+      "hold_s": 0.19000000000006345,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "8542c2a4fc7b425694e58038ea3a165c",
+      "frame": 112,
+      "source_case": "success",
+      "hold_s": 0.16400000000005477,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "ea3907ae8e2448f1b11ae074d6813a70",
+      "frame": 112,
+      "source_case": "success",
+      "hold_s": 0.17600000000005878,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "dffadffc84714cf0b85a79044f1fd634",
+      "frame": 112,
+      "source_case": "success",
+      "hold_s": 0.14000000000004675,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "dffadffc84714cf0b85a79044f1fd634",
+      "frame": 113,
+      "source_case": "success",
+      "hold_s": 0.19000000000006345,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "86314a6ebd664bb3961a8c4bae38bf04",
+      "frame": 111,
+      "source_case": "success",
+      "hold_s": 0.16400000000005477,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "9474b69545ef4bc2b85f36434be62c62",
+      "frame": 112,
+      "source_case": "success",
+      "hold_s": 0.13800000000004609,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "9474b69545ef4bc2b85f36434be62c62",
+      "frame": 113,
+      "source_case": "success",
+      "hold_s": 0.18800000000006278,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "5218930aca1444dbb5aab78c1aaa2895",
+      "frame": 105,
+      "source_case": "success",
+      "hold_s": 0.13600000000004542,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "5218930aca1444dbb5aab78c1aaa2895",
+      "frame": 106,
+      "source_case": "success",
+      "hold_s": 0.18600000000006212,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "15ef09f6810f45edbc2822bd025e1484",
+      "frame": 109,
+      "source_case": "success",
+      "hold_s": 0.13300000000004442,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "15ef09f6810f45edbc2822bd025e1484",
+      "frame": 110,
+      "source_case": "success",
+      "hold_s": 0.1830000000000611,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "4cfddf94e29443b2bec9710876300960",
+      "frame": 108,
+      "source_case": "success",
+      "hold_s": 0.13600000000004542,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "4cfddf94e29443b2bec9710876300960",
+      "frame": 109,
+      "source_case": "success",
+      "hold_s": 0.18600000000006212,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "45fdf3f323e14783a1203fb6dd34c799",
+      "frame": 112,
+      "source_case": "success",
+      "hold_s": 0.1440000000000481,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "43275dee21684ff18811fa3a78f5cd47",
+      "frame": 109,
+      "source_case": "success",
+      "hold_s": 0.15500000000005176,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "ead658bb9c594d56a467a194e543209d",
+      "frame": 113,
+      "source_case": "success",
+      "hold_s": 0.19100000000006379,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "07d5d157658c439e8e8db5039c53e547",
+      "frame": 109,
+      "source_case": "success",
+      "hold_s": 0.1440000000000481,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "07d5d157658c439e8e8db5039c53e547",
+      "frame": 110,
+      "source_case": "success",
+      "hold_s": 0.1940000000000648,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "d5eb46345bbb441497154a9f05f20330",
+      "frame": 112,
+      "source_case": "success",
+      "hold_s": 0.13800000000004609,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "d5eb46345bbb441497154a9f05f20330",
+      "frame": 113,
+      "source_case": "success",
+      "hold_s": 0.18800000000006278,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "5a8a0149ee9c4f3db786d8d3a122a840",
+      "frame": 112,
+      "source_case": "success",
+      "hold_s": 0.13600000000004542,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "5a8a0149ee9c4f3db786d8d3a122a840",
+      "frame": 113,
+      "source_case": "success",
+      "hold_s": 0.18600000000006212,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "2d5410c2c73b4816b6ea997358028830",
+      "frame": 107,
+      "source_case": "success",
+      "hold_s": 0.16700000000005577,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "c379f56203ab40d3b4ccd1fca0ac1a5c",
+      "frame": 112,
+      "source_case": "success",
+      "hold_s": 0.1740000000000581,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "361830793eae424c92866691ee6c3fa0",
+      "frame": 104,
+      "source_case": "success",
+      "hold_s": 0.1270000000000424,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "361830793eae424c92866691ee6c3fa0",
+      "frame": 105,
+      "source_case": "success",
+      "hold_s": 0.1770000000000591,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "3ca9f7b9570144e0a9fedbb7f37481ce",
+      "frame": 111,
+      "source_case": "success",
+      "hold_s": 0.16100000000005377,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "c74989f46fba43d8a96d4456cd0dc3de",
+      "frame": 109,
+      "source_case": "success",
+      "hold_s": 0.1410000000000471,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "c74989f46fba43d8a96d4456cd0dc3de",
+      "frame": 110,
+      "source_case": "success",
+      "hold_s": 0.19100000000006379,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "5bb41e5b184a47eea7b5010253d3144b",
+      "frame": 112,
+      "source_case": "success",
+      "hold_s": 0.1410000000000471,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "5bb41e5b184a47eea7b5010253d3144b",
+      "frame": 113,
+      "source_case": "success",
+      "hold_s": 0.19100000000006379,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "720fb3beba6046b5b4a56d6246659677",
+      "frame": 111,
+      "source_case": "success",
+      "hold_s": 0.16300000000005443,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "9f0cc967b58a45b481fa5e3d003c3f26",
+      "frame": 109,
+      "source_case": "success",
+      "hold_s": 0.19500000000006512,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "d6f26ea1d8be4bd393dad5bad6e8023c",
+      "frame": 107,
+      "source_case": "success",
+      "hold_s": 0.1680000000000561,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "cf872be6e8fe4007a28de32a0f55a151",
+      "frame": 112,
+      "source_case": "success",
+      "hold_s": 0.1470000000000491,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "cf872be6e8fe4007a28de32a0f55a151",
+      "frame": 113,
+      "source_case": "success",
+      "hold_s": 0.1970000000000658,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "bbe165a8f35d4a5f83003592f29db73c",
+      "frame": 113,
+      "source_case": "success",
+      "hold_s": 0.19800000000006612,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "a213e53390c149139eeedadd0563d7e8",
+      "frame": 110,
+      "source_case": "success",
+      "hold_s": 0.1590000000000531,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "deeda8dbb5e1420dbb83ad3926f58ede",
+      "frame": 112,
+      "source_case": "success",
+      "hold_s": 0.18400000000006145,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "a03a189ed2134d328c4fae94e00ca4db",
+      "frame": 108,
+      "source_case": "success",
+      "hold_s": 0.17900000000005978,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "9ac0bd47358c4cc49ebce6efdc442c91",
+      "frame": 107,
+      "source_case": "success",
+      "hold_s": 0.17500000000005844,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "0c68e29c83c84511b02eeb43bf31ba11",
+      "frame": 111,
+      "source_case": "success",
+      "hold_s": 0.13300000000004442,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "0c68e29c83c84511b02eeb43bf31ba11",
+      "frame": 112,
+      "source_case": "success",
+      "hold_s": 0.1830000000000611,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "8d80a12e94754f449b4a33308ab83299",
+      "frame": 110,
+      "source_case": "success",
+      "hold_s": 0.14600000000004876,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "8d80a12e94754f449b4a33308ab83299",
+      "frame": 111,
+      "source_case": "success",
+      "hold_s": 0.19600000000006546,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "a7e61274cade4815a8da86c2fe8d63b4",
+      "frame": 113,
+      "source_case": "success",
+      "hold_s": 0.18500000000006178,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "cb443e0107484bc3bfd7eb8df24f12ad",
+      "frame": 112,
+      "source_case": "success",
+      "hold_s": 0.14800000000004943,
+      "geometry_eligible": true
+    },
+    {
+      "episode_id": "cb443e0107484bc3bfd7eb8df24f12ad",
+      "frame": 113,
+      "source_case": "success",
+      "hold_s": 0.19800000000006612,
+      "geometry_eligible": true
+    }
+  ]
+}

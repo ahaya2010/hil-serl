@@ -28,7 +28,7 @@ cd /tmp/hilserl-stage2-clean-UwPs8w/repo
 env PYTHONPATH="$PWD/serl_launcher:$PWD/serl_robot_infra" \
   bash scripts/reproduce_stage2.sh
 ```
-
+这是工程目录,https://github.com/rail-berkeley/hil-serl;我现在要在本机上复现这个工作,真机还没准备 ,你看下docs  相关内容,你就知道了.我现在   仿真环境搭建起来, 直接做一个计划 .⠈完整,可执行.
 上面的路径是本次已经创建的检出；重复创建时应使用新的目录。脚本依次执行 19 项协议测试、9 项 GPU 基线、1000 步 Actor/Learner 联调、checkpoint 读回和审计。历史报告不覆盖，产物完成后复制到主工作区的持久目录，并核对 SHA-256。
 
 本次持久归档：[clean-20260910T040502Z](reports/stage2/clean-20260910T040502Z/README.md)。协议检查 19/19（18.005 s），基线 9/9；整链时间 `04:06:24～04:08:08 UTC`，实际运行 1000 步、10 轮更新、100 条纠正，接收 6 次参数广播，checkpoint 读回 state.step=20。98 个源码 SHA 与提交一致；87 个产物 SHA 与干净检出生成值一致，跨账户读取校验通过。

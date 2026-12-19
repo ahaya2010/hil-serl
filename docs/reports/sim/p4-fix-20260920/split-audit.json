@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "source_manifest_sha256": "b95066bbed860f573153c4fb09fc195c61e638dbe02872d30e4ef4c215a1765c",
+  "seed_counts": {
+    "train": 310,
+    "validation": 100,
+    "fresh_script_test": 79,
+    "fresh_policy_shard_0": 50,
+    "fresh_policy_shard_1": 50,
+    "fresh_policy_shard_2": 50,
+    "fresh_policy_shard_3": 50
+  },
+  "all_splits_and_final_seeds_disjoint": true,
+  "fresh_policy_seeds_disjoint_from_previous_evaluations": true,
+  "extra_training_negatives": 480,
+  "extra_independent_episodes": 0
+}

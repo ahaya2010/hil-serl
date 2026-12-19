@@ -1,0 +1,19 @@
+{
+  "schema": "luoshi-session-v1",
+  "task": "connector_insertion",
+  "arm_order": ["left"],
+  "arms": {
+    "left": {
+      "host_env": "LUOSHI_ARM_LEFT_HOST",
+      "local_env": "LUOSHI_LOCAL_HOST",
+      "payload_reference": {"path": "xcore/example/dual_arm_drag_payload.py", "prefix": "LEFT"},
+      "gripper": {"driver": "xpanel_ag", "unit": 1}
+    }
+  },
+  "cameras": {
+    "wrist_left": {"kind": "realsense", "serial_env": "LUOSHI_D405_LEFT_SERIAL", "raw_size": [640,480], "crop_xyxy": [220,80,460,320]},
+    "scene": {"kind": "zed", "serial_env": "LUOSHI_ZED_SERIAL", "raw_size": [1280,720], "crop_xyxy": [200,400,520,720]}
+  },
+  "policy_hz": 20,
+  "teleop_reference": "xcore/example/spacemouse_cartesian_rt.py"
+}

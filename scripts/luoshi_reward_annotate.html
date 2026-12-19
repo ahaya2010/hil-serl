@@ -1,0 +1,150 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><title>Demo / Online 插入状态标注</title>
+<style>
+body{font:16px system-ui;background:#eef2f6;color:#182b3a;max-width:1150px;margin:24px auto;padding:0 18px}h1{margin-bottom:6px}button,select,input{font:inherit;padding:7px;margin:4px}button{cursor:pointer}button:disabled{opacity:.45;cursor:default}section{background:white;border-radius:12px;padding:18px;margin:14px 0}img{max-width:100%;background:#222}#seek{width:95%}small,.hint{color:#526676}#status{display:block;padding:12px;background:#eef5fc;font-weight:bold}table{width:100%;border-collapse:collapse}td,th{padding:8px;border-bottom:1px solid #ddd;text-align:left}#currentlabel{padding:8px;background:#eef5fc}#timeline{height:12px;position:relative;background:#dbe3eb;margin:8px}#timeline span{position:absolute;background:#37a178;height:100%}.stats{display:flex;gap:12px;flex-wrap:wrap}.stats b{background:#e8f0f8;padding:12px;border-radius:8px}#episodes{max-width:100%;width:100%}.warning{color:#9c4c11}.filters{display:flex;flex-wrap:wrap;align-items:center}label{display:inline-block;margin:4px}#frame{min-height:200px}a{color:#146d9b}
+[hidden]{display:none!important}
+</style>
+<h1>Demo / Online 插入状态标注</h1>
+<p id="dataset" style="overflow-wrap:anywhere;font-weight:bold">正在读取数据版本…</p>
+<p>同一页面标注人工示教与人在环回合。原有标注自动识别，无需重复；这里只保存视觉状态，不连接机械臂，不修改原始数据或奖励。</p>
+<section><div id="stats" class="stats"></div><div class="filters">
+<label>来源 <select id="source"><option value="all">Demo + Online</option><option value="demo">Demo 人工示教</option><option value="online">Online 人在环</option></select></label>
+<label>进度 <select id="progress"><option value="pending">未标注（默认）</option><option value="saved">已标注</option><option value="all">全部</option><option value="error">需核对</option></select></label>
+<label>回合结果 <select id="outcome"><option value="all">成功 + 失败</option><option value="success">success</option><option value="failure">failure</option></select></label>
+<input id="search" placeholder="搜索日期或回合名称" aria-label="搜索回合"><button id="refresh">刷新列表</button><button id="nextpending">下一条未标注</button></div>
+<select id="episodes" aria-label="选择回合"></select><p id="info"></p><small id="cataloginfo"></small></section>
+<section><p id="currentlabel"></p><img id="frame" alt="本回合实际录制的相机画面"><div id="timeline" aria-label="绿色表示已插入区间"></div><input type="range" id="seek" min="0" value="0" aria-label="回放进度">
+<div><button id="back20">← 20步</button><button id="back">← 1步</button><button id="play">播放 / 暂停</button><button id="next">1步 →</button><button id="next20">20步 →</button>第 <input id="number" type="number" min="0" value="0" style="width:90px" aria-label="回放步号"> 步</div>
+<small>每步对应一组同步配对的相机观测；播放按20步/秒请求，读取慢时等待，不跳帧。绿色条表示已插入区间。</small></section>
+<section><p id="labelhelp"><b>只需标全“已插入成功”的区间。</b>训练时将其余帧作为负样本。多次插入请分别添加；如果整回合都未插入成功，勾选对应选项。回合原来的 y/f 不等于每帧分类标签。</p>
+<label id="singleoption" hidden><input type="checkbox" id="single">只标完整插入起点，自动延续到回合结束</label><br>
+<button id="edit">编辑已有标注</button><span id="editnotice" class="hint"></span><br>
+<button id="start">当前帧设为起点</button><button id="end">当前帧设为终点（包含本帧）</button><span id="bounds"></span><br>
+<button id="add">添加已插入片段</button><button id="undo">撤销最后片段</button><div id="ranges"></div>
+<button id="allnegative">整条标为负样本</button>
+<label><input type="checkbox" id="noinsertions">整回合未插入成功（全部作为负样本）</label><br>
+<label><input type="checkbox" id="complete"><span id="completehelp">我确认已检查本回合，全部插入成功区间已标完整</span></label><br>
+<button id="save">保存本回合标注</button><b id="status"></b>
+<p class="hint">已标注回合默认只读，可点“编辑已有标注”修订；修订前版本会留存。标注存在多页面冲突时拒绝覆盖。之前模型的训练/验证角色仅作提示，下一轮仍须按整条回合划分，不能混用相邻帧。</p></section>
+<script>
+const el=id=>document.getElementById(id);
+let data=[],current=null,ranges=[],start=null,end=null,playing=false,timer=null,busy=false,dirty=false,saving=false,editing=false;
+const names={inserted:'已插入',clear:'已离开接口（旧负标签）',not_inserted:'未插入成功（负标签）'};
+const sourceName=x=>x==='demo'?'DEMO 示教':'ONLINE 人在环';
+const singleMode=()=>!!current&&el('single').checked;
+function modeUI(){
+ const single=singleMode(), negative=el('noinsertions').checked;
+ el('singleoption').hidden=!current?.data_version?.startsWith('insertion-v5');
+ for(const id of ['end','add'])el(id).hidden=single;
+ el('start').textContent=single?'当前帧标记为完整插入起点':'当前帧设为起点';
+ el('labelhelp').textContent=single?'只需选中首次完整插入的帧，点击下方起点按钮，自动标到最后一帧；检查后勾选确认并保存，无需再选终点或添加片段。仅适用于此后一直保持插入的回合；若中途拔出，请取消此选项，按实际区间标注。':'标全已插入成功的区间；多次插入请分别添加。原有区间原样显示，不会自动延长到结尾。训练时经确认的其余帧为负样本。';
+ if(negative)el('labelhelp').textContent='已选择整回合未插入成功：无需选择起点或终点。检查后勾选下方确认，再保存。这里只修改视觉标签，不改变回合的success/failure。';
+ else if(current?.outcome==='failure')el('labelhelp').textContent='失败回合：若全程没有完整插入，点击“整条标为负样本”，确认后保存，无需选起止点。若曾完整插入，请按实际区间标注；failure不会自动变成全负样本。';
+ el('completehelp').textContent=negative?'我确认已检查本回合，全程没有完整插入（全部为负样本）':'我确认已检查本回合，全部插入成功区间已标完整';
+}
+function savedText(x){if(x.annotation_error)return '需核对';if(!x.annotated)return '未标注';return x.annotation.no_insertions?'✓ 已标注 · 全部负样本':`✓ 已标注 · ${x.annotation.ranges.length}段`;}
+function optionText(x){return `[${sourceName(x.mode)}] [${savedText(x)}] ${x.name}`;}
+function stop(){playing=false;clearTimeout(timer);}
+function mayLeave(){return !(dirty||start!==null||end!==null)||confirm('还有未保存的修改或未添加的起止点，确定放弃吗？');}
+function matches(x,ignoreProgress=false){
+ return (el('source').value==='all'||el('source').value===x.mode)&&(el('outcome').value==='all'||el('outcome').value===x.outcome)&&x.name.includes(el('search').value.trim())&&(ignoreProgress||el('progress').value==='all'||(el('progress').value==='saved'&&x.annotated&&!x.annotation_error)||(el('progress').value==='pending'&&!x.annotated&&!x.annotation_error)||(el('progress').value==='error'&&x.annotation_error));
+}
+function stats(){
+ const root=el('stats');root.replaceChildren();
+ for(const mode of ['demo','online']){const entries=data.filter(x=>x.mode===mode),saved=entries.filter(x=>x.annotated).length;let b=document.createElement('b');b.textContent=`${sourceName(mode)}：${entries.length} 条 / 已标 ${saved} / 未标 ${entries.length-saved}`;root.append(b);}
+}
+function options(keep=false){
+ let selected=data.filter(x=>matches(x));
+ if(keep&&current&&!selected.some(x=>x.id===current.id))selected=[current,...selected];
+ selected.sort((a,b)=>Number(a.annotated)-Number(b.annotated)||a.name.localeCompare(b.name));
+ el('episodes').replaceChildren(...selected.map(x=>{let o=document.createElement('option');o.value=x.id;o.textContent=optionText(x);return o;}));
+ if(keep&&current)el('episodes').value=current.id;
+ return selected;
+}
+function showStatus(){
+ let message=current?savedText(current):'当前筛选没有回合';
+ if(current?.annotation_error)message+='：'+current.annotation_error;
+ if(dirty)message=el('noinsertions').checked?'待保存：整回合全部负样本，尚未写入文件':`待保存：${ranges.length} 段，尚未写入文件`;
+ if(start!==null||end!==null)message+='；起止点尚未添加';
+ el('status').textContent=message;
+ const locked=!current||saving||!editing||!!current.annotation_error;
+ for(const id of ['noinsertions','complete','allnegative'])el(id).disabled=locked;
+ for(const id of ['start','end','undo','single'])el(id).disabled=locked||el('noinsertions').checked;
+ el('add').disabled=locked||start===null||end===null||start>=end||el('noinsertions').checked;
+ el('save').disabled=locked||!el('complete').checked||(!ranges.length&&!el('noinsertions').checked)||(el('noinsertions').checked&&ranges.length>0)||start!==null||end!==null;
+ el('edit').disabled=!current||editing||saving||!!current.annotation_error;
+ el('editnotice').textContent=current?.annotated&&!editing?'已保存，可直接跳过；无需重标。':'';
+ for(const id of ['source','progress','outcome','search','refresh','episodes','nextpending'])el(id).disabled=saving;
+}
+function currentLabel(){
+ if(!current){el('currentlabel').textContent='请选择一条回合';return;}
+ const i=+el('seek').value,r=ranges.find(x=>x.start<=i&&i<x.end);
+ el('currentlabel').textContent=r?`第 ${i} 步：${names[r.label]}${dirty?'（未保存）':''}`:`第 ${i} 步：区间外${current.annotated||el('complete').checked?'，补集模式下为负样本':'；请完成检查后确认区间'}`;
+}
+function showRanges(){
+ modeUI();
+ const root=el('ranges');root.replaceChildren();el('timeline').replaceChildren();
+ if(el('noinsertions').checked)root.textContent=`全部负样本：第 0–${current.steps-1} 步（共 ${current.steps} 步），无需设置起点/终点。`;
+ else if(!ranges.length)root.textContent=singleMode()?'尚未标记：找到完整插入的帧，点击“当前帧标记为完整插入起点”。':'暂无片段。设置起点、终点后点击“添加已插入片段”。';
+ else{const table=document.createElement('table'),header=table.insertRow();for(const text of ['状态','帧区间（两端包含）','回看']){const th=document.createElement('th');th.textContent=text;header.append(th);}
+ ranges.forEach(r=>{const row=table.insertRow();row.insertCell().textContent=names[r.label];row.insertCell().textContent=`${r.start}–${r.end-1}（${r.end-r.start}帧）`;const button=document.createElement('button');button.textContent='跳到起点';button.onclick=()=>{stop();show(r.start);};row.insertCell().append(button);
+ if(r.label==='inserted'&&current){const band=document.createElement('span');band.style.left=(r.start/current.steps*100)+'%';band.style.width=((r.end-r.start)/current.steps*100)+'%';el('timeline').append(band);}});root.append(table);}
+ el('bounds').textContent=el('noinsertions').checked?' 无需选择起点/终点':singleMode()?` 终点固定为最后一帧：${current.steps-1}`:` 起点 ${start??'未选'} / 终点 ${end===null?'未选':end-1}`;showStatus();currentLabel();
+}
+function show(i){if(!current)return;i=Math.max(0,Math.min(current.steps-1,Math.trunc(Number(i)||0)));el('seek').value=el('number').value=i;currentLabel();busy=true;el('frame').src=`/frame?episode=${encodeURIComponent(current.id)}&step=${i}`;}
+el('frame').onload=()=>{busy=false;if(playing){clearTimeout(timer);timer=setTimeout(()=>{let i=+el('seek').value;if(i+1<current.steps)show(i+1);else stop();},50);}};
+el('frame').onerror=()=>{busy=false;stop();el('status').textContent='画面读取失败，请检查数据盘挂载或刷新列表。';};
+function select(){
+ stop();current=data.find(x=>x.id===el('episodes').value)||null;ranges=current?.annotation?.ranges?.map(x=>({...x}))||[];start=end=null;dirty=false;editing=!!current&&!current.annotated&&!current.annotation_error;
+ el('single').checked=!!current?.data_version?.startsWith('insertion-v5')&&!current.annotated&&current.outcome==='success';
+ el('complete').checked=!!current?.annotated;el('noinsertions').checked=!!current?.annotation?.no_insertions;
+ if(!current){el('frame').removeAttribute('src');el('info').textContent='无匹配回合；可以调整来源或进度筛选。';showRanges();return;}
+ el('seek').max=el('number').max=current.steps-1;
+ const previous=current.previous_split?` · 上轮分类器${current.previous_split==='validation'?'验证':'训练'}集`:'';
+ const verification=current.verification==='full_audit'?'完整核验通过':'已入库、采集passed；基础身份检查通过';
+ el('info').textContent=`${sourceName(current.mode)} · ${current.name} · ${current.outcome} · ${current.steps}步${previous} · ${verification} · 相机 ${current.image_keys?.join(', ')||'见画面标签'} · ${current.data_version||'旧服务未提供版本字段'}`;
+ if(current.training_start_step)el('info').textContent+=` · 训练从原始第 ${current.training_start_step} 步开始（可拖回0查看等待段，标注帧号不变）`;
+ showRanges();show(current.training_start_step||0);
+}
+async function refresh(){
+ if(saving||!mayLeave())return;stop();el('status').textContent='正在读取回合及已有标注…';
+ try{const response=await fetch('/episodes');if(!response.ok)throw Error('读取失败');data=await response.json();stats();options();select();
+ const info=await(await fetch('/catalog-summary')).json();el('cataloginfo').textContent=`当前 ${info.total} 条可标注，${info.excluded.length} 条因中止/缺失/身份检查等未列入。标注保存在 ${info.output}`;
+ el('dataset').textContent=info.buffers?`数据版本：${info.dataset_name} · 数据池：${info.buffers}`:`旧版标注服务 · 标注目录：${info.output}`;
+ }catch(error){el('status').textContent='读取失败：'+error.message;}
+}
+for(const id of ['source','progress','outcome']){el(id).dataset.previous=el(id).value;el(id).onchange=()=>{if(!mayLeave()){el(id).value=el(id).dataset.previous;return;}el(id).dataset.previous=el(id).value;options();select();};}
+el('search').onchange=()=>{if(!mayLeave()){el('search').value=el('search').dataset.previous||'';return;}el('search').dataset.previous=el('search').value;options();select();};
+el('episodes').onchange=()=>{if(saving||!mayLeave()){el('episodes').value=current?.id||'';return;}select();};
+el('refresh').onclick=refresh;
+el('nextpending').onclick=()=>{if(!mayLeave())return;const next=data.find(x=>!x.annotated&&!x.annotation_error&&x.id!==current?.id&&matches(x,true));if(!next){el('status').textContent='当前来源/结果/搜索条件下没有其他未标注回合';return;}el('progress').value='pending';el('progress').dataset.previous='pending';options();el('episodes').value=next.id;select();};
+el('seek').onchange=()=>{stop();show(el('seek').value);};el('number').onchange=()=>{stop();show(el('number').value);};
+for(const [id,delta] of [['back',-1],['next',1],['back20',-20],['next20',20]])el(id).onclick=()=>{stop();show(+el('seek').value+delta);};
+el('play').onclick=()=>{playing=!playing;if(playing&&!busy)show(+el('seek').value+1);};
+el('edit').onclick=()=>{editing=true;showStatus();};
+el('single').onchange=()=>{if((start!==null||end!==null)&&!confirm('切换模式会清除尚未添加的起止点，继续吗？')){el('single').checked=!el('single').checked;return;}start=end=null;showRanges();};
+el('start').onclick=()=>{stop();if(singleMode()){
+ if(ranges.length&&!confirm('用当前帧到回合结束的区间替换页面中的片段？保存前不会修改已落盘标注。'))return;
+ ranges=[{start:+el('seek').value,end:current.steps,label:'inserted'}];start=end=null;el('noinsertions').checked=false;modified();
+ }else{start=+el('seek').value;showRanges();}};el('end').onclick=()=>{stop();end=+el('seek').value+1;showRanges();};
+function modified(){dirty=true;el('complete').checked=false;showRanges();}
+el('add').onclick=()=>{if(start===null||end===null||start>=end)return;if(ranges.some(r=>start<r.end&&end>r.start)){alert('片段不能重叠');return;}ranges.push({start,end,label:'inserted'});start=end=null;modified();};
+el('undo').onclick=()=>{if(ranges.length){ranges.pop();modified();}start=end=null;showRanges();};
+function allNegative(){
+ if(!current||saving||!editing||current.annotation_error)return;
+ if(ranges.length&&!confirm('将页面中的现有片段替换为整回合负样本？点击保存前不会修改已落盘标注，保存修订时旧版本会留存。')){el('noinsertions').checked=false;showRanges();return;}
+ stop();ranges=[];start=end=null;el('noinsertions').checked=true;modified();
+}
+el('allnegative').onclick=allNegative;
+el('noinsertions').onchange=()=>{if(el('noinsertions').checked)allNegative();else modified();};
+el('complete').onchange=()=>{dirty=true;showStatus();currentLabel();};
+el('save').onclick=async()=>{
+ if(el('save').disabled)return;stop();saving=true;const selected=current,submitted=ranges.map(x=>({...x})),submittedNegative=el('noinsertions').checked;showStatus();
+ try{const response=await fetch('/annotations',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({episode_id:selected.id,ranges:submitted,revision:selected.revision,complete:el('complete').checked,no_insertions:submittedNegative})});
+ const result=await response.json();if(!response.ok||!result.saved)throw Error(result.error||'保存失败');
+ if(JSON.stringify(result.annotation.ranges)!==JSON.stringify(submitted)||result.annotation.no_insertions!==submittedNegative)throw Error('落盘回读不一致');
+ selected.annotation=result.annotation;selected.revision=result.revision;selected.annotated=true;dirty=false;editing=false;stats();options(true);
+ }catch(error){dirty=true;alert('保存未确认：'+error.message);}finally{saving=false;showRanges();}
+};
+window.addEventListener('beforeunload',event=>{if(dirty||start!==null||end!==null||saving){event.preventDefault();event.returnValue='';}});
+refresh();
+</script></html>

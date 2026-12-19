@@ -1,0 +1,102 @@
+Expert gate: 100% over 20 independent seeds
+1: success -> success (109 steps), quotas {'success': 1}
+2: success -> success (113 steps), quotas {'success': 2}
+3: success -> success (113 steps), quotas {'success': 3}
+4: success -> success (110 steps), quotas {'success': 4}
+5: success -> success (109 steps), quotas {'success': 5}
+6: success -> success (112 steps), quotas {'success': 6}
+7: success -> success (112 steps), quotas {'success': 7}
+8: success -> success (112 steps), quotas {'success': 8}
+9: success -> success (114 steps), quotas {'success': 9}
+10: success -> success (106 steps), quotas {'success': 10}
+11: success -> success (110 steps), quotas {'success': 11}
+12: success -> success (112 steps), quotas {'success': 12}
+13: success -> success (109 steps), quotas {'success': 13}
+14: success -> success (107 steps), quotas {'success': 14}
+15: success -> success (111 steps), quotas {'success': 15}
+16: success -> success (114 steps), quotas {'success': 16}
+17: success -> success (113 steps), quotas {'success': 17}
+18: success -> success (108 steps), quotas {'success': 18}
+19: success -> success (113 steps), quotas {'success': 19}
+20: success -> success (110 steps), quotas {'success': 20}
+21: success -> success (109 steps), quotas {'success': 21}
+22: success -> success (114 steps), quotas {'success': 22}
+23: success -> success (113 steps), quotas {'success': 23}
+24: success -> success (111 steps), quotas {'success': 24}
+25: success -> success (107 steps), quotas {'success': 25}
+26: success -> success (108 steps), quotas {'success': 26}
+27: success -> success (110 steps), quotas {'success': 27}
+28: success -> success (111 steps), quotas {'success': 28}
+29: success -> success (112 steps), quotas {'success': 29}
+30: success -> success (106 steps), quotas {'success': 30}
+31: success -> success (108 steps), quotas {'success': 31}
+32: success -> success (111 steps), quotas {'success': 32}
+33: success -> success (112 steps), quotas {'success': 33}
+34: success -> success (113 steps), quotas {'success': 34}
+35: success -> success (109 steps), quotas {'success': 35}
+36: success -> success (113 steps), quotas {'success': 36}
+37: success -> success (109 steps), quotas {'success': 37}
+38: success -> success (108 steps), quotas {'success': 38}
+39: success -> success (109 steps), quotas {'success': 39}
+40: success -> success (109 steps), quotas {'success': 40}
+41: success -> success (113 steps), quotas {'success': 41}
+42: success -> success (111 steps), quotas {'success': 42}
+43: success -> success (112 steps), quotas {'success': 43}
+44: success -> success (106 steps), quotas {'success': 44}
+45: success -> success (107 steps), quotas {'success': 45}
+46: success -> success (112 steps), quotas {'success': 46}
+47: success -> success (108 steps), quotas {'success': 47}
+48: success -> success (111 steps), quotas {'success': 48}
+49: success -> success (114 steps), quotas {'success': 49}
+50: success -> success (111 steps), quotas {'success': 50}
+51: success -> success (112 steps), quotas {'success': 51}
+52: success -> success (114 steps), quotas {'success': 52}
+53: success -> success (108 steps), quotas {'success': 53}
+54: success -> success (112 steps), quotas {'success': 54}
+55: success -> success (111 steps), quotas {'success': 55}
+56: success -> success (111 steps), quotas {'success': 56}
+57: success -> success (110 steps), quotas {'success': 57}
+58: success -> success (110 steps), quotas {'success': 58}
+59: success -> success (111 steps), quotas {'success': 59}
+60: success -> success (113 steps), quotas {'success': 60}
+61: side_stuck -> stagnation (131 steps), quotas {'success': 60, 'side_stuck': 1}
+62: side_stuck -> stagnation (131 steps), quotas {'success': 60, 'side_stuck': 2}
+63: side_stuck -> stagnation (131 steps), quotas {'success': 60, 'side_stuck': 3}
+64: side_stuck -> stagnation (131 steps), quotas {'success': 60, 'side_stuck': 4}
+65: side_stuck -> stagnation (131 steps), quotas {'success': 60, 'side_stuck': 5}
+66: side_stuck -> stagnation (131 steps), quotas {'success': 60, 'side_stuck': 6}
+67: side_stuck -> stagnation (131 steps), quotas {'success': 60, 'side_stuck': 7}
+68: orientation -> time_limit (200 steps), quotas {'success': 60, 'side_stuck': 7, 'orientation': 1}
+69: orientation -> time_limit (200 steps), quotas {'success': 60, 'side_stuck': 7, 'orientation': 2}
+70: orientation -> time_limit (200 steps), quotas {'success': 60, 'side_stuck': 7, 'orientation': 3}
+71: orientation -> time_limit (200 steps), quotas {'success': 60, 'side_stuck': 7, 'orientation': 4}
+72: orientation -> time_limit (200 steps), quotas {'success': 60, 'side_stuck': 7, 'orientation': 5}
+73: orientation -> time_limit (200 steps), quotas {'success': 60, 'side_stuck': 7, 'orientation': 6}
+74: orientation -> time_limit (200 steps), quotas {'success': 60, 'side_stuck': 7, 'orientation': 7}
+75: shallow -> time_limit (200 steps), quotas {'success': 60, 'side_stuck': 7, 'orientation': 7, 'shallow': 1}
+76: shallow -> time_limit (200 steps), quotas {'success': 60, 'side_stuck': 7, 'orientation': 7, 'shallow': 2}
+77: shallow -> time_limit (200 steps), quotas {'success': 60, 'side_stuck': 7, 'orientation': 7, 'shallow': 3}
+78: shallow -> time_limit (200 steps), quotas {'success': 60, 'side_stuck': 7, 'orientation': 7, 'shallow': 4}
+79: shallow -> time_limit (200 steps), quotas {'success': 60, 'side_stuck': 7, 'orientation': 7, 'shallow': 5}
+80: shallow -> time_limit (200 steps), quotas {'success': 60, 'side_stuck': 7, 'orientation': 7, 'shallow': 6}
+81: shallow -> time_limit (200 steps), quotas {'success': 60, 'side_stuck': 7, 'orientation': 7, 'shallow': 7}
+82: outside -> time_limit (200 steps), quotas {'success': 60, 'side_stuck': 7, 'orientation': 7, 'shallow': 7, 'outside': 1}
+83: outside -> time_limit (200 steps), quotas {'success': 60, 'side_stuck': 7, 'orientation': 7, 'shallow': 7, 'outside': 2}
+84: outside -> time_limit (200 steps), quotas {'success': 60, 'side_stuck': 7, 'orientation': 7, 'shallow': 7, 'outside': 3}
+85: outside -> time_limit (200 steps), quotas {'success': 60, 'side_stuck': 7, 'orientation': 7, 'shallow': 7, 'outside': 4}
+86: outside -> time_limit (200 steps), quotas {'success': 60, 'side_stuck': 7, 'orientation': 7, 'shallow': 7, 'outside': 5}
+87: outside -> time_limit (200 steps), quotas {'success': 60, 'side_stuck': 7, 'orientation': 7, 'shallow': 7, 'outside': 6}
+88: outside -> time_limit (200 steps), quotas {'success': 60, 'side_stuck': 7, 'orientation': 7, 'shallow': 7, 'outside': 7}
+89: timeout -> time_limit (200 steps), quotas {'success': 60, 'side_stuck': 7, 'orientation': 7, 'shallow': 7, 'outside': 7, 'timeout': 1}
+90: timeout -> time_limit (200 steps), quotas {'success': 60, 'side_stuck': 7, 'orientation': 7, 'shallow': 7, 'outside': 7, 'timeout': 2}
+91: timeout -> time_limit (200 steps), quotas {'success': 60, 'side_stuck': 7, 'orientation': 7, 'shallow': 7, 'outside': 7, 'timeout': 3}
+92: timeout -> time_limit (200 steps), quotas {'success': 60, 'side_stuck': 7, 'orientation': 7, 'shallow': 7, 'outside': 7, 'timeout': 4}
+93: timeout -> time_limit (200 steps), quotas {'success': 60, 'side_stuck': 7, 'orientation': 7, 'shallow': 7, 'outside': 7, 'timeout': 5}
+94: timeout -> time_limit (200 steps), quotas {'success': 60, 'side_stuck': 7, 'orientation': 7, 'shallow': 7, 'outside': 7, 'timeout': 6}
+95: over_force -> force_limit (17 steps), quotas {'success': 60, 'side_stuck': 7, 'orientation': 7, 'shallow': 7, 'outside': 7, 'timeout': 6, 'over_force': 1}
+96: over_force -> force_limit (17 steps), quotas {'success': 60, 'side_stuck': 7, 'orientation': 7, 'shallow': 7, 'outside': 7, 'timeout': 6, 'over_force': 2}
+97: over_force -> force_limit (17 steps), quotas {'success': 60, 'side_stuck': 7, 'orientation': 7, 'shallow': 7, 'outside': 7, 'timeout': 6, 'over_force': 3}
+98: over_force -> force_limit (17 steps), quotas {'success': 60, 'side_stuck': 7, 'orientation': 7, 'shallow': 7, 'outside': 7, 'timeout': 6, 'over_force': 4}
+99: over_force -> force_limit (17 steps), quotas {'success': 60, 'side_stuck': 7, 'orientation': 7, 'shallow': 7, 'outside': 7, 'timeout': 6, 'over_force': 5}
+100: over_force -> force_limit (17 steps), quotas {'success': 60, 'side_stuck': 7, 'orientation': 7, 'shallow': 7, 'outside': 7, 'timeout': 6, 'over_force': 6}
+Dataset passed: runs/p3/data-001

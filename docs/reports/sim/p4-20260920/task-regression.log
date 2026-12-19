@@ -1,0 +1,17 @@
+test_continuous_hold_and_reset_on_near_miss (test_insertion_task.OracleTests) ... ok
+test_force_takes_priority_over_success (test_insertion_task.OracleTests) ... ok
+test_geometry_in_rotated_fixture (test_insertion_task.OracleTests) ... ok
+test_shallow_above_outside_and_tilt_are_not_success (test_insertion_task.OracleTests) ... ok
+test_stall_requires_force_inward_command_and_no_progress (test_insertion_task.OracleTests) ... ok
+test_through_wall_and_over_depth_rejected (test_insertion_task.OracleTests) ... ok
+test_intervention_once_and_timestamps (test_insertion_task.TaskEnvTests) ... ok
+test_out_of_workspace_fails_without_accepting_command (test_insertion_task.TaskEnvTests) ... ok
+test_physics_exception_requires_reset (test_insertion_task.TaskEnvTests) ... ok
+test_reset_seed_and_observation_copy (test_insertion_task.TaskEnvTests) ... ok
+test_success_and_terminal_mask (test_insertion_task.TaskEnvTests) ... ok
+test_time_limit_bootstraps (test_insertion_task.TaskEnvTests) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 8.101s
+
+OK

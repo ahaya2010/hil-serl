@@ -1,0 +1,37 @@
+{
+  "development_seeds": [
+    230000000,
+    230000001,
+    230000002,
+    230000003,
+    230000004
+  ],
+  "final_seeds": [
+    240000000,
+    240000001,
+    240000002,
+    240000003,
+    240000004,
+    240000005,
+    240000006,
+    240000007,
+    240000008,
+    240000009,
+    240000010,
+    240000011,
+    240000012,
+    240000013,
+    240000014,
+    240000015,
+    240000016,
+    240000017,
+    240000018,
+    240000019
+  ],
+  "selection": "Use training validation action MSE within a run. Development rollouts may guide model configuration; final seeds are not used for tuning.",
+  "conditions": [
+    "normal RGB",
+    "same seeds with both model RGB images blacked out"
+  ],
+  "task_config": "configs/sim_usb_insertion.json"
+}

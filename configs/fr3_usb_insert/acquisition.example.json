@@ -1,0 +1,14 @@
+{
+  "cameras": [
+    "wrist_1",
+    "side_policy"
+  ],
+  "d405_serial": null,
+  "zed_serial": null,
+  "EE_T_TCP": null,
+  "wrench_bias_K": null,
+  "gripper_width_m": null,
+  "save_raw": true,
+  "calibration_status": "unreviewed",
+  "rois": {}
+}

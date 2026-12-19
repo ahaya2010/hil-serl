@@ -1,0 +1,56 @@
+{
+  "schema": "luoshi-session-v1",
+  "task": "connector_insert",
+  "arm_order": [
+    "left"
+  ],
+  "arms": {
+    "left": {
+      "host_env": "LUOSHI_ARM_LEFT_HOST",
+      "local_env": "LUOSHI_LOCAL_HOST",
+      "gripper": null,
+      "payload_reference": {
+        "path": "xcore/example/dual_arm_drag_payload.py",
+        "prefix": "LEFT"
+      }
+    }
+  },
+  "cameras": {
+    "wrist_left": {
+      "kind": "realsense",
+      "serial_env": "LUOSHI_D405_LEFT_SERIAL",
+      "raw_size": [
+        640,
+        480
+      ],
+      "crop_xyxy": [
+        240,
+        70,
+        432,
+        262
+      ],
+      "image_settings": {
+        "brightness": 20,
+        "gamma": 450
+      },
+      "view_version": "wrist-left-vertical-v5-20261113"
+    }
+  },
+  "policy_hz": 20,
+  "teleop_reference": "xcore/example/spacemouse_cartesian_rt.py",
+  "data_version": "insertion-v5-vertical-wrist-only-20261113",
+  "data_root_env": "LUOSHI_DATA_ROOT",
+  "task_objective": "insertion_only",
+  "force_telemetry": {
+    "enabled": true,
+    "hz": 20,
+    "max_age_ms": 150,
+    "max_skew_ms": 75,
+    "arms": {
+      "left": {
+        "host_env": "LUOSHI_ARM_LEFT_HOST",
+        "local_env": "LUOSHI_LOCAL_HOST"
+      }
+    }
+  }
+}

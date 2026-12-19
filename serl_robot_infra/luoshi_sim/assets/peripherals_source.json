@@ -1,0 +1,84 @@
+{
+  "schema": "luoshi-peripheral-sources-v1",
+  "hardware_gripper": "AG-160-95-W-S",
+  "simulation_gripper": "official AG95 / AG-160-95 family CAD; W-S tool details and TCP unmeasured",
+  "sources": {
+    "dh": {
+      "repository": "https://github.com/DH-Robotics/dh_gripper_ros",
+      "commit": "f59f9c2f4bc8eb116448b1d798791424bf64e337",
+      "license": "BSD declared in package.xml"
+    },
+    "realsense": {
+      "repository": "https://github.com/realsenseai/realsense-ros",
+      "commit": "7a87097c499e3b0b69518d54a8e7a9ac1924e87c",
+      "license": "Apache-2.0"
+    },
+    "zed": {
+      "repository": "https://github.com/stereolabs/zed-ros2-description",
+      "commit": "22468247c1653d08a1e213809f3e9ce76291487d",
+      "license": "Apache-2.0"
+    }
+  },
+  "files": {
+    "peripherals/ag95/base_link.STL": {
+      "url": "https://raw.githubusercontent.com/DH-Robotics/dh_gripper_ros/f59f9c2f4bc8eb116448b1d798791424bf64e337/dh_robotics_ag95_gripper/dh_robotics_ag95_description/meshes/visual/base_link.STL",
+      "bytes": 915884,
+      "sha256": "9957a3139e4b728bfa8377f56f475fbaba0a7455aa350ad265b861ee0ead09f9"
+    },
+    "peripherals/ag95/crank_Link.STL": {
+      "url": "https://raw.githubusercontent.com/DH-Robotics/dh_gripper_ros/f59f9c2f4bc8eb116448b1d798791424bf64e337/dh_robotics_ag95_gripper/dh_robotics_ag95_description/meshes/visual/crank_Link.STL",
+      "bytes": 67284,
+      "sha256": "055951d8f431afd252d3d0aa5a5f7e1f9bb00aee3d4719e36a0330c1b0839cb8"
+    },
+    "peripherals/ag95/distal_phalanx_Link.STL": {
+      "url": "https://raw.githubusercontent.com/DH-Robotics/dh_gripper_ros/f59f9c2f4bc8eb116448b1d798791424bf64e337/dh_robotics_ag95_gripper/dh_robotics_ag95_description/meshes/visual/distal_phalanx_Link.STL",
+      "bytes": 383384,
+      "sha256": "e684d9bfa5fee1cf6c5c59fa1a69b8bd1d6f8a808b746f1e592cd7b226deebee"
+    },
+    "peripherals/ag95/proximal_phalanx_Link.STL": {
+      "url": "https://raw.githubusercontent.com/DH-Robotics/dh_gripper_ros/f59f9c2f4bc8eb116448b1d798791424bf64e337/dh_robotics_ag95_gripper/dh_robotics_ag95_description/meshes/visual/proximal_phalanx_Link.STL",
+      "bytes": 90584,
+      "sha256": "83ab0bf1cf41a1f5755f4b8b3d4b9306445be15342bb54bbf7356a4d80940aa7"
+    },
+    "peripherals/ag95/rod_Link.STL": {
+      "url": "https://raw.githubusercontent.com/DH-Robotics/dh_gripper_ros/f59f9c2f4bc8eb116448b1d798791424bf64e337/dh_robotics_ag95_gripper/dh_robotics_ag95_description/meshes/visual/rod_Link.STL",
+      "bytes": 56584,
+      "sha256": "24b1e14b2c64ce8982b1e216a1576bc2f1f26bb71017997391ce01c5d0fe587e"
+    },
+    "peripherals/ag95/model.urdf": {
+      "url": "https://raw.githubusercontent.com/DH-Robotics/dh_gripper_ros/f59f9c2f4bc8eb116448b1d798791424bf64e337/dh_robotics_ag95_gripper/dh_robotics_ag95_description/urdf/dh_robotics_ag95.urdf",
+      "bytes": 17739,
+      "sha256": "2ed45136cf9c7cc49cf97f1c2b17c1755af8c68fdcac2a70db004688aa37bd5a"
+    },
+    "peripherals/ag95/package.xml": {
+      "url": "https://raw.githubusercontent.com/DH-Robotics/dh_gripper_ros/f59f9c2f4bc8eb116448b1d798791424bf64e337/dh_robotics_ag95_gripper/dh_robotics_ag95_description/package.xml",
+      "bytes": 537,
+      "sha256": "bd211813b298faba646ecb5e9084ffd2a358b4af8446638c134099f768bc580c"
+    },
+    "peripherals/realsense/d405.stl": {
+      "url": "https://raw.githubusercontent.com/realsenseai/realsense-ros/7a87097c499e3b0b69518d54a8e7a9ac1924e87c/realsense2_description/meshes/d405.stl",
+      "bytes": 194684,
+      "sha256": "a248f41149d12b28311829feecbe7a80cf1481fd05e0f5df2c4c7ecd556edd48"
+    },
+    "peripherals/realsense/d405.urdf.xacro": {
+      "url": "https://raw.githubusercontent.com/realsenseai/realsense-ros/7a87097c499e3b0b69518d54a8e7a9ac1924e87c/realsense2_description/urdf/_d405.urdf.xacro",
+      "bytes": 7282,
+      "sha256": "81118e87388c06e4cf1b3dc8b114096de21c1b235bd283dafad84d2bd97aebb1"
+    },
+    "peripherals/realsense/LICENSE": {
+      "url": "https://raw.githubusercontent.com/realsenseai/realsense-ros/7a87097c499e3b0b69518d54a8e7a9ac1924e87c/LICENSE",
+      "bytes": 10758,
+      "sha256": "7092398b52290edddcb41c6e2297f4c6343eb315ea6c83edfdbeea2a73adfbdb"
+    },
+    "peripherals/zed/zedm.stl": {
+      "url": "https://raw.githubusercontent.com/stereolabs/zed-ros2-description/22468247c1653d08a1e213809f3e9ce76291487d/meshes/zedm.stl",
+      "bytes": 75584,
+      "sha256": "bf0193e6b2f36a348e1cbe3c19e18adc3e90e4b054f4fce47286482380cd149c"
+    },
+    "peripherals/zed/LICENSE": {
+      "url": "https://raw.githubusercontent.com/stereolabs/zed-ros2-description/22468247c1653d08a1e213809f3e9ce76291487d/LICENSE",
+      "bytes": 13543,
+      "sha256": "a427e18c20d55e736c7889b3f5e4b3e3babb1b4e5d49ee792e8a1932b9ee31c5"
+    }
+  }
+}

@@ -2,6 +2,10 @@
 
 import glob
 import time
+from serl_launcher.utils.tensorflow_utils import configure_tensorflow_cpu
+
+configure_tensorflow_cpu()
+
 import jax
 import jax.numpy as jnp
 import numpy as np
@@ -33,13 +37,28 @@ from serl_launcher.utils.launcher import (
 )
 from serl_launcher.data.data_store import MemoryEfficientReplayBufferDataStore
 from serl_launcher.utils.stage_runtime import (
-    last_buffer_step, save_summary, confirmed_update, flush_transitions,
+    last_buffer_step as legacy_last_buffer_step, save_summary, confirmed_update,
+    flush_transitions as legacy_flush_transitions,
     close_trainer_client, close_trainer_server,
 )
 
 from experiments.mappings import CONFIG_MAPPING
 
 FLAGS = flags.FLAGS
+
+
+def last_buffer_step(path):
+    if getattr(config, 'durable_buffer_commits', False):
+        from luoshi_env.replay import last_committed_step
+        return last_committed_step(os.path.dirname(path))
+    return legacy_last_buffer_step(path)
+
+
+def flush_transitions(directory, pending, interrupted=False):
+    if getattr(config, 'durable_buffer_commits', False):
+        from luoshi_env.training import commit_pending
+        return commit_pending(directory, pending, interrupted=interrupted)
+    return legacy_flush_transitions(directory, pending, interrupted=interrupted)
 
 flags.DEFINE_string("exp_name", None, "Name of experiment corresponding to folder.")
 flags.DEFINE_integer("seed", 42, "Random seed.")
@@ -55,6 +74,7 @@ flags.DEFINE_integer("max_steps", None, "Override actor steps or learner update 
 flags.DEFINE_integer("trainer_port", 5588, "Agentlace request port.")
 flags.DEFINE_integer("broadcast_port", 5589, "Agentlace parameter broadcast port.")
 flags.DEFINE_integer("completion_timeout", 180, "Seconds to wait for actor readiness/completion.")
+flags.DEFINE_string("sim_run_config", None, "Explicit local MuJoCo online lifecycle configuration.")
 
 flags.DEFINE_boolean(
     "debug", False, "Debug mode."
@@ -78,20 +98,45 @@ def actor(agent, data_store, intvn_data_store, env, sampling_rng):
     pending = {"online": [], "demo": [], "step": -1}
     try:
         # Compile before resetting/arming the environment's command watchdog.
-        jax.block_until_ready(agent.sample_actions(
-            observations=jax.device_put(env.observation_space.sample()),
-            seed=jax.random.PRNGKey(0), argmax=False))
+        # Warm the same RNG sharding and split used by the real actor loop;
+        # a default uncommitted PRNGKey can otherwise trigger a second JIT.
+        sampling_rng, warmup_key = jax.random.split(sampling_rng)
+        warmup_obs = env.observation_space.sample()
+        if getattr(env.unwrapped, 'episode_atomic_io', False):
+            # Gym spaces sample OrderedDict; the live adapter returns dict.
+            # They are different JAX pytrees despite identical shapes/dtypes.
+            warmup_obs = dict(warmup_obs)
+        for _ in range(3):
+            # Warm the complete GPU-to-host path, including the first transfer.
+            # The environment watchdog must start only after all startup work.
+            np.asarray(jax.device_get(agent.sample_actions(
+                observations=jax.device_put(warmup_obs),
+                seed=warmup_key, argmax=False)))
         if not FLAGS.eval_checkpoint_step:
-            offset = last_buffer_step(os.path.join(FLAGS.checkpoint_path, "buffer"))
-            data_store.latest_seq_id = offset
-            intvn_data_store.latest_seq_id = offset
+            if getattr(config, 'durable_buffer_commits', False):
+                from luoshi_env.training import restore_stores
+                restore_stores(FLAGS.checkpoint_path, data_store, intvn_data_store)
+            else:
+                offset = last_buffer_step(os.path.join(FLAGS.checkpoint_path, "buffer"))
+                data_store.latest_seq_id = offset
+                intvn_data_store.latest_seq_id = offset
             client = TrainerClient(
                 "actor_env", FLAGS.ip,
                 make_trainer_config(FLAGS.trainer_port, FLAGS.broadcast_port),
                 data_stores={"actor_env": data_store, "actor_env_intvn": intvn_data_store},
                 wait_for_server=True, timeout_ms=1000,
             )
+            if (getattr(config, 'durable_buffer_commits', False)
+                    and not confirmed_update(client)):
+                raise RuntimeError('Cannot confirm committed replay restoration before starting actor')
         return _actor(agent, data_store, intvn_data_store, env, sampling_rng, client, pending)
+    except RuntimeError as error:
+        if getattr(env.unwrapped, 'episode_atomic_io', False):
+            from usb_insertion.hil_env import OperatorExit
+            if isinstance(error, OperatorExit):
+                print_green(str(error))
+                return
+        raise
     finally:
         try:
             env.close()
@@ -153,10 +198,18 @@ def _actor(agent, data_store, intvn_data_store, env, sampling_rng, client, pendi
     if start_step >= config.max_steps:
         raise ValueError("--max_steps must exceed the saved actor step count")
     received_networks = 0
+    episode_atomic_io = getattr(env.unwrapped, 'episode_atomic_io', False)
+    pending_params = None
+    params_lock = threading.Lock()
 
     # Function to update the agent with new params
     def update_params(params):
-        nonlocal agent, received_networks
+        nonlocal agent, received_networks, pending_params
+        if episode_atomic_io:
+            # Device transfers/parameter swaps wait until the physical episode stops.
+            with params_lock:
+                pending_params = params
+            return
         agent = agent.replace(state=agent.state.replace(params=jax.device_put(params, sharding.replicate())))
         received_networks += 1
         if hasattr(env.unwrapped, "policy_version"):
@@ -164,11 +217,29 @@ def _actor(agent, data_store, intvn_data_store, env, sampling_rng, client, pendi
 
     client.recv_network_callback(update_params)
 
+    def apply_pending_params():
+        nonlocal agent, pending_params, received_networks
+        with params_lock:
+            params, pending_params = pending_params, None
+        if params is not None:
+            agent = agent.replace(state=agent.state.replace(
+                params=jax.device_put(params, sharding.replicate())))
+            # New parameter containers can change a JIT cache key; finish any
+            # recompilation before the environment starts its command watchdog.
+            _, key = jax.random.split(sampling_rng)
+            warmup_obs = dict(env.observation_space.sample())
+            for _ in range(3):
+                np.asarray(jax.device_get(agent.sample_actions(
+                    observations=jax.device_put(warmup_obs), seed=key, argmax=False)))
+            received_networks += 1
+            env.unwrapped.policy_version = received_networks
+            print_green(f'Applied policy update {received_networks} for the next episode')
+
+    if episode_atomic_io:
+        env.unwrapped.before_start = apply_pending_params
+
     transitions = pending["online"]
     demo_transitions = pending["demo"]
-
-    obs, _ = env.reset()
-    done = False
 
     # training loop
     timer = Timer()
@@ -178,6 +249,9 @@ def _actor(agent, data_store, intvn_data_store, env, sampling_rng, client, pendi
     intervention_steps = 0
 
     pbar = tqdm.tqdm(range(start_step, config.max_steps), dynamic_ncols=True)
+    # tqdm/Timer initialization is outside the first physical observation window.
+    obs, _ = env.reset()
+    done = False
     for step in pbar:
         timer.tick("total")
 
@@ -223,16 +297,26 @@ def _actor(agent, data_store, intvn_data_store, env, sampling_rng, client, pendi
                 masks=1.0 - done,
                 dones=done or truncated,
             )
+            if episode_atomic_io:
+                transition['infos'] = {key: info[key] for key in
+                    ('episode_id', 'step', 'schema', 'action_source', 'arm_sources',
+                     'control_epoch', 'takeover_id', 'contract_sha256', 'source_domain',
+                     'policy_version', 'succeed', 'assisted', 'timeout')
+                    if key in info}
             if 'grasp_penalty' in info:
                 transition['grasp_penalty']= info['grasp_penalty']
-            data_store.insert(transition)
-            transitions.append(copy.deepcopy(transition))
-            pending["step"] = step
-            if already_intervened:
-                # Corrections can be nonadjacent: preserve each transition's own frames.
-                demo_transition = dict(transition, dones=True)
-                intvn_data_store.insert(demo_transition)
-                demo_transitions.append(copy.deepcopy(demo_transition))
+            if getattr(config, 'durable_buffer_commits', False):
+                from luoshi_env.training import enqueue_transition
+                enqueue_transition(pending, transition, step, data_store, intvn_data_store)
+            else:
+                data_store.insert(transition)
+                transitions.append(copy.deepcopy(transition))
+                pending["step"] = step
+                if already_intervened:
+                    # Corrections can be nonadjacent: preserve each transition's own frames.
+                    demo_transition = dict(transition, dones=True)
+                    intvn_data_store.insert(demo_transition)
+                    demo_transitions.append(copy.deepcopy(demo_transition))
 
             obs = next_obs
             if done or truncated:
@@ -245,19 +329,24 @@ def _actor(agent, data_store, intvn_data_store, env, sampling_rng, client, pendi
                 intervention_count = 0
                 intervention_steps = 0
                 already_intervened = False
+                if episode_atomic_io:
+                    flush_transitions(FLAGS.checkpoint_path, pending)
                 if not confirmed_update(client):
                     raise RuntimeError("Learner unavailable; stopping actor instead of continuing motion")
-                obs, _ = env.reset()
+                if step + 1 < config.max_steps:
+                    obs, _ = env.reset()
 
         if step > 0 and config.buffer_period > 0 and step % config.buffer_period == 0:
             flush_transitions(FLAGS.checkpoint_path, pending)
 
         timer.tock("total")
 
-        if step % config.log_period == 0:
+        if step % config.log_period == 0 and not episode_atomic_io:
             stats = {"timer": timer.get_average_times()}
             client.request("send-stats", stats)
 
+    if episode_atomic_io:
+        env.close()  # A step budget can end mid-episode; stop before network/disk I/O.
     flush_transitions(FLAGS.checkpoint_path, pending, interrupted=True)
     if not confirmed_update(client):
         raise RuntimeError("Final actor upload was not acknowledged")
@@ -282,6 +371,24 @@ def learner(rng, agent, replay_buffer, demo_buffer, wandb_logger=None):
     progress = {"step": start_step}
     actor_done = threading.Event()
 
+    if getattr(config, 'precompile_learner', False):
+        # Compile against the actual mixed-batch pytree before opening the server.
+        # This keeps first-update autotuning out of a live robot episode when
+        # actor and learner share a GPU. Discard probe updates/optimizer changes.
+        warm_iterator = demo_buffer.get_iterator(sample_args={
+            'batch_size': config.batch_size // 2, 'pack_obs_and_next_obs': True},
+            device=sharding.replicate())
+        warm_batch = concat_batches(next(warm_iterator), next(warm_iterator), axis=0)
+        probe = agent
+        for _ in range(2):
+            probe, metrics = probe.update(warm_batch, networks_to_update=frozenset({'critic'}))
+            jax.block_until_ready(metrics)
+            probe, metrics = probe.update(warm_batch,
+                networks_to_update=frozenset({'critic', 'actor', 'temperature'}))
+            jax.block_until_ready(metrics)
+        del probe, warm_batch, warm_iterator
+        print_green('Learner JIT ready; original parameters and optimizers retained')
+
     def stats_callback(type: str, payload: dict) -> dict:
         """Callback for when server receives stats request."""
         assert type == "send-stats", f"Invalid request type: {type}"
@@ -298,6 +405,10 @@ def learner(rng, agent, replay_buffer, demo_buffer, wandb_logger=None):
     )
     server.register_data_store("actor_env", replay_buffer)
     server.register_data_store("actor_env_intvn", demo_buffer)
+    if getattr(config, 'durable_buffer_commits', False):
+        # These IDs describe the exact snapshot restored into both stores;
+        # retained actor queues must not upload already-restored rows again.
+        server.last_update_id_map.update(config.restored_update_ids)
     server.start(threaded=True)
     try:
         _learner_updates(rng, agent, replay_buffer, demo_buffer, wandb_logger,
@@ -428,6 +539,11 @@ def main(_):
     if not FLAGS.checkpoint_path:
         raise ValueError("--checkpoint_path is required")
     config = CONFIG_MAPPING[FLAGS.exp_name]()
+    if FLAGS.sim_run_config:
+        if FLAGS.exp_name not in ('nubelax_sim', 'usb_dual_online'):
+            raise ValueError('Unsupported online simulation experiment')
+        from serl_launcher.utils.sim_online import run
+        return run('actor' if FLAGS.actor else 'learner', FLAGS.sim_run_config, config)
     if FLAGS.max_steps is not None:
         if FLAGS.max_steps < 1:
             raise ValueError("--max_steps must be positive")
@@ -486,7 +602,7 @@ def main(_):
     # replicate agent across devices
     # need the jnp.array to avoid a bug where device_put doesn't recognize primitives
     agent = jax.device_put(
-        jax.tree_map(jnp.array, agent), sharding.replicate()
+        jax.tree_util.tree_map(jnp.array, agent), sharding.replicate()
     )
 
     latest = checkpoints.latest_checkpoint(os.path.abspath(FLAGS.checkpoint_path))
@@ -541,9 +657,14 @@ def main(_):
             raise ValueError("Demonstration files are empty")
         print_green(f"online buffer size: {len(replay_buffer)}")
 
-        if FLAGS.checkpoint_path is not None and os.path.exists(
+        if FLAGS.checkpoint_path is not None and getattr(config, 'durable_buffer_commits', False):
+            from luoshi_env.training import restore_stores
+            config.restored_update_ids = restore_stores(FLAGS.checkpoint_path, replay_buffer, demo_buffer)
+
+        if (not getattr(config, 'durable_buffer_commits', False)
+                and FLAGS.checkpoint_path is not None and os.path.exists(
             os.path.join(FLAGS.checkpoint_path, "buffer")
-        ):
+        )):
             for file in natsorted(glob.glob(os.path.join(FLAGS.checkpoint_path, "buffer/*.pkl"))):
                 with open(file, "rb") as f:
                     transitions = pkl.load(f)
@@ -553,9 +674,10 @@ def main(_):
                 f"Loaded previous buffer data. Replay buffer size: {len(replay_buffer)}"
             )
 
-        if FLAGS.checkpoint_path is not None and os.path.exists(
+        if (not getattr(config, 'durable_buffer_commits', False)
+                and FLAGS.checkpoint_path is not None and os.path.exists(
             os.path.join(FLAGS.checkpoint_path, "demo_buffer")
-        ):
+        )):
             for file in natsorted(glob.glob(
                 os.path.join(FLAGS.checkpoint_path, "demo_buffer/*.pkl")
             )):
@@ -579,8 +701,12 @@ def main(_):
 
     elif FLAGS.actor:
         sampling_rng = jax.device_put(sampling_rng, sharding.replicate())
-        data_store = QueuedDataStore(50000)  # the queue size on the actor
-        intvn_data_store = QueuedDataStore(50000)
+        queue_type = QueuedDataStore
+        if getattr(config, 'durable_buffer_commits', False):
+            from luoshi_env.training import DurableQueuedDataStore
+            queue_type = DurableQueuedDataStore
+        data_store = queue_type(50000)  # the queue size on the actor
+        intvn_data_store = queue_type(50000)
 
         # actor loop
         print_green("starting actor loop")

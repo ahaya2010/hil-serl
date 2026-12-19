@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "timestamp_utc": "2026-09-20T11:33:26.542078+00:00",
+  "scope": "Offline shared conversion only, no hardware validation",
+  "sha256": {
+    "configs/fr3_preheld/policy_schema.json": "06f1880c999575d9150f0dc8dc4147d9eaf3d31eb5cab1f93efa2444e2e3000c",
+    "tests/fixtures/fr3_policy_contract.json": "09434bacf4c9aeeb8e026d7797ba216d4c7e3e15e550550660f1778239f4098c"
+  },
+  "policy_checks": {
+    "nubelax_sim": {
+      "action": [
+        0.6784905195236206,
+        -0.01748967543244362,
+        0.5082907676696777,
+        0.43577975034713745,
+        0.552220344543457,
+        -0.6627476215362549
+      ],
+      "factory": "make_sac_pixel_agent"
+    },
+    "fr3_preheld": {
+      "action": [
+        0.6784905195236206,
+        -0.01748967543244362,
+        0.5082907676696777,
+        0.43577975034713745,
+        0.552220344543457,
+        -0.6627476215362549
+      ],
+      "factory": "make_sac_pixel_agent"
+    }
+  },
+  "devices": [
+    "NVIDIA RTX PRO 5000 Blackwell"
+  ]
+}

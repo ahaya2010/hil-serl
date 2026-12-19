@@ -1,0 +1,101 @@
+{
+  "status": "passed",
+  "scope": "software tests and deployment import checks; no physical acceptance",
+  "hardware_opened": false,
+  "python": "3.10.21",
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "jax": "0.6.2",
+    "jaxlib": "0.6.2",
+    "flax": "0.10.6",
+    "optax": "0.2.5",
+    "gymnasium": "0.29.1",
+    "pyserial": "3.5"
+  },
+  "tests_total": 171,
+  "suites": [
+    {
+      "suite": "dual",
+      "tests": 106,
+      "seconds": 8.805,
+      "status": "passed",
+      "log_sha256": "b3cf51804c1b7a69eef58e88c7b309d4a1eaa04431d14116907808dc3cd442ed"
+    },
+    {
+      "suite": "fr3_hil",
+      "tests": 13,
+      "seconds": 3.023,
+      "status": "passed",
+      "log_sha256": "fcd3acc76ef6a4a6a20428d086c531d8b7b3c3dbbd52814b33131c84dad3de57"
+    },
+    {
+      "suite": "fr3_acquisition",
+      "tests": 31,
+      "seconds": 0.18,
+      "status": "passed",
+      "log_sha256": "fa28e907fa15e23acebbd2ea56baee9700ae74b38aaa1a467d16d8b7b2b8efd3"
+    },
+    {
+      "suite": "fr3_contract",
+      "tests": 11,
+      "seconds": 0.192,
+      "status": "passed",
+      "log_sha256": "97611d1455b500afe762e88e2ed7c283057bcbb54b415ca48f39cecea0723cfa"
+    },
+    {
+      "suite": "offline_training",
+      "tests": 10,
+      "seconds": 0.643,
+      "status": "passed",
+      "log_sha256": "b8207d9a1bd096d7a40f0f9fe531ea30d67a7ee6cd62df8146f3f5c96495ed1f"
+    }
+  ],
+  "compileall": "passed: serl_launcher serl_robot_infra examples scripts tests",
+  "shell_syntax": "passed: scripts/luoshi_python.sh",
+  "deployment_imports": [
+    "serial",
+    "easyhid",
+    "pyrealsense2",
+    "pyzed.sl"
+  ],
+  "controller_sources_match_training_and_soak": true,
+  "source_sha256": {
+    "configs/luoshi_dual_hil/ar5.example.json": "f35346d1a3dc05d7ff4ac9b1ea988dfb8f936a6751c5eb605db6f9351e88e7d7",
+    "configs/luoshi_dual_hil/synthetic.json": "79aff40ca6c775626eb2830dd17ed101f66c88d6557e3f5d3583b518832f127a",
+    "examples/experiments/luoshi_dual_hil/config.py": "59d25b00ed6c2e704eb9fc77cb2732e4dd445f1bc7d65065d69eb50835f400c1",
+    "examples/experiments/mappings.py": "73a38b95cd048db7e24294e5e56808870a65695e7c9291d5151735f02ca9d01e",
+    "examples/train_bc.py": "644108ea2c7586dfbac78939360f7ffbf652db2b540e61b0c0eae7f40c72158c",
+    "examples/train_rlpd.py": "f3ca369d34420aaebcdf4df12a8aa3d3f6f94e74366c1f945bd69b67bc786b84",
+    "scripts/luoshi_hil.py": "45d1219277ba370d19e015f04522c29a8539206b7737cb18c1dd1b92379325cc",
+    "scripts/luoshi_python.sh": "318576eb396a6e18a8eb4b0988294e7e1bc1d383300a044b70063c0ae36ee8a7",
+    "scripts/soak_luoshi_hil.py": "8facc0a38729d4abc61c3cb9fd6b534419303d7c9e89cb82e46b29d2dc16bfe0",
+    "scripts/verify_luoshi_hil.py": "14f8c894b17c109f8d705f52d77f9d2234edea080057f5bc098a30ffa53b311b",
+    "serl_launcher/serl_launcher/utils/offline_training.py": "8a64b87f3209ebdf0d502e002aceaf6f57c9e510423c034ca5bf176e0634c8c7",
+    "serl_robot_infra/luoshi_env/__init__.py": "4cabd5762b7b1c1d46ca056174b42cac8e62c31a61a0f4667db02c45d2f411b1",
+    "serl_robot_infra/luoshi_env/arm_driver.py": "d67f8de3ca74285dcecf81ca8e9a2238c7d804f427c2bb56e7356bf2f5726fc2",
+    "serl_robot_infra/luoshi_env/backend.py": "a3449b6f33c35960cf8d34e732448587cc6a2916cc5812ede8d3ad4f4260666d",
+    "serl_robot_infra/luoshi_env/contract.py": "0702877e7f391cb35661ecc3948606e7b03f071a9236998356a781b865b1a78e",
+    "serl_robot_infra/luoshi_env/controls.py": "6ad65b6c7fca6e0c44da85f9ad0b0a4a08ee3fac8df6775e326cea6368175c56",
+    "serl_robot_infra/luoshi_env/data.py": "6b8e13740277d93be447afad98329223d8d2d8e22d9539fcca40dfc943590654",
+    "serl_robot_infra/luoshi_env/env.py": "6903ce5ff327c46d0e5e23c0c33e0711a8e989e2400b0b183ce22d8e4fd1579e",
+    "serl_robot_infra/luoshi_env/gripper.py": "3f7c8943b76093d3c2c36e2ce2a947bb4a78b8c301f2fe1cda7cb8c258d789d6",
+    "serl_robot_infra/luoshi_env/receipts.py": "dd80dd85cae73b1886dbc8eed220f354eef82ef098e7f20798dc1f169eb5637e",
+    "serl_robot_infra/luoshi_env/replay.py": "47287c1521aab83ab96606390f12dc9383c05b624cca10ed9fb9dd2b9a5ee251",
+    "serl_robot_infra/luoshi_env/synthetic.py": "5dd4753b4884eb0c016ca86ade82576b1d1df12c00035962b218218f920d9dd4",
+    "serl_robot_infra/luoshi_env/training.py": "a77e18a6aa5d2b28be3c2b63a0a4943fad017ef735c349edd4b87877dbdab50a",
+    "serl_robot_infra/setup.py": "e0f516c8804b55b8afe92f9b73b55d7fdeec8f473b546fc97a5c4586d291bc05",
+    "serl_robot_infra/usb_insertion/mouse.py": "bb8cc80dec1a98579f0c3918fd986860e8c3533a5bf21cc835679ad452c0db65",
+    "serl_robot_infra/usb_insertion/recording.py": "a6f7c54ff9a7016057bbc30cdade5e96e2c499d144f2ee4cba16b9f9953f4b4a",
+    "tests/test_luoshi_backend.py": "715df0401d2fd18b912b2facb6babc726481168328f945446a5f64a42256933e",
+    "tests/test_luoshi_driver.py": "87c47be682c303e3f61f31a6a657b5c435ad188d30a961a438a2e0e87668b9b9",
+    "tests/test_luoshi_gripper.py": "5d750537f1f6d7c7ee2d0318bc1991353fc97783b325a949379f447a052da646",
+    "tests/test_luoshi_launcher.py": "52edf06a4fb8c42b373b39eca1698213602919400c8ce12d6853f6ea6db76bc2",
+    "tests/test_luoshi_pipeline.py": "52adb3e419ad35235651f706d318e51a1c95ab621b2fda2e73080fb515a3e84a",
+    "tests/test_luoshi_training_runtime.py": "8dc2ccffa1e2e38c4ea96d1279e785c2787a74f7f8eea90da19d0508f83a6f5e"
+  },
+  "recording_temp_name_followup": "UUID temporary names added after long soak started; covered by interrupted-manifest unit test, FR3 acquisition/HIL regression and separate 20 second soak",
+  "live_template_refused_before_hardware": "passed: check --live refuses unreviewed AR5 calibration",
+  "staged_artifacts": "passed: no generated datasets/checkpoints/SDK or local deployment files",
+  "markdown_links": "passed: repository-relative links resolved"
+}

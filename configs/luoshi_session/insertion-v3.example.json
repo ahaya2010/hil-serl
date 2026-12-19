@@ -1,0 +1,62 @@
+{
+  "schema": "luoshi-session-v1",
+  "task": "connector_insert_extract",
+  "arm_order": [
+    "left"
+  ],
+  "arms": {
+    "left": {
+      "host_env": "LUOSHI_ARM_LEFT_HOST",
+      "local_env": "LUOSHI_LOCAL_HOST",
+      "gripper": null,
+      "payload_reference": {
+        "path": "xcore/example/dual_arm_drag_payload.py",
+        "prefix": "LEFT"
+      }
+    }
+  },
+  "cameras": {
+    "wrist_left": {
+      "kind": "realsense",
+      "serial_env": "LUOSHI_D405_LEFT_SERIAL",
+      "raw_size": [
+        640,
+        480
+      ],
+      "crop_xyxy": [
+        220,
+        80,
+        460,
+        320
+      ],
+      "image_settings": {
+        "brightness": 20,
+        "gamma": 450
+      },
+      "view_version": "wrist-left-v2-bright-20261028"
+    },
+    "scene": {
+      "kind": "zed",
+      "serial_env": "LUOSHI_ZED_SERIAL",
+      "raw_size": [
+        1280,
+        720
+      ],
+      "crop_xyxy": [
+        280,
+        120,
+        880,
+        720
+      ],
+      "image_settings": {
+        "brightness": 6,
+        "gamma": 7
+      },
+      "view_version": "zedmini-relocated-v3-20261029"
+    }
+  },
+  "policy_hz": 20,
+  "teleop_reference": "xcore/example/spacemouse_cartesian_rt.py",
+  "data_version": "insertion-v3-20261029",
+  "data_root_env": "LUOSHI_DATA_ROOT"
+}

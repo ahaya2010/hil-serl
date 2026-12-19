@@ -1,0 +1,43 @@
+{
+  "schema": "fr3-bottle-waypoints-v1",
+  "frame": "O_T_EE",
+  "transform_layout": "column_major",
+  "task": {
+    "bottle_capacity_ml": null,
+    "bottle_mass_kg": null,
+    "bottle_diameter_m": null,
+    "bottle_length_m": null,
+    "bottle_orientation": null,
+    "bottle_contains_water": null,
+    "placement_on_same_table": null
+  },
+  "workspace": {
+    "ee_min_m": null,
+    "ee_max_m": null
+  },
+  "gripper": {
+    "measured_max_width_m": null,
+    "open_width_m": null,
+    "grasp_width_m": null,
+    "grasp_force_n": null,
+    "speed_m_s": null,
+    "epsilon_inner_m": null,
+    "epsilon_outer_m": null
+  },
+  "planning_candidates": {
+    "max_linear_speed_m_s": 0.02,
+    "max_angular_speed_rad_s": 0.05,
+    "proof_lift_m": 0.03,
+    "minimum_transfer_lift_m": 0.05,
+    "carried_orientation_tolerance_rad": 0.035
+  },
+  "waypoints": {},
+  "onsite_review": {
+    "path_and_all_links_clear": false,
+    "camera_mount_and_cable_clear": false,
+    "end_effector_payload_verified": false,
+    "bottle_grip_parameters_verified": false,
+    "placement_height_verified": false,
+    "stop_behavior_verified": false
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "luoshi-preheld-ag-cad-v1",
+  "hardware_model_reported": "AG-160-95-W-S",
+  "cad_model": "DH-Robotics official AG95",
+  "exact_hardware_correspondence_verified": false,
+  "finger_joint_rad": 0.56,
+  "flange_to_tcp_m": 0.205,
+  "dynamics": "URDF link masses/inertias; fixed mimic-joint pose for preheld task, not grasp dynamics",
+  "notes": [
+    "The manufacturer's demo world/root/ee mounting links are excluded, including its 100 kg demo base.",
+    "Each CAD link has its own convex collision hull; no whole-gripper hull fills the finger gap.",
+    "Finger angle, W-S suffix details and TCP remain unmeasured; user corrected model to AG-160-95-W-S on 2026-10-25."
+  ],
+  "family_correspondence_confirmed_by_user": true
+}

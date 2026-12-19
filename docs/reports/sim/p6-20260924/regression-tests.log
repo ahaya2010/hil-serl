@@ -1,0 +1,56 @@
+2026-09-24 16:51:03.138575: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1790239863.147099   68968 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1790239863.150135   68968 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1790239863.157118   68968 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1790239863.157151   68968 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1790239863.157153   68968 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1790239863.157154   68968 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+test_focus_loss_clears_and_does_not_auto_resume (test_keyboard_intervention.KeyboardTests) ... ok
+test_no_input_or_shift_alone_is_not_correction (test_keyboard_intervention.KeyboardTests) ... ok
+test_opposing_keys_do_not_create_empty_segments (test_keyboard_intervention.KeyboardTests) ... ok
+test_release_restores_policy_and_repeat_does_not_toggle (test_keyboard_intervention.KeyboardTests) ... ok
+test_reset_only_paused_and_exit_clears (test_keyboard_intervention.KeyboardTests) ... ok
+test_twenty_segments_have_action_event_provenance (test_keyboard_intervention.KeyboardTests) ... ok
+test_cylinder_default_is_preserved (test_usb_scene.USBSceneTests) ... ok
+test_offset_plug_is_physically_blocked (test_usb_scene.USBSceneTests) ... ok
+test_committed_replay_hash_is_required (test_sim_online.OnlineTests) ... ok
+test_resume_earns_only_new_updates (test_sim_online.OnlineTests) ... ok
+test_resume_rejects_changed_training_semantics_and_cursors (test_sim_online.OnlineTests) ... ok
+test_warmup_uses_real_transition_count (test_sim_online.OnlineTests) ... ok
+test_base_translation_left_rotation_and_scale (test_policy_contract.ContractTests) ... ok
+test_both_backends_same_observation (test_policy_contract.ContractTests) ... ok
+test_fr3_velocity_wrench_and_rgb (test_policy_contract.ContractTests) ... ok
+test_frozen_schema (test_policy_contract.ContractTests) ... ok
+test_intervention_clipping_in_rotated_workspace (test_policy_contract.ContractTests) ... ok
+test_marked_state_slices (test_policy_contract.ContractTests) ... ok
+test_quaternion_orders_and_transform_inverse (test_policy_contract.ContractTests) ... ok
+test_reject_units_color_and_malformed_state (test_policy_contract.ContractTests) ... ok
+test_rotated_workspace_clips_ray_without_amplifying_axes (test_policy_contract.ContractTests) ... ok
+test_spec_only_fresh_process_has_no_hardware_effects (test_policy_contract.ContractTests) ... ok
+test_transition_bootstrap_semantics (test_policy_contract.ContractTests) ... ok
+test_continuous_hold_and_reset_on_near_miss (test_insertion_task.OracleTests) ... ok
+test_force_takes_priority_over_success (test_insertion_task.OracleTests) ... ok
+test_geometry_in_rotated_fixture (test_insertion_task.OracleTests) ... ok
+test_shallow_above_outside_and_tilt_are_not_success (test_insertion_task.OracleTests) ... ok
+test_stall_requires_force_inward_command_and_no_progress (test_insertion_task.OracleTests) ... ok
+test_through_wall_and_over_depth_rejected (test_insertion_task.OracleTests) ... ok
+test_intervention_once_and_timestamps (test_insertion_task.TaskEnvTests) ... ok
+test_out_of_workspace_fails_without_accepting_command (test_insertion_task.TaskEnvTests) ... ok
+test_physics_exception_requires_reset (test_insertion_task.TaskEnvTests) ... ok
+test_reset_seed_and_observation_copy (test_insertion_task.TaskEnvTests) ... ok
+test_success_and_terminal_mask (test_insertion_task.TaskEnvTests) ... ok
+test_time_limit_bootstraps (test_insertion_task.TaskEnvTests) ... ok
+test_clipped_command_and_copied_observation (test_sim_env.PhysicsTests) ... ok
+test_closed_environment_rejects_work (test_sim_env.PhysicsTests) ... ok
+test_failed_reset_requires_new_reset (test_sim_env.PhysicsTests) ... ok
+test_force_fault_latches (test_sim_env.PhysicsTests) ... ok
+test_invalid_action_does_not_advance (test_sim_env.PhysicsTests) ... ok
+test_open_bore_and_wall_collision_masks (test_sim_env.PhysicsTests) ... ok
+test_reset_determinism (test_sim_env.PhysicsTests) ... ok
+test_torque_and_reference_limits (test_sim_env.PhysicsTests) ... ok
+
+----------------------------------------------------------------------
+Ran 43 tests in 18.055s
+
+OK

@@ -1,0 +1,15 @@
+{
+  "engineering": "passed",
+  "human_acceptance": "pending",
+  "synthetic": true,
+  "segments": 24,
+  "transitions": 240,
+  "corrections": 72,
+  "all_corrections_in_both_buffers": true,
+  "video_frames": 240,
+  "event_action_video_alignment": true,
+  "online_demo_audit": {
+    "online": 64,
+    "demo": 64
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "status": "passed",
+  "config": {
+    "run_dir": "/home/operator/Workspace/vla/hil-serl/runs/p5/recovery-001",
+    "demo_path": "/home/operator/Workspace/vla/hil-serl/runs/p3/data-001/bc_train.pkl",
+    "demo_sha256": "90eead93ab9b08293a6bad3f64dec2a90f258a842f7c7798953d34c25209fce7",
+    "schema": "fr3-preheld-v1",
+    "task_config_sha256": "fa1197d7577b23dbd84c0877ea60227246083ebd1b75fb35eb5cacc7828681ea",
+    "reward_mode": "oracle",
+    "intervention": "scripted",
+    "seed": 0,
+    "reset_seed_base": 1900000000,
+    "actor_steps": 600,
+    "learner_iterations": 50,
+    "start_actor_steps": 300,
+    "start_updates": 20,
+    "training_starts": 30,
+    "buffer_period": 150,
+    "batch_size": 16,
+    "capacity": 20000,
+    "cta_ratio": 2,
+    "publish_period": 50,
+    "trainer_port": 34895,
+    "broadcast_port": 33773,
+    "timeout": 300,
+    "actor_period_s": 0.0,
+    "min_wall_seconds": 0.0,
+    "resume_commit": "/home/operator/Workspace/vla/hil-serl/runs/p5/recovery-001/parent_commit.json"
+  },
+  "parent_run": "/home/operator/Workspace/vla/hil-serl/runs/p5/interruption-001",
+  "actor": {
+    "status": "passed",
+    "steps": 300,
+    "total_steps": 600,
+    "corrections": 137,
+    "received_networks": 4,
+    "last_version": 50,
+    "seconds": 46.97119460999966,
+    "active_compute_seconds": 10.995823195320554,
+    "motion_wall_seconds": 45.77139456401346,
+    "completed_or_checkpoint_episodes": 2,
+    "restore": {
+      "complete_state_sha256": "eac275df2deac8618bef6e6f3ba469854d9a6744b8f0f58e261db45da28a4ccf",
+      "state_step": 40,
+      "checkpoint": "/home/operator/Workspace/vla/hil-serl/runs/p5/preflight-001/checkpoints/step_00000040",
+      "optimizer_restored": true
+    }
+  },
+  "learner": {
+    "status": "passed",
+    "updates": 30,
+    "total_updates": 50,
+    "state_step": 100,
+    "online_slots": 609,
+    "demo_slots": 4961,
+    "acknowledged_transitions": 600,
+    "acknowledged_corrections": 137,
+    "seconds": 61.93174500099849,
+    "active_compute_seconds": 25.875494158943184,
+    "update_coverage_seconds": 12.872455596923828,
+    "first_update_parameter_delta": 0.0005935551598668098,
+    "final_parameter_delta": 0.013983726501464844,
+    "restored_full_state": {
+      "complete_state_sha256": "eac275df2deac8618bef6e6f3ba469854d9a6744b8f0f58e261db45da28a4ccf",
+      "state_step": 40,
+      "checkpoint": "/home/operator/Workspace/vla/hil-serl/runs/p5/preflight-001/checkpoints/step_00000040",
+      "optimizer_restored": true
+    },
+    "checkpoint_roundtrip_equal": true
+  },
+  "seconds": 77.08158403198468,
+  "exit_codes": {
+    "learner": 0,
+    "actor": 0
+  },
+  "commit_sha256": "b1fcce7cf3480e0577e64c444fac48c88318ea0e3d1cc1e68181cbba6cd370d3"
+}

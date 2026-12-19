@@ -1,0 +1,183 @@
+{
+  "schema": "fr3-preheld-v1",
+  "description": "Analytic fixture: EE rotated +90 deg about base Z; K additionally +90 deg EE X; TCP offset +0.1 m EE X. Wrench includes declared bias.",
+  "raw": {
+    "O_T_EE": [
+      0,
+      1,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0.4,
+      -0.2,
+      0.3,
+      1
+    ],
+    "EE_T_TCP": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0.1,
+      0,
+      0,
+      1
+    ],
+    "EE_T_K": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0.05,
+      1
+    ],
+    "O_dP_EE": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "K_F_ext_hat_K": [
+      1.1,
+      2.2,
+      3.3,
+      4.4,
+      5.5,
+      6.6
+    ],
+    "wrench_bias_K": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6
+    ],
+    "gripper_width_m": 0.01,
+    "gripper_source": "configured",
+    "image_color_order": "BGR",
+    "length_unit": "m",
+    "angle_unit": "rad",
+    "calibration_id": "analytic-fixture-v1",
+    "observation_timestamp_ns": 123456000,
+    "camera_timestamp_ns": {
+      "wrist_1": 123456000,
+      "wrist_2": 123455000
+    },
+    "timestamp_clock": "fixture",
+    "force_unit": "N",
+    "torque_unit": "Nm",
+    "linear_velocity_unit": "m/s",
+    "angular_velocity_unit": "rad/s"
+  },
+  "raw_image_colors": {
+    "wrist_1": [
+      0,
+      0,
+      255
+    ],
+    "wrist_2": [
+      255,
+      0,
+      0
+    ]
+  },
+  "expected_rgb": {
+    "wrist_1": [
+      255,
+      0,
+      0
+    ],
+    "wrist_2": [
+      0,
+      0,
+      255
+    ]
+  },
+  "expected_state": [
+    0.4,
+    -0.1,
+    0.3,
+    0,
+    0,
+    1.5707963267948966,
+    0.4,
+    2,
+    3.4,
+    4,
+    5,
+    6,
+    3,
+    1,
+    2,
+    5.75,
+    4.15,
+    5.3,
+    0.01
+  ],
+  "point_transform": {
+    "base_T_frame": [
+      [
+        0,
+        -1,
+        0,
+        0.3
+      ],
+      [
+        1,
+        0,
+        0,
+        -0.4
+      ],
+      [
+        0,
+        0,
+        1,
+        0.1
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "local": [
+      0.01,
+      0.02,
+      0.03
+    ],
+    "base": [
+      0.28,
+      -0.39,
+      0.13
+    ]
+  }
+}
