@@ -1,0 +1,64 @@
+{
+  "scope": "Simulation stress test. No SDK. Unqualified simulated reward allowed here only.",
+  "procedure": "Models trained on 2 mm actions tested at live 0.8 mm input scale, without retraining. Arm seat taught at 10 mm with uniform XY calibration error on each axis. Stop at first blocked command. Use classifier AND calibrated pose for termination. Geometric truth only scores the terminal state. Never reset between phases.",
+  "seeds": [
+    30000,
+    30099
+  ],
+  "horizon": 60,
+  "limits": {
+    "max_force_n": 10.0,
+    "max_torque_nm": 1.0
+  },
+  "cases": [
+    {
+      "method": "rlpd",
+      "offset_per_axis_mm": 0.1,
+      "trials": 100,
+      "insert": {
+        "align before advancing": 100
+      },
+      "extract": {
+        "not started": 100
+      },
+      "peak_mean_n": 0.0,
+      "peak_max_n": 0.0
+    },
+    {
+      "method": "calibrated_reference",
+      "offset_per_axis_mm": 0.1,
+      "trials": 100,
+      "insert": {
+        "success": 95,
+        "false success": 5
+      },
+      "extract": {
+        "success": 18,
+        "false success": 77,
+        "not started": 5
+      },
+      "peak_mean_n": 0.4569410346452748,
+      "peak_max_n": 0.4865524137917294
+    },
+    {
+      "method": "calibrated_reference",
+      "offset_per_axis_mm": 0.5,
+      "trials": 100,
+      "insert": {
+        "success": 34,
+        "physical limit": 11,
+        "timeout": 30,
+        "align before advancing": 24,
+        "false success": 1
+      },
+      "extract": {
+        "false success": 25,
+        "not started": 66,
+        "success": 4,
+        "align before advancing": 5
+      },
+      "peak_mean_n": 3.820996857110474,
+      "peak_max_n": 41.63424041284388
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "task": "insert",
+    "training_additions": 3,
+    "later_trials": 80,
+    "later_frames": 1180,
+    "before": {
+      "tp": 22,
+      "fp": 6,
+      "tn": 1145,
+      "fn": 7
+    },
+    "after": {
+      "tp": 21,
+      "fp": 6,
+      "tn": 1145,
+      "fn": 8
+    }
+  },
+  {
+    "task": "extract",
+    "training_additions": 11,
+    "later_trials": 80,
+    "later_frames": 555,
+    "before": {
+      "tp": 35,
+      "fp": 28,
+      "tn": 491,
+      "fn": 1
+    },
+    "after": {
+      "tp": 32,
+      "fp": 22,
+      "tn": 497,
+      "fn": 4
+    }
+  }
+]

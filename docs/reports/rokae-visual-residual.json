@@ -1,0 +1,134 @@
+{
+  "scope": "SIM only. Frozen ordinary SAC actions added to a trained visual servo; no residual training.",
+  "seeds_inclusive": [
+    20000,
+    20099
+  ],
+  "horizon_per_stage": 40,
+  "action_bounds_m_rad": [
+    0.0008,
+    0.0008,
+    0.0008,
+    0.0002,
+    0.0002,
+    0.0002
+  ],
+  "residual_gain_m_rad": [
+    7.5e-05,
+    7.5e-05,
+    7.5e-05,
+    0.0002,
+    0.0002,
+    0.0002
+  ],
+  "timing": "10 Hz nominal policy; 1 ms peak monitoring; no reset between insert and extract",
+  "termination": "The visual estimate alone changes phase. Geometric checks only score endpoints.",
+  "actors": {
+    "insert": {
+      "sha256": "6b76e9c48ccdf29c9cccb1aada577ec209b73133b5c30fd39b959b76088f0e9a",
+      "metadata": {
+        "batch": 64,
+        "contract": "6e3c40b7a8fff11c47e80a42270514f5fe9da8df4a96d2f45b057ca003257bea",
+        "corrections": true,
+        "method": "sac",
+        "role": "actor",
+        "seed": 0,
+        "step": 2000,
+        "use_force": true
+      }
+    },
+    "extract": {
+      "sha256": "a5022ceb1272482776406e69cc757154eda576c37b1bb51ec0d4613d5eed9b6e",
+      "metadata": {
+        "batch": 64,
+        "contract": "42af013218665a72015f6c4f81bbc168cd1430dfd21400809fb6cb228a3faa87",
+        "corrections": true,
+        "method": "sac",
+        "role": "actor",
+        "seed": 0,
+        "step": 2000,
+        "use_force": true
+      }
+    }
+  },
+  "sha256": {
+    "visual_residual.py": "0e649a9aaff926a2ae0966cb606d9d4dc4eb03f09444474acc04af3c37498a6c",
+    "visual_baseline.py": "8f5a56ce3778d7bea338a65816ab5b211e0753d1a3d5378950ec346e6292ae37",
+    "sim.py": "99f3d1eb1c0a19b0552d8a46fde21a7fe28e58d616adffad298f5626ecb3f2c8",
+    "ar5_contact.xml": "d38f17400cb41535d3d81eefe4704fb654d7ee1a396607ddbeba440ac01ae340",
+    "visual-calibration.npz": "5b426ac42f7cf5ac5c4229f1fd860becb3717ec570db8c6df291fd5603da0598",
+    "paired-trials.json": "837adc15406c6e20f9ca03139680789b42e6dd938f45db7cb3a6621744afaae0"
+  },
+  "results": {
+    "visual_reference": {
+      "insert": {
+        "success": 100
+      },
+      "extract_after_insert": {
+        "success": 100
+      },
+      "cycle_successes": 100,
+      "cycle_success_rate": 1.0,
+      "cycle_steps_mean": 41.72,
+      "cycle_steps_mean_success": 41.72,
+      "cycle_peak_n_mean": 0.46306756205492744,
+      "cycle_peak_n_p95": 0.48798037814222067,
+      "cycle_peak_n_max": 0.6840194822765555,
+      "actor_calls": 0,
+      "abs_action_change_after_clipping_mean_m_rad": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "abs_action_change_after_clipping_max_m_rad": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "visual_plus_bounded_actor": {
+      "insert": {
+        "success": 100
+      },
+      "extract_after_insert": {
+        "success": 100
+      },
+      "cycle_successes": 100,
+      "cycle_success_rate": 1.0,
+      "cycle_steps_mean": 41.48,
+      "cycle_steps_mean_success": 41.48,
+      "cycle_peak_n_mean": 0.4689990769155139,
+      "cycle_peak_n_p95": 0.5129938192759619,
+      "cycle_peak_n_max": 0.5536870748086892,
+      "actor_calls": 4148,
+      "abs_action_change_after_clipping_mean_m_rad": [
+        2.4308206636066332e-05,
+        2.0909465557907332e-05,
+        3.990471776324831e-06,
+        6.608282032512742e-05,
+        7.227284403993219e-05,
+        6.927504508722495e-05
+      ],
+      "abs_action_change_after_clipping_max_m_rad": [
+        5.2806602418422704e-05,
+        5.939871221780779e-05,
+        7.333974838256833e-05,
+        0.0001846456050872803,
+        0.00017748465538024904,
+        0.00017553027868270874
+      ]
+    }
+  },
+  "paired_actor_minus_reference": {
+    "cycle_peak_difference_mean_n": 0.005931514860586421,
+    "lower": 47,
+    "higher": 53,
+    "equal": 0
+  }
+}

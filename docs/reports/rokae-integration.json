@@ -1,0 +1,75 @@
+{
+  "backend": "sim",
+  "async_insert": {
+    "labels": {
+      "episodes": 220,
+      "transitions": 1643,
+      "force_samples": 21196,
+      "human_steps": 0,
+      "successes": 166,
+      "unassisted_policy_successes": 0,
+      "peak_n": 95.93073660187754,
+      "max_age_ms": 0
+    },
+    "demo": {
+      "episodes": 50,
+      "transitions": 434,
+      "force_samples": 5839,
+      "human_steps": 0,
+      "successes": 50,
+      "unassisted_policy_successes": 0,
+      "peak_n": 0.532448339041188,
+      "max_age_ms": 0
+    },
+    "online": {
+      "episodes": 36,
+      "transitions": 354,
+      "force_samples": 4622,
+      "human_steps": 0,
+      "successes": 26,
+      "unassisted_policy_successes": 0,
+      "peak_n": 17.132500186773278,
+      "max_age_ms": 0,
+      "expert_steps": 319,
+      "geometry_successes": 25
+    },
+    "eval": {
+      "episodes": 8,
+      "transitions": 28,
+      "force_samples": 228,
+      "human_steps": 0,
+      "successes": 0,
+      "unassisted_policy_successes": 0,
+      "peak_n": 94.15335613637528,
+      "max_age_ms": 0
+    },
+    "quarantined": 0,
+    "learner_publications_after_training": [
+      40,
+      80,
+      100
+    ],
+    "resumed_from": 80,
+    "online_seed_interval": [
+      7000,
+      7035
+    ],
+    "eval_seed_interval": [
+      9000,
+      9007
+    ],
+    "batch_size": 16
+  },
+  "cycle": {
+    "episodes": 100,
+    "seeds": [
+      20000,
+      20099
+    ],
+    "steps_per_stage_limit": 40,
+    "actor_step": 2000,
+    "successful_insertions": 0,
+    "extractions_started": 0,
+    "completed_cycles": 0
+  }
+}

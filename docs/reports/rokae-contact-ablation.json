@@ -1,0 +1,701 @@
+{
+  "scope": "simulation-only geometric controllers, no learned policy",
+  "mujoco": "3.3.7",
+  "numpy": "1.26.4",
+  "sha256": {
+    "contact_ablation.py": "a334feb7f5df84d9e142a2f1877d01fb6eb234de9ae94a4e8bd27335075ce8a3",
+    "sim.py": "99f3d1eb1c0a19b0552d8a46fde21a7fe28e58d616adffad298f5626ecb3f2c8",
+    "ar5_contact.xml": "d38f17400cb41535d3d81eefe4704fb654d7ee1a396607ddbeba440ac01ae340"
+  },
+  "trials_per_condition": 100,
+  "horizon": 25,
+  "calibration_insert_disturbed_feedback_off_seeds_0_to_19": [
+    {
+      "limit_m": 0.0008,
+      "counts": {
+        "success": 20
+      },
+      "success_rate": 1.0,
+      "peak_n_mean": 2.01682,
+      "peak_n_p95": 5.42074,
+      "peak_n_max": 5.59315,
+      "mean_steps": 21.55,
+      "mean_steps_success": 21.55
+    },
+    {
+      "limit_m": 0.001,
+      "counts": {
+        "success": 20
+      },
+      "success_rate": 1.0,
+      "peak_n_mean": 3.11446,
+      "peak_n_p95": 6.85618,
+      "peak_n_max": 7.09353,
+      "mean_steps": 18.35,
+      "mean_steps_success": 18.35
+    },
+    {
+      "limit_m": 0.00125,
+      "counts": {
+        "success": 20
+      },
+      "success_rate": 1.0,
+      "peak_n_mean": 4.76551,
+      "peak_n_p95": 7.47117,
+      "peak_n_max": 8.58494,
+      "mean_steps": 16.0,
+      "mean_steps_success": 16.0
+    },
+    {
+      "limit_m": 0.0015,
+      "counts": {
+        "force": 2,
+        "success": 18
+      },
+      "success_rate": 0.9,
+      "peak_n_mean": 8.06275,
+      "peak_n_p95": 26.90104,
+      "peak_n_max": 38.33121,
+      "mean_steps": 12.95,
+      "mean_steps_success": 14.056
+    },
+    {
+      "limit_m": 0.002,
+      "counts": {
+        "force": 3,
+        "success": 17
+      },
+      "success_rate": 0.85,
+      "peak_n_mean": 19.59282,
+      "peak_n_p95": 89.82728,
+      "peak_n_max": 96.64278,
+      "mean_steps": 11.15,
+      "mean_steps_success": 12.0
+    }
+  ],
+  "slow_limit_m": 0.0008,
+  "historical": {
+    "first_seed": 100000,
+    "peak_sample_interval_ms": 10,
+    "conditions": [
+      {
+        "task": "insert",
+        "lateral_pulses": false,
+        "policy": "axial",
+        "feedback_off": {
+          "counts": {
+            "force": 97,
+            "success": 3
+          },
+          "success_rate": 0.03,
+          "peak_n_mean": 42.95693,
+          "peak_n_p95": 108.27749,
+          "peak_n_max": 115.76305,
+          "mean_steps": 3.4,
+          "mean_steps_success": 8.667
+        },
+        "feedback_on": {
+          "counts": {
+            "force": 96,
+            "success": 4
+          },
+          "success_rate": 0.04,
+          "peak_n_mean": 41.68348,
+          "peak_n_p95": 108.27749,
+          "peak_n_max": 115.76305,
+          "mean_steps": 3.4,
+          "mean_steps_success": 8.5
+        },
+        "success_gained": 1,
+        "success_lost": 0,
+        "mean_paired_peak_change_n": -1.27344
+      },
+      {
+        "task": "insert",
+        "lateral_pulses": false,
+        "policy": "supervisor",
+        "feedback_off": {
+          "counts": {
+            "success": 100
+          },
+          "success_rate": 1.0,
+          "peak_n_mean": 0.50111,
+          "peak_n_p95": 0.5205,
+          "peak_n_max": 0.53293,
+          "mean_steps": 8.63,
+          "mean_steps_success": 8.63
+        },
+        "feedback_on": {
+          "counts": {
+            "success": 100
+          },
+          "success_rate": 1.0,
+          "peak_n_mean": 0.50133,
+          "peak_n_p95": 0.5205,
+          "peak_n_max": 0.53293,
+          "mean_steps": 8.64,
+          "mean_steps_success": 8.64
+        },
+        "success_gained": 0,
+        "success_lost": 0,
+        "mean_paired_peak_change_n": 0.00022
+      },
+      {
+        "task": "insert",
+        "lateral_pulses": true,
+        "policy": "axial",
+        "feedback_off": {
+          "counts": {
+            "force": 97,
+            "success": 3
+          },
+          "success_rate": 0.03,
+          "peak_n_mean": 44.47031,
+          "peak_n_p95": 109.20785,
+          "peak_n_max": 115.67936,
+          "mean_steps": 3.44,
+          "mean_steps_success": 8.667
+        },
+        "feedback_on": {
+          "counts": {
+            "force": 96,
+            "success": 4
+          },
+          "success_rate": 0.04,
+          "peak_n_mean": 43.92809,
+          "peak_n_p95": 109.20785,
+          "peak_n_max": 115.67936,
+          "mean_steps": 3.44,
+          "mean_steps_success": 8.5
+        },
+        "success_gained": 1,
+        "success_lost": 0,
+        "mean_paired_peak_change_n": -0.54221
+      },
+      {
+        "task": "insert",
+        "lateral_pulses": true,
+        "policy": "supervisor",
+        "feedback_off": {
+          "counts": {
+            "force": 28,
+            "success": 72
+          },
+          "success_rate": 0.72,
+          "peak_n_mean": 11.79418,
+          "peak_n_p95": 37.31989,
+          "peak_n_max": 79.615,
+          "mean_steps": 10.09,
+          "mean_steps_success": 11.903
+        },
+        "feedback_on": {
+          "counts": {
+            "force": 34,
+            "success": 66
+          },
+          "success_rate": 0.66,
+          "peak_n_mean": 13.73746,
+          "peak_n_p95": 43.3696,
+          "peak_n_max": 79.615,
+          "mean_steps": 10.02,
+          "mean_steps_success": 11.97
+        },
+        "success_gained": 2,
+        "success_lost": 8,
+        "mean_paired_peak_change_n": 1.94328
+      },
+      {
+        "task": "extract",
+        "lateral_pulses": false,
+        "policy": "axial",
+        "feedback_off": {
+          "counts": {
+            "success": 100
+          },
+          "success_rate": 1.0,
+          "peak_n_mean": 0.54346,
+          "peak_n_p95": 0.55888,
+          "peak_n_max": 0.56056,
+          "mean_steps": 8.0,
+          "mean_steps_success": 8.0
+        },
+        "feedback_on": {
+          "counts": {
+            "success": 100
+          },
+          "success_rate": 1.0,
+          "peak_n_mean": 0.54568,
+          "peak_n_p95": 0.56293,
+          "peak_n_max": 0.56483,
+          "mean_steps": 8.0,
+          "mean_steps_success": 8.0
+        },
+        "success_gained": 0,
+        "success_lost": 0,
+        "mean_paired_peak_change_n": 0.00222
+      },
+      {
+        "task": "extract",
+        "lateral_pulses": false,
+        "policy": "supervisor",
+        "feedback_off": {
+          "counts": {
+            "success": 100
+          },
+          "success_rate": 1.0,
+          "peak_n_mean": 0.5498,
+          "peak_n_p95": 0.56746,
+          "peak_n_max": 0.57132,
+          "mean_steps": 8.0,
+          "mean_steps_success": 8.0
+        },
+        "feedback_on": {
+          "counts": {
+            "success": 100
+          },
+          "success_rate": 1.0,
+          "peak_n_mean": 0.55203,
+          "peak_n_p95": 0.57132,
+          "peak_n_max": 0.57563,
+          "mean_steps": 8.0,
+          "mean_steps_success": 8.0
+        },
+        "success_gained": 0,
+        "success_lost": 0,
+        "mean_paired_peak_change_n": 0.00223
+      },
+      {
+        "task": "extract",
+        "lateral_pulses": true,
+        "policy": "axial",
+        "feedback_off": {
+          "counts": {
+            "success": 100
+          },
+          "success_rate": 1.0,
+          "peak_n_mean": 1.53326,
+          "peak_n_p95": 4.7511,
+          "peak_n_max": 7.88076,
+          "mean_steps": 8.0,
+          "mean_steps_success": 8.0
+        },
+        "feedback_on": {
+          "counts": {
+            "success": 100
+          },
+          "success_rate": 1.0,
+          "peak_n_mean": 1.42548,
+          "peak_n_p95": 4.97975,
+          "peak_n_max": 7.29807,
+          "mean_steps": 8.0,
+          "mean_steps_success": 8.0
+        },
+        "success_gained": 0,
+        "success_lost": 0,
+        "mean_paired_peak_change_n": -0.10778
+      },
+      {
+        "task": "extract",
+        "lateral_pulses": true,
+        "policy": "supervisor",
+        "feedback_off": {
+          "counts": {
+            "success": 100
+          },
+          "success_rate": 1.0,
+          "peak_n_mean": 1.19906,
+          "peak_n_p95": 3.61227,
+          "peak_n_max": 5.82925,
+          "mean_steps": 8.0,
+          "mean_steps_success": 8.0
+        },
+        "feedback_on": {
+          "counts": {
+            "success": 100
+          },
+          "success_rate": 1.0,
+          "peak_n_mean": 1.33737,
+          "peak_n_p95": 4.21743,
+          "peak_n_max": 5.69684,
+          "mean_steps": 8.0,
+          "mean_steps_success": 8.0
+        },
+        "success_gained": 0,
+        "success_lost": 0,
+        "mean_paired_peak_change_n": 0.13831
+      }
+    ]
+  },
+  "held_out": {
+    "first_seed": 101000,
+    "peak_sample_interval_ms": 1,
+    "conditions": [
+      {
+        "task": "insert",
+        "lateral_pulses": false,
+        "policy": "axial",
+        "feedback_off": {
+          "counts": {
+            "force": 95,
+            "success": 5
+          },
+          "success_rate": 0.05,
+          "peak_n_mean": 76.3726,
+          "peak_n_p95": 115.13832,
+          "peak_n_max": 122.07352,
+          "mean_steps": 3.44,
+          "mean_steps_success": 7.8
+        },
+        "feedback_on": {
+          "counts": {
+            "force": 95,
+            "success": 5
+          },
+          "success_rate": 0.05,
+          "peak_n_mean": 76.32058,
+          "peak_n_p95": 115.13832,
+          "peak_n_max": 122.07352,
+          "mean_steps": 3.44,
+          "mean_steps_success": 7.8
+        },
+        "success_gained": 0,
+        "success_lost": 0,
+        "mean_paired_peak_change_n": -0.05203
+      },
+      {
+        "task": "insert",
+        "lateral_pulses": false,
+        "policy": "supervisor",
+        "feedback_off": {
+          "counts": {
+            "success": 100
+          },
+          "success_rate": 1.0,
+          "peak_n_mean": 0.50722,
+          "peak_n_p95": 0.53036,
+          "peak_n_max": 0.53308,
+          "mean_steps": 8.73,
+          "mean_steps_success": 8.73
+        },
+        "feedback_on": {
+          "counts": {
+            "success": 100
+          },
+          "success_rate": 1.0,
+          "peak_n_mean": 0.50743,
+          "peak_n_p95": 0.53036,
+          "peak_n_max": 0.53308,
+          "mean_steps": 8.75,
+          "mean_steps_success": 8.75
+        },
+        "success_gained": 0,
+        "success_lost": 0,
+        "mean_paired_peak_change_n": 0.00021
+      },
+      {
+        "task": "insert",
+        "lateral_pulses": false,
+        "policy": "slow_supervisor",
+        "feedback_off": {
+          "counts": {
+            "success": 100
+          },
+          "success_rate": 1.0,
+          "peak_n_mean": 0.45414,
+          "peak_n_p95": 0.4761,
+          "peak_n_max": 0.47699,
+          "mean_steps": 20.02,
+          "mean_steps_success": 20.02
+        },
+        "feedback_on": {
+          "counts": {
+            "success": 100
+          },
+          "success_rate": 1.0,
+          "peak_n_mean": 0.45236,
+          "peak_n_p95": 0.47259,
+          "peak_n_max": 0.47343,
+          "mean_steps": 20.15,
+          "mean_steps_success": 20.15
+        },
+        "success_gained": 0,
+        "success_lost": 0,
+        "mean_paired_peak_change_n": -0.00177
+      },
+      {
+        "task": "insert",
+        "lateral_pulses": true,
+        "policy": "axial",
+        "feedback_off": {
+          "counts": {
+            "force": 97,
+            "success": 3
+          },
+          "success_rate": 0.03,
+          "peak_n_mean": 77.49474,
+          "peak_n_p95": 114.22854,
+          "peak_n_max": 124.69593,
+          "mean_steps": 3.4,
+          "mean_steps_success": 7.667
+        },
+        "feedback_on": {
+          "counts": {
+            "force": 96,
+            "success": 4
+          },
+          "success_rate": 0.04,
+          "peak_n_mean": 77.18577,
+          "peak_n_p95": 114.22854,
+          "peak_n_max": 124.69593,
+          "mean_steps": 3.4,
+          "mean_steps_success": 7.75
+        },
+        "success_gained": 1,
+        "success_lost": 0,
+        "mean_paired_peak_change_n": -0.30897
+      },
+      {
+        "task": "insert",
+        "lateral_pulses": true,
+        "policy": "supervisor",
+        "feedback_off": {
+          "counts": {
+            "force": 30,
+            "success": 70
+          },
+          "success_rate": 0.7,
+          "peak_n_mean": 28.55306,
+          "peak_n_p95": 94.2606,
+          "peak_n_max": 105.89574,
+          "mean_steps": 9.89,
+          "mean_steps_success": 11.914
+        },
+        "feedback_on": {
+          "counts": {
+            "force": 31,
+            "success": 69
+          },
+          "success_rate": 0.69,
+          "peak_n_mean": 29.46863,
+          "peak_n_p95": 94.36501,
+          "peak_n_max": 105.89574,
+          "mean_steps": 10.16,
+          "mean_steps_success": 12.13
+        },
+        "success_gained": 5,
+        "success_lost": 6,
+        "mean_paired_peak_change_n": 0.91557
+      },
+      {
+        "task": "insert",
+        "lateral_pulses": true,
+        "policy": "slow_supervisor",
+        "feedback_off": {
+          "counts": {
+            "success": 100
+          },
+          "success_rate": 1.0,
+          "peak_n_mean": 1.87441,
+          "peak_n_p95": 7.14527,
+          "peak_n_max": 11.61646,
+          "mean_steps": 21.67,
+          "mean_steps_success": 21.67
+        },
+        "feedback_on": {
+          "counts": {
+            "success": 100
+          },
+          "success_rate": 1.0,
+          "peak_n_mean": 1.87429,
+          "peak_n_p95": 7.14527,
+          "peak_n_max": 11.61646,
+          "mean_steps": 21.68,
+          "mean_steps_success": 21.68
+        },
+        "success_gained": 0,
+        "success_lost": 0,
+        "mean_paired_peak_change_n": -0.00012
+      },
+      {
+        "task": "extract",
+        "lateral_pulses": false,
+        "policy": "axial",
+        "feedback_off": {
+          "counts": {
+            "success": 100
+          },
+          "success_rate": 1.0,
+          "peak_n_mean": 0.56663,
+          "peak_n_p95": 0.56879,
+          "peak_n_max": 1.90261,
+          "mean_steps": 8.0,
+          "mean_steps_success": 8.0
+        },
+        "feedback_on": {
+          "counts": {
+            "success": 100
+          },
+          "success_rate": 1.0,
+          "peak_n_mean": 0.55453,
+          "peak_n_p95": 0.57182,
+          "peak_n_max": 0.57419,
+          "mean_steps": 8.0,
+          "mean_steps_success": 8.0
+        },
+        "success_gained": 0,
+        "success_lost": 0,
+        "mean_paired_peak_change_n": -0.0121
+      },
+      {
+        "task": "extract",
+        "lateral_pulses": false,
+        "policy": "supervisor",
+        "feedback_off": {
+          "counts": {
+            "success": 100
+          },
+          "success_rate": 1.0,
+          "peak_n_mean": 0.55868,
+          "peak_n_p95": 0.57381,
+          "peak_n_max": 0.57888,
+          "mean_steps": 8.0,
+          "mean_steps_success": 8.0
+        },
+        "feedback_on": {
+          "counts": {
+            "success": 100
+          },
+          "success_rate": 1.0,
+          "peak_n_mean": 0.56027,
+          "peak_n_p95": 0.5768,
+          "peak_n_max": 0.58246,
+          "mean_steps": 8.0,
+          "mean_steps_success": 8.0
+        },
+        "success_gained": 0,
+        "success_lost": 0,
+        "mean_paired_peak_change_n": 0.00159
+      },
+      {
+        "task": "extract",
+        "lateral_pulses": false,
+        "policy": "slow_supervisor",
+        "feedback_off": {
+          "counts": {
+            "success": 100
+          },
+          "success_rate": 1.0,
+          "peak_n_mean": 0.32019,
+          "peak_n_p95": 0.33326,
+          "peak_n_max": 0.33806,
+          "mean_steps": 19.84,
+          "mean_steps_success": 19.84
+        },
+        "feedback_on": {
+          "counts": {
+            "success": 100
+          },
+          "success_rate": 1.0,
+          "peak_n_mean": 0.32178,
+          "peak_n_p95": 0.33656,
+          "peak_n_max": 0.34198,
+          "mean_steps": 19.93,
+          "mean_steps_success": 19.93
+        },
+        "success_gained": 0,
+        "success_lost": 0,
+        "mean_paired_peak_change_n": 0.00159
+      },
+      {
+        "task": "extract",
+        "lateral_pulses": true,
+        "policy": "axial",
+        "feedback_off": {
+          "counts": {
+            "success": 100
+          },
+          "success_rate": 1.0,
+          "peak_n_mean": 3.36895,
+          "peak_n_p95": 7.87775,
+          "peak_n_max": 8.42673,
+          "mean_steps": 8.0,
+          "mean_steps_success": 8.0
+        },
+        "feedback_on": {
+          "counts": {
+            "success": 100
+          },
+          "success_rate": 1.0,
+          "peak_n_mean": 2.91147,
+          "peak_n_p95": 7.96608,
+          "peak_n_max": 8.57306,
+          "mean_steps": 8.0,
+          "mean_steps_success": 8.0
+        },
+        "success_gained": 0,
+        "success_lost": 0,
+        "mean_paired_peak_change_n": -0.45748
+      },
+      {
+        "task": "extract",
+        "lateral_pulses": true,
+        "policy": "supervisor",
+        "feedback_off": {
+          "counts": {
+            "success": 100
+          },
+          "success_rate": 1.0,
+          "peak_n_mean": 2.65672,
+          "peak_n_p95": 6.56528,
+          "peak_n_max": 8.98645,
+          "mean_steps": 8.0,
+          "mean_steps_success": 8.0
+        },
+        "feedback_on": {
+          "counts": {
+            "success": 100
+          },
+          "success_rate": 1.0,
+          "peak_n_mean": 2.51904,
+          "peak_n_p95": 6.15997,
+          "peak_n_max": 8.10604,
+          "mean_steps": 8.0,
+          "mean_steps_success": 8.0
+        },
+        "success_gained": 0,
+        "success_lost": 0,
+        "mean_paired_peak_change_n": -0.13769
+      },
+      {
+        "task": "extract",
+        "lateral_pulses": true,
+        "policy": "slow_supervisor",
+        "feedback_off": {
+          "counts": {
+            "success": 100
+          },
+          "success_rate": 1.0,
+          "peak_n_mean": 2.21882,
+          "peak_n_p95": 5.71941,
+          "peak_n_max": 6.40286,
+          "mean_steps": 19.81,
+          "mean_steps_success": 19.81
+        },
+        "feedback_on": {
+          "counts": {
+            "success": 100
+          },
+          "success_rate": 1.0,
+          "peak_n_mean": 2.20407,
+          "peak_n_p95": 5.88336,
+          "peak_n_max": 6.19982,
+          "mean_steps": 19.92,
+          "mean_steps_success": 19.92
+        },
+        "success_gained": 0,
+        "success_lost": 0,
+        "mean_paired_peak_change_n": -0.01475
+      }
+    ]
+  }
+}

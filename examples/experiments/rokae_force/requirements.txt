@@ -1,0 +1,37 @@
+# CPython 3.10, Linux. For NVIDIA, also install jax[cuda12]==0.6.2.
+numpy==1.26.4
+scipy==1.13.1
+flax==0.10.6
+jax==0.6.2
+jaxlib==0.6.2
+tensorflow==2.19.0
+tf-keras==2.19.0
+tensorflow-probability==0.25.0
+optax==0.2.5
+chex==0.1.89
+distrax==0.1.5
+gymnasium==0.29.1
+mujoco==3.3.7
+pyspacemouse==2.1.0
+pyrealsense2==2.58.4.10922
+hidapi==0.15.0
+easyhid==0.0.10
+opencv-python==4.10.0.84
+pytest==9.2.0
+wandb==0.30.0
+ml-collections==1.1.0
+einops==0.8.2
+matplotlib==3.10.9
+imageio==2.37.4
+orbax-checkpoint==0.11.13
+lz4==4.4.5
+pyzmq==27.2.0
+agentlace @ git+https://github.com/youliangtan/agentlace.git@cf2c337c5e3694cdbfc14831b239bd657bc4894d
+# Runtime dependencies declared by serl_robot_infra.
+pymodbus==2.5.3
+pyquaternion==0.9.9
+rospkg==1.6.3
+flask==3.1.3
+defusedxml==0.7.1
+requests==2.34.2
+pyyaml==6.0.3

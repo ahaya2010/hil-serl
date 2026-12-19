@@ -1,0 +1,60 @@
+{
+  "insert": {
+    "labels": {
+      "episodes": 220,
+      "transitions": 1643,
+      "samples": 21196,
+      "expert_steps": 1643,
+      "true_successes": 166,
+      "false_positive_trials": 0,
+      "false_negative_trials": 0
+    },
+    "demo": {
+      "episodes": 50,
+      "transitions": 434,
+      "samples": 5839,
+      "expert_steps": 434,
+      "true_successes": 50,
+      "false_positive_trials": 0,
+      "false_negative_trials": 0
+    },
+    "online": {
+      "episodes": 172,
+      "transitions": 1970,
+      "samples": 21262,
+      "expert_steps": 1185,
+      "true_successes": 69,
+      "false_positive_trials": 6,
+      "false_negative_trials": 0
+    }
+  },
+  "extract": {
+    "labels": {
+      "episodes": 220,
+      "transitions": 1980,
+      "samples": 23985,
+      "expert_steps": 1980,
+      "true_successes": 165,
+      "false_positive_trials": 0,
+      "false_negative_trials": 0
+    },
+    "demo": {
+      "episodes": 50,
+      "transitions": 400,
+      "samples": 5232,
+      "expert_steps": 400,
+      "true_successes": 50,
+      "false_positive_trials": 0,
+      "false_negative_trials": 0
+    },
+    "online": {
+      "episodes": 172,
+      "transitions": 1172,
+      "samples": 16115,
+      "expert_steps": 752,
+      "true_successes": 92,
+      "false_positive_trials": 39,
+      "false_negative_trials": 0
+    }
+  }
+}

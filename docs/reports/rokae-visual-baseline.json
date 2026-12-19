@@ -1,0 +1,192 @@
+{
+  "scope": "Schematic RGB inverse calibration and feedback control in MuJoCo only",
+  "versions": {
+    "numpy": "1.26.4",
+    "opencv": "4.10.0",
+    "mujoco": "3.3.7"
+  },
+  "sha256": {
+    "visual_baseline.py": "8f5a56ce3778d7bea338a65816ab5b211e0753d1a3d5378950ec346e6292ae37",
+    "sim.py": "99f3d1eb1c0a19b0552d8a46fde21a7fe28e58d616adffad298f5626ecb3f2c8",
+    "ar5_contact.xml": "d38f17400cb41535d3d81eefe4704fb654d7ee1a396607ddbeba440ac01ae340",
+    "visual-calibration.npz": "5b426ac42f7cf5ac5c4229f1fd860becb3717ec570db8c6df291fd5603da0598",
+    "trials.json": "e4ca1fc2e1328d582085578eb9307201d47d4b2e1d8d358ec682b464a6e6bd5d"
+  },
+  "calibration": {
+    "train_seed": 37,
+    "validation_seed": 38,
+    "train": {
+      "count": 2048,
+      "rmse_mm": [
+        0.05923,
+        0.11716,
+        0.15918
+      ],
+      "abs_p95_mm": [
+        0.11295,
+        0.20778,
+        0.28608
+      ]
+    },
+    "validation": {
+      "count": 512,
+      "rmse_mm": [
+        0.06221,
+        0.12181,
+        0.16815
+      ],
+      "abs_p95_mm": [
+        0.1177,
+        0.21926,
+        0.31637
+      ]
+    }
+  },
+  "weights_shape": [
+    20,
+    3
+  ],
+  "supervision": "Static simulated calibration labels, no expert trajectory or policy weights",
+  "evaluation": {
+    "trial_seeds_inclusive": [
+      10000,
+      10099
+    ],
+    "trials_per_mode": 100,
+    "horizon_per_stage": 28,
+    "policy_hz": 10,
+    "peak_monitor_ms": 1,
+    "common_compliance": true,
+    "termination": "RGB depth estimate. Ground truth only scores endpoint after visual stop.",
+    "cycle": "Same insertion, then extraction on same state without reset, no return-to-home.",
+    "extract": "Separate randomized seated start, not the cycle's second stage.",
+    "visual_only": "Remove high-level force terms; retain low-level compliance and caps.",
+    "axial_force": "Remove visual lateral alignment; retain visual stop and force terms."
+  },
+  "development_seed_0_visual_force": {
+    "insert": [
+      "success",
+      12,
+      0.5007799951008661
+    ],
+    "extract": [
+      "success",
+      13,
+      0.3937320281067742
+    ],
+    "cycle": [
+      "success",
+      25,
+      0.5007799951008661
+    ]
+  },
+  "held_out": {
+    "visual_force": {
+      "insert": {
+        "outcomes": {
+          "success": 100
+        },
+        "success_rate": 1.0,
+        "steps_mean_all": 14.2,
+        "steps_mean_success": 14.2,
+        "peak_n_mean": 0.48746,
+        "peak_n_p95": 0.54715,
+        "peak_n_max": 0.59859
+      },
+      "extract": {
+        "outcomes": {
+          "success": 100
+        },
+        "success_rate": 1.0,
+        "steps_mean_all": 13.0,
+        "steps_mean_success": 13.0,
+        "peak_n_mean": 0.42846,
+        "peak_n_p95": 0.50314,
+        "peak_n_max": 0.52202
+      },
+      "cycle": {
+        "outcomes": {
+          "success": 100
+        },
+        "success_rate": 1.0,
+        "steps_mean_all": 27.21,
+        "steps_mean_success": 27.21,
+        "peak_n_mean": 0.49501,
+        "peak_n_p95": 0.55861,
+        "peak_n_max": 0.59859
+      }
+    },
+    "visual_only": {
+      "insert": {
+        "outcomes": {
+          "success": 100
+        },
+        "success_rate": 1.0,
+        "steps_mean_all": 13.5,
+        "steps_mean_success": 13.5,
+        "peak_n_mean": 0.49387,
+        "peak_n_p95": 0.54715,
+        "peak_n_max": 0.59859
+      },
+      "extract": {
+        "outcomes": {
+          "success": 100
+        },
+        "success_rate": 1.0,
+        "steps_mean_all": 12.24,
+        "steps_mean_success": 12.24,
+        "peak_n_mean": 0.42898,
+        "peak_n_p95": 0.50247,
+        "peak_n_max": 0.52078
+      },
+      "cycle": {
+        "outcomes": {
+          "success": 100
+        },
+        "success_rate": 1.0,
+        "steps_mean_all": 25.92,
+        "steps_mean_success": 25.92,
+        "peak_n_mean": 0.5059,
+        "peak_n_p95": 0.57191,
+        "peak_n_max": 0.59859
+      }
+    },
+    "axial_force": {
+      "insert": {
+        "outcomes": {
+          "force": 92,
+          "success": 8
+        },
+        "success_rate": 0.08,
+        "steps_mean_all": 5.02,
+        "steps_mean_success": 13.5,
+        "peak_n_mean": 50.89729,
+        "peak_n_p95": 77.82109,
+        "peak_n_max": 81.69562
+      },
+      "extract": {
+        "outcomes": {
+          "success": 100
+        },
+        "success_rate": 1.0,
+        "steps_mean_all": 13.03,
+        "steps_mean_success": 13.03,
+        "peak_n_mean": 0.42133,
+        "peak_n_p95": 0.44097,
+        "peak_n_max": 0.44222
+      },
+      "cycle": {
+        "outcomes": {
+          "force": 92,
+          "success": 8
+        },
+        "success_rate": 0.08,
+        "steps_mean_all": 6.06,
+        "steps_mean_success": 26.5,
+        "peak_n_mean": 50.91149,
+        "peak_n_p95": 77.82109,
+        "peak_n_max": 81.69562
+      }
+    }
+  }
+}

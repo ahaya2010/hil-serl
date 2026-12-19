@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.runs/
+/runs/
+/configs/local/
+.env
+/logs/
+/_rokae_log_/
+*.mjb

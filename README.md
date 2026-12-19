@@ -5,6 +5,10 @@
 [![Discord](https://img.shields.io/discord/1302866684612444190?label=Join%20Us%20on%20Discord&logo=discord&color=7289da)](https://discord.gg/G4xPJEhwuC)
 
 
+**珞石 AR5 左臂** · [力控插拔、接管、训练与验收](docs/12-19-珞石力控插拔.md) · [硬件接入](docs/12-19-珞石硬件接入.md) · [实验报告](docs/reports/rokae-learning.json)
+
+本分支的珞石入口默认仿真。实机尚未验收，仿真 SAC 插入未通过。下文保留上游 Franka 的说明和结果。
+
 ![](./docs/images/task_banner.gif)
 
 

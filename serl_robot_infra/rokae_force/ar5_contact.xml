@@ -1,0 +1,78 @@
+<!--
+  AR5-5_07L-W4C4A2 joint, limit and inertia data adapted from RokaeRobot/rokae_ros2,
+  rokae_description/urdf/AR5-5_07L-W4C4A2.urdf.xacro @ d6a508c38513d4c39b2f10f14275d0e26df7fb43.
+  Apache-2.0 (see repository LICENSE). New gripper load, mount, socket and servos.
+  SI units; only the connector and fixture collide.
+-->
+<mujoco model="AR5-L preheld USB contact bench">
+  <compiler angle="radian" autolimits="true"/>
+  <option timestep=".001" integrator="implicitfast" cone="elliptic"/>
+  <default>
+    <geom type="box" conaffinity="4" solref=".004 1" solimp=".95 .99 .0002" friction=".30 .0001 .00001"/>
+    <joint type="hinge" armature=".015" damping="1"/>
+  </default>
+  <worldbody>
+    <!-- Bench alignment makes the plug axis point down at the simulation reset angles. -->
+    <body name="mount" pos=".62956929 .36492388 .90987764" quat=".00210677 -.70101429 -.00162724 .71314226">
+      <body name="l1" gravcomp="1">
+        <joint name="j1" axis="0 0 1" range="-3.1067 3.1067"/>
+        <inertial pos=".000001 -.000621 .167909" mass="2.683" fullinertia=".00493673 .00452344 .00432910 .00000160 .00000198 -.00000020"/>
+        <body name="l2" pos="0 0 .1745" gravcomp="1">
+          <joint name="j2" axis="0 1 0" range="-2.0944 2.0944"/>
+          <inertial pos="-.00002 -.003081 .102986" mass="2.3" fullinertia=".01151906 .00993335 .00435237 .00000246 -.00000055 .00082477"/>
+          <body name="l3" pos="0 0 .314" gravcomp="1">
+            <joint name="j3" axis="0 0 1" range="-3.1067 3.1067"/>
+            <inertial pos=".007097 -.000659 -.016531" mass="1.862" fullinertia=".00519681 .00470446 .00266752 .00001208 .00035761 .00003430"/>
+            <body name="l4" pos=".01 0 0" gravcomp="1">
+              <joint name="j4" axis="0 1 0" range="-1.0472 2.5307"/>
+              <inertial pos="-.007826 -.004207 .073404" mass="1.234" fullinertia=".00389590 .00308657 .00188364 -.00004577 -.00017280 .00046679"/>
+              <body name="l5" pos="-.01 0 .272" gravcomp="1">
+                <joint name="j5" axis="0 0 1" range="-3.1067 3.1067"/>
+                <inertial pos=".000284 .001651 -.084133" mass="1.329" fullinertia=".00281562 .00221084 .00182169 .00001782 .00001650 .00002100"/>
+                <body name="l6" gravcomp="1">
+                  <joint name="j6" axis="0 1 0" range="-1.0472 1.0472"/>
+                  <inertial pos=".005406 .000612 -.000039" mass=".93" fullinertia=".00072078 .00085153 .00090205 -.00000217 .00000108 .00000048"/>
+                  <body name="l7" gravcomp="1">
+                    <joint name="j7" axis="1 0 0" range="-1.0472 1.0472"/>
+                    <inertial pos="-.00277 .000316 .054881" mass=".33" fullinertia=".00051942 .00079132 .00045886 -.00000052 .00003721 .00000265"/>
+                    <body name="tool" pos="0 0 .097" gravcomp="1">
+                      <inertial pos="0 0 .09" mass="1.4" diaginertia=".004 .004 .002"/>
+                      <site name="tip" pos="0 0 .205" size=".001"/>
+                      <geom name="plug" contype="4" conaffinity="3" size=".006 .00225 .006" pos="0 0 .199"/>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+    <!-- 12 x 4.5 mm preheld plug, 0.45 mm clearance per wall. -->
+    <body name="socket" mocap="true" pos=".4 0 .295">
+      <geom name="left"   pos="-.01345 0 -.005" size=".007 .012 .005"/>
+      <geom name="right"  pos=" .01345 0 -.005" size=".007 .012 .005"/>
+      <geom name="back"   pos="0 -.0077 -.005"  size=".00645 .005 .005"/>
+      <geom name="front"  pos="0  .0077 -.005"  size=".00645 .005 .005"/>
+      <geom name="bottom" pos="0 0 -.011"       size=".00645 .0027 .001"/>
+      <!-- Opposed spring contacts provide axial friction, including on extraction. -->
+      <body name="detent1" pos="0 .0032 -.005" gravcomp="1">
+        <joint type="slide" axis="0 1 0" stiffness="1400" damping="2.8" armature=".001"/>
+        <geom type="sphere" contype="2" size=".00135" mass=".001"/>
+      </body>
+      <body name="detent2" pos="0 -.0032 -.005" gravcomp="1">
+        <joint type="slide" axis="0 -1 0" stiffness="1400" damping="2.8" armature=".001"/>
+        <geom type="sphere" contype="2" size=".00135" mass=".001"/>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <position joint="j1" kv="110.7468" kp="2104.1888" forcerange="-108 108"/>
+    <position joint="j2" kv="77.3666" kp="1469.9656" forcerange="-108 108"/>
+    <position joint="j3" kv="35.8271" kp="680.7148" forcerange="-66 66"/>
+    <position joint="j4" kv="36.0974" kp="685.8500" forcerange="-66 66"/>
+    <position joint="j5" kv="1.6798" kp="31.9162" forcerange="-19 19"/>
+    <position joint="j6" kv="5.2537" kp="99.8203" forcerange="-19 19"/>
+    <position joint="j7" kv="5.2797" kp="100.3147" forcerange="-19 19"/>
+  </actuator>
+</mujoco>

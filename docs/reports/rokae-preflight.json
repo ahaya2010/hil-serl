@@ -1,0 +1,17 @@
+{
+  "checks": {
+    "calibration": false,
+    "camera_pin_match": true,
+    "d405_enumerated": true,
+    "d405_serial_match": false,
+    "direct_route": true,
+    "input_libraries": true,
+    "neighbor_resolved": false,
+    "ping_reply": false,
+    "sdk_types": true
+  },
+  "checks_passed": false,
+  "errors": {},
+  "motion_qualified": false,
+  "robot_sdk_connected": false
+}
